@@ -16,5 +16,10 @@
   "imageFile": "/images/elisabeth/attractions/1769868257748-het_anker_brewery_mechelen_web.webp",
   "category": "food",
   "address": "Guido Gezellelaan 49, Mechelen",
-  "verifiedOn": "2026-11-30"
+  "verifiedOn": "2026-11-30",
+  "visitTip_en": "Book a brewery tour ahead. The tour includes around 100 stairs and is not wheelchair accessible; the ground-floor restaurant is accessible.",
+  "visitTip_nl": "Reserveer uw brouwerijbezoek vooraf. De rondleiding omvat ongeveer 100 treden en is niet rolstoeltoegankelijk. Het restaurant op de begane grond is wel toegankelijk.",
+  "visitTip_fr": "Réservez la visite de la brasserie à l’avance. Le parcours compte environ 100 marches et n’est pas accessible en fauteuil roulant ; le restaurant au rez-de-chaussée l’est.",
+  "visitTip_es": "Reserva la visita a la cervecería con antelación. El recorrido incluye unos 100 escalones y no es accesible en silla de ruedas; el restaurante de la planta baja sí lo es.",
+  "visitTip_de": "Buchen Sie die Brauereiführung im Voraus. Der Rundgang umfasst etwa 100 Stufen und ist nicht rollstuhlgerecht; das Restaurant im Erdgeschoss ist zugänglich."
 }

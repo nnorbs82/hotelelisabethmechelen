@@ -16,5 +16,10 @@
   "imageFile": "/images/elisabeth/attractions/1769868467413-dyle_path_mechelen_web.webp",
   "category": "water",
   "address": "Haverwerf, Mechelen",
-  "verifiedOn": "2026-11-30"
+  "verifiedOn": "2026-11-30",
+  "visitTip_en": "Access ramps are steep and can be slippery in wet weather. Wheelchair users may need assistance; check conditions before setting out.",
+  "visitTip_nl": "De toegangshellingen zijn steil en kunnen bij regen glad zijn. Rolstoelgebruikers hebben mogelijk hulp nodig. Controleer de omstandigheden vóór vertrek.",
+  "visitTip_fr": "Les rampes d’accès sont raides et peuvent glisser par temps humide. Les personnes en fauteuil roulant peuvent avoir besoin d’aide ; vérifiez les conditions avant de partir.",
+  "visitTip_es": "Las rampas de acceso son pronunciadas y pueden resbalar con lluvia. Las personas en silla de ruedas pueden necesitar ayuda; comprueba las condiciones antes de salir.",
+  "visitTip_de": "Die Zugangsrampen sind steil und können bei Nässe rutschig sein. Rollstuhlnutzer benötigen möglicherweise Hilfe; prüfen Sie die Bedingungen vor dem Besuch."
 }

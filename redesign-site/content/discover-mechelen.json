@@ -39,29 +39,6 @@
     "seoDescription": "Explore Mechelen from Hotel Elisabeth: museums, St Rumbold’s Tower, boat trips and family days, with a flexible plan for a one-night stay.",
     "photoCredits": "Photography credits",
     "photoChanges": "These photographs have been resized, converted to WebP and cropped for display. The adapted images retain their stated licenses.",
-    "itineraryLabel": "Plan your visit",
-    "itineraryTitle": "One night in Mechelen. Make it your own.",
-    "itineraryIntro": "A suggested plan for an afternoon, an evening and the following morning. Choose one main visit and leave space to explore; tickets and activities are booked separately.",
-    "itinerarySteps": [
-      {
-        "title": "Before you arrive",
-        "body": "Check the hotel’s arrival and parking information first. Pick either the tower or Hof van Busleyden as your main visit, then check its hours and tickets for your dates.",
-        "href": "info.html",
-        "link": "Arrival & parking"
-      },
-      {
-        "title": "An afternoon in the city",
-        "body": "Start with your chosen visit, then explore the Grote Markt. If you prefer time by the water, choose the Dyle Towpath or a boat trip when sailings are available.",
-        "href": "#water",
-        "link": "Boat trips & walks"
-      },
-      {
-        "title": "The following morning",
-        "body": "Leave room for a walk through the Large Beguinage before your journey home. Travelling with children? Make Technopolis your main outing and plan the journey there separately.",
-        "href": "#family",
-        "link": "Family days out"
-      }
-    ],
     "shell": {
       "nav.home": "Home",
       "nav.rooms": "Rooms",
@@ -119,29 +96,6 @@
     "seoDescription": "Ontdek Mechelen vanuit Hotel Elisabeth: musea, de Sint-Romboutstoren, boottochten en gezinsuitstappen, met een flexibel plan voor één overnachting.",
     "photoCredits": "Fotocredits",
     "photoChanges": "Deze foto’s zijn verkleind, omgezet naar WebP en bijgesneden voor weergave. De bewerkte beelden behouden de vermelde licenties.",
-    "itineraryLabel": "Plan uw bezoek",
-    "itineraryTitle": "Eén nacht in Mechelen. Op uw eigen tempo.",
-    "itineraryIntro": "Een voorstel voor een middag, een avond en de volgende ochtend. Kies één hoofdbezoek en laat ruimte om te wandelen. Tickets en activiteiten boekt u afzonderlijk.",
-    "itinerarySteps": [
-      {
-        "title": "Voor uw aankomst",
-        "body": "Bekijk eerst de aankomst- en parkeerinformatie van het hotel. Kies de toren of Hof van Busleyden als hoofdbezoek en controleer de openingsuren en tickets voor uw data.",
-        "href": "info.html",
-        "link": "Aankomst & parkeren"
-      },
-      {
-        "title": "Een middag in de stad",
-        "body": "Begin met uw gekozen bezoek en verken daarna de Grote Markt. Liever langs het water? Kies het Dijlepad of een boottocht wanneer er afvaarten zijn.",
-        "href": "#water",
-        "link": "Boottochten & wandelingen"
-      },
-      {
-        "title": "De volgende ochtend",
-        "body": "Maak tijd voor een wandeling door het Groot Begijnhof voor u naar huis vertrekt. Met kinderen? Maak van Technopolis uw hoofduitstap en plan de verplaatsing ernaartoe apart.",
-        "href": "#family",
-        "link": "Uitstappen met kinderen"
-      }
-    ],
     "shell": {
       "nav.home": "Home",
       "nav.rooms": "Kamers",
@@ -199,29 +153,6 @@
     "seoDescription": "Découvrez Malines depuis l’Hôtel Elisabeth : musées, tour Saint-Rombaut, balades en bateau et sorties en famille, avec des idées pour une nuit sur place.",
     "photoCredits": "Crédits photographiques",
     "photoChanges": "Ces photographies ont été redimensionnées, converties en WebP et recadrées pour l’affichage. Les images adaptées conservent les licences indiquées.",
-    "itineraryLabel": "Préparez votre visite",
-    "itineraryTitle": "Une nuit à Malines. À votre rythme.",
-    "itineraryIntro": "Une suggestion pour un après-midi, une soirée et le lendemain matin. Choisissez une visite principale et gardez du temps pour flâner. Billets et activités se réservent séparément.",
-    "itinerarySteps": [
-      {
-        "title": "Avant votre arrivée",
-        "body": "Consultez les informations d’arrivée et de parking de l’hôtel. Choisissez la tour ou Hof van Busleyden comme visite principale, puis vérifiez les horaires et billets pour vos dates.",
-        "href": "info.html",
-        "link": "Arrivée & parking"
-      },
-      {
-        "title": "Un après-midi en ville",
-        "body": "Commencez par la visite choisie, puis découvrez la Grand-Place. Pour une pause au bord de l’eau, optez pour le sentier de la Dyle ou une balade en bateau si des départs sont proposés.",
-        "href": "#water",
-        "link": "Bateaux & promenades"
-      },
-      {
-        "title": "Le lendemain matin",
-        "body": "Gardez du temps pour le Grand Béguinage avant de repartir. Avec des enfants ? Faites de Technopolis votre sortie principale et prévoyez séparément le trajet pour vous y rendre.",
-        "href": "#family",
-        "link": "Sorties en famille"
-      }
-    ],
     "shell": {
       "nav.home": "Accueil",
       "nav.rooms": "Chambres",
@@ -279,29 +210,6 @@
     "seoDescription": "Descubre Malinas desde el Hotel Elisabeth: museos, la torre de San Rumoldo, paseos en barco y planes familiares, con ideas para una estancia de una noche.",
     "photoCredits": "Créditos de fotografía",
     "photoChanges": "Estas fotografías se han redimensionado, convertido a WebP y recortado para su presentación. Las imágenes adaptadas conservan las licencias indicadas.",
-    "itineraryLabel": "Planifica tu visita",
-    "itineraryTitle": "Una noche en Malinas. A tu ritmo.",
-    "itineraryIntro": "Una propuesta para una tarde, una noche y la mañana siguiente. Elige una visita principal y deja tiempo para pasear. Las entradas y actividades se reservan por separado.",
-    "itinerarySteps": [
-      {
-        "title": "Antes de llegar",
-        "body": "Consulta la información de llegada y aparcamiento del hotel. Elige la torre o Hof van Busleyden como visita principal y comprueba los horarios y entradas para tus fechas.",
-        "href": "info.html",
-        "link": "Llegada y aparcamiento"
-      },
-      {
-        "title": "Una tarde en la ciudad",
-        "body": "Empieza con la visita elegida y después explora la Grote Markt. Si prefieres estar junto al agua, elige el paseo del Dyle o un paseo en barco cuando haya salidas.",
-        "href": "#water",
-        "link": "Barcos y paseos"
-      },
-      {
-        "title": "La mañana siguiente",
-        "body": "Reserva tiempo para pasear por el Gran Beguinaje antes de volver a casa. ¿Viajas con niños? Dedica tu salida principal a Technopolis y planifica el trayecto por separado.",
-        "href": "#family",
-        "link": "Planes en familia"
-      }
-    ],
     "shell": {
       "nav.home": "Inicio",
       "nav.rooms": "Habitaciones",
@@ -359,29 +267,6 @@
     "seoDescription": "Entdecken Sie Mechelen vom Hotel Elisabeth aus: Museen, den St.-Rombouts-Turm, Bootsfahrten und Familienausflüge, mit Ideen für eine Übernachtung.",
     "photoCredits": "Bildnachweise",
     "photoChanges": "Diese Fotos wurden verkleinert, in WebP umgewandelt und für die Anzeige zugeschnitten. Die bearbeiteten Bilder behalten die angegebenen Lizenzen.",
-    "itineraryLabel": "Planen Sie Ihren Besuch",
-    "itineraryTitle": "Eine Nacht in Mechelen. In Ihrem Tempo.",
-    "itineraryIntro": "Ein Vorschlag für einen Nachmittag, einen Abend und den nächsten Morgen. Wählen Sie einen Hauptbesuch und lassen Sie Zeit zum Bummeln. Tickets und Aktivitäten werden separat gebucht.",
-    "itinerarySteps": [
-      {
-        "title": "Vor Ihrer Anreise",
-        "body": "Lesen Sie zuerst die Anreise- und Parkinformationen des Hotels. Wählen Sie den Turm oder Hof van Busleyden als Hauptbesuch und prüfen Sie Öffnungszeiten und Tickets für Ihre Reisedaten.",
-        "href": "info.html",
-        "link": "Anreise & Parken"
-      },
-      {
-        "title": "Ein Nachmittag in der Stadt",
-        "body": "Beginnen Sie mit Ihrem gewählten Besuch und erkunden Sie dann den Grote Markt. Lieber am Wasser? Wählen Sie den Dyle-Pfad oder eine Bootsfahrt, wenn Fahrten angeboten werden.",
-        "href": "#water",
-        "link": "Bootsfahrten & Spaziergänge"
-      },
-      {
-        "title": "Am nächsten Morgen",
-        "body": "Nehmen Sie sich vor der Heimreise Zeit für den Großen Beginenhof. Mit Kindern unterwegs? Planen Sie Technopolis als Hauptausflug und organisieren Sie die Anfahrt dorthin gesondert.",
-        "href": "#family",
-        "link": "Ausflüge mit Kindern"
-      }
-    ],
     "shell": {
       "nav.home": "Start",
       "nav.rooms": "Zimmer",

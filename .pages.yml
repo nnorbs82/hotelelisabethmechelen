@@ -395,6 +395,383 @@ content:
       - { name: videoUrl, label: Video URL, type: string }
       - { name: legacyPhotos, label: Legacy photo records, type: object, list: true, hidden: true, fields: [{ name: url, type: string }, { name: filename, type: string }, { name: order, type: number }] }
 
+  - name: city_guide_planning
+    label: Discover Mechelen - itineraries & questions
+    type: file
+    path: redesign-site/content/discover-planning.json
+    format: json
+    fields:
+      - name: en
+        label: English
+        type: object
+        fields:
+          - name: itineraryLabel
+            label: Itinerary eyebrow
+            type: string
+            required: true
+          - name: itineraryTitle
+            label: Itinerary heading
+            type: string
+            required: true
+          - name: itineraryIntro
+            label: Itinerary introduction
+            type: text
+            required: true
+          - name: itineraryNav
+            label: Itinerary navigation label
+            type: string
+            required: true
+          - name: faqLabel
+            label: Questions eyebrow
+            type: string
+            required: true
+          - name: faqTitle
+            label: Questions heading
+            type: string
+            required: true
+          - name: faqNav
+            label: Questions navigation label
+            type: string
+            required: true
+          - name: itinerarySteps
+            label: Itinerary stages
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Heading
+                type: string
+                required: true
+              - name: body
+                label: Text
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+          - name: faqs
+            label: Visitor questions
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Question
+                type: string
+                required: true
+              - name: answer
+                label: Answer
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+      - name: nl
+        label: Dutch
+        type: object
+        fields:
+          - name: itineraryLabel
+            label: Itinerary eyebrow
+            type: string
+            required: true
+          - name: itineraryTitle
+            label: Itinerary heading
+            type: string
+            required: true
+          - name: itineraryIntro
+            label: Itinerary introduction
+            type: text
+            required: true
+          - name: itineraryNav
+            label: Itinerary navigation label
+            type: string
+            required: true
+          - name: faqLabel
+            label: Questions eyebrow
+            type: string
+            required: true
+          - name: faqTitle
+            label: Questions heading
+            type: string
+            required: true
+          - name: faqNav
+            label: Questions navigation label
+            type: string
+            required: true
+          - name: itinerarySteps
+            label: Itinerary stages
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Heading
+                type: string
+                required: true
+              - name: body
+                label: Text
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+          - name: faqs
+            label: Visitor questions
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Question
+                type: string
+                required: true
+              - name: answer
+                label: Answer
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+      - name: fr
+        label: French
+        type: object
+        fields:
+          - name: itineraryLabel
+            label: Itinerary eyebrow
+            type: string
+            required: true
+          - name: itineraryTitle
+            label: Itinerary heading
+            type: string
+            required: true
+          - name: itineraryIntro
+            label: Itinerary introduction
+            type: text
+            required: true
+          - name: itineraryNav
+            label: Itinerary navigation label
+            type: string
+            required: true
+          - name: faqLabel
+            label: Questions eyebrow
+            type: string
+            required: true
+          - name: faqTitle
+            label: Questions heading
+            type: string
+            required: true
+          - name: faqNav
+            label: Questions navigation label
+            type: string
+            required: true
+          - name: itinerarySteps
+            label: Itinerary stages
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Heading
+                type: string
+                required: true
+              - name: body
+                label: Text
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+          - name: faqs
+            label: Visitor questions
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Question
+                type: string
+                required: true
+              - name: answer
+                label: Answer
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+      - name: es
+        label: Spanish
+        type: object
+        fields:
+          - name: itineraryLabel
+            label: Itinerary eyebrow
+            type: string
+            required: true
+          - name: itineraryTitle
+            label: Itinerary heading
+            type: string
+            required: true
+          - name: itineraryIntro
+            label: Itinerary introduction
+            type: text
+            required: true
+          - name: itineraryNav
+            label: Itinerary navigation label
+            type: string
+            required: true
+          - name: faqLabel
+            label: Questions eyebrow
+            type: string
+            required: true
+          - name: faqTitle
+            label: Questions heading
+            type: string
+            required: true
+          - name: faqNav
+            label: Questions navigation label
+            type: string
+            required: true
+          - name: itinerarySteps
+            label: Itinerary stages
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Heading
+                type: string
+                required: true
+              - name: body
+                label: Text
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+          - name: faqs
+            label: Visitor questions
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Question
+                type: string
+                required: true
+              - name: answer
+                label: Answer
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+      - name: de
+        label: German
+        type: object
+        fields:
+          - name: itineraryLabel
+            label: Itinerary eyebrow
+            type: string
+            required: true
+          - name: itineraryTitle
+            label: Itinerary heading
+            type: string
+            required: true
+          - name: itineraryIntro
+            label: Itinerary introduction
+            type: text
+            required: true
+          - name: itineraryNav
+            label: Itinerary navigation label
+            type: string
+            required: true
+          - name: faqLabel
+            label: Questions eyebrow
+            type: string
+            required: true
+          - name: faqTitle
+            label: Questions heading
+            type: string
+            required: true
+          - name: faqNav
+            label: Questions navigation label
+            type: string
+            required: true
+          - name: itinerarySteps
+            label: Itinerary stages
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Heading
+                type: string
+                required: true
+              - name: body
+                label: Text
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+          - name: faqs
+            label: Visitor questions
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Question
+                type: string
+                required: true
+              - name: answer
+                label: Answer
+                type: text
+                required: true
+              - name: href
+                label: Link destination
+                type: string
+                required: true
+              - name: link
+                label: Link label
+                type: string
+                required: true
+
   - name: city
     label: Discover Mechelen
     type: collection
@@ -445,6 +822,11 @@ content:
         label: Attraction image
         type: image
         options: { media: attraction_images, extensions: [jpg, jpeg, png, webp] }
+      - { name: imageAlt_en, label: "Image description - English", type: string }
+      - { name: imageAlt_nl, label: "Image description - Dutch", type: string }
+      - { name: imageAlt_fr, label: "Image description - French", type: string }
+      - { name: imageAlt_es, label: "Image description - Spanish", type: string }
+      - { name: imageAlt_de, label: "Image description - German", type: string }
       - name: imageCredit
         label: Photo credit (update when replacing the image)
         type: object

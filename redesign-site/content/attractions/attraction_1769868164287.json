@@ -16,5 +16,10 @@
   "imageFile": "/images/elisabeth/attractions/1769868154609-mechelen_by_boat_web.webp",
   "category": "water",
   "address": "Haverwerf, Mechelen",
-  "verifiedOn": "2026-11-30"
+  "verifiedOn": "2026-11-30",
+  "visitTip_en": "Boats have three boarding steps. Contact the operator before booking if you need assistance, and check the sailing calendar for your dates.",
+  "visitTip_nl": "De boten hebben drie instaptreden. Neem vóór het boeken contact op met de rederij als u hulp nodig hebt en controleer de vaarkalender voor uw data.",
+  "visitTip_fr": "Les bateaux ont trois marches d’embarquement. Contactez la compagnie avant de réserver si vous avez besoin d’aide et vérifiez les départs pour vos dates.",
+  "visitTip_es": "Los barcos tienen tres escalones de acceso. Contacta con el operador antes de reservar si necesitas ayuda y consulta las salidas para tus fechas.",
+  "visitTip_de": "Die Boote haben drei Einstiegsstufen. Kontaktieren Sie den Betreiber vor der Buchung, wenn Sie Hilfe benötigen, und prüfen Sie die Fahrten für Ihre Reisedaten."
 }

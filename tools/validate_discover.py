@@ -10,6 +10,7 @@ class Page(HTMLParser):
     def __init__(self):super().__init__();self.tags=[]
     def handle_starttag(self,tag,attrs):self.tags.append((tag,dict(attrs)))
 items=[json.loads(p.read_text()) for p in (ROOT/'redesign-site/content/attractions').glob('*.json')]
+planning=json.loads((ROOT/'redesign-site/content/discover-planning.json').read_text())
 for item in items:
     assert item['category'] in CATEGORIES
     assert item['link'].startswith('https://'),item['id']
@@ -27,6 +28,18 @@ for lang in LANGUAGES:
     canonicals=[a['href'] for tag,a in tags if tag=='link' and a.get('rel')=='canonical']
     assert canonicals==['https://hotelelisabethmechelen.com/'+name]
     assert 'id="one-night"' in live and 'discover-photo-credit' not in live
+    assert 'id="visit-questions"' in live
+    ids=[a['id'] for tag,a in tags if a.get('id')]
+    assert len(ids)==len(set(ids)),(lang,'duplicate IDs')
+    for tag,a in tags:
+        if a.get('href','').startswith('#'):
+            assert a['href'][1:] in ids,(lang,'broken section link',a['href'])
+    import html
+    for step in planning[lang]['itinerarySteps']:
+        assert html.escape(step['body'],quote=True) in live,(lang,'missing itinerary text')
+    for answer in planning[lang]['faqs']:
+        assert html.escape(answer['question'],quote=True) in live,(lang,'missing question')
+        assert html.escape(answer['answer'],quote=True) in live,(lang,'missing answer')
     assert len([a for tag,a in tags if tag=='img' and a.get('loading')=='lazy'])==len(items)
     has_credits=any(item.get('imageCredit') and item.get('imageFile') for item in items)
     assert ('class="container-wide discover-credits"' in live)==has_credits

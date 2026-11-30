@@ -16,5 +16,10 @@
   "imageFile": "/images/elisabeth/attractions/1769868326732-palace_of_margaret_of_austria_mechelen_web.webp",
   "category": "landmarks",
   "address": "Keizerstraat 20, Mechelen",
-  "verifiedOn": "2026-11-30"
+  "verifiedOn": "2026-11-30",
+  "visitTip_en": "Visitor access is limited to the garden and Throne Room at designated times. Cobbles make the garden difficult to access; the Throne Room is not wheelchair accessible.",
+  "visitTip_nl": "Bezoekers kunnen alleen op vastgelegde tijden de tuin en de Troonzaal bezoeken. De kasseien bemoeilijken de toegang tot de tuin; de Troonzaal is niet rolstoeltoegankelijk.",
+  "visitTip_fr": "Les visites se limitent au jardin et à la salle du Trône aux horaires prévus. Les pavés rendent le jardin difficile d’accès ; la salle du Trône n’est pas accessible en fauteuil roulant.",
+  "visitTip_es": "Las visitas se limitan al jardín y al Salón del Trono en los horarios previstos. Los adoquines dificultan el acceso al jardín; el Salón del Trono no es accesible en silla de ruedas.",
+  "visitTip_de": "Besuche sind zu festgelegten Zeiten auf Garten und Thronsaal beschränkt. Kopfsteinpflaster erschwert den Gartenzugang; der Thronsaal ist nicht rollstuhlgerecht."
 }

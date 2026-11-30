@@ -1,0 +1,307 @@
+{
+  "en": {
+    "itineraryLabel": "Plan your visit",
+    "itineraryTitle": "One night in Mechelen. Make it your own.",
+    "itineraryIntro": "A suggested plan for an afternoon, an evening and the following morning. Choose one main visit and leave space to explore; tickets and activities are booked separately.",
+    "itinerarySteps": [
+      {
+        "title": "Before you arrive",
+        "body": "Check the hotel’s arrival and parking information first. Pick either the tower or Hof van Busleyden as your main visit, then check its hours and tickets for your dates.",
+        "href": "info.html",
+        "link": "Arrival & parking"
+      },
+      {
+        "title": "An afternoon in the city",
+        "body": "Start with your chosen visit, then explore the Grote Markt. If you prefer time by the water, choose the Dyle Towpath or a boat trip when sailings are available.",
+        "href": "#water",
+        "link": "Boat trips & walks"
+      },
+      {
+        "title": "An unhurried evening",
+        "body": "Keep the evening free for dinner and a stroll around the Grote Markt. If you would like a brewery visit, book an available tour earlier in the day and leave the evening for a meal.",
+        "href": "#food",
+        "link": "Food & drink"
+      },
+      {
+        "title": "The following morning",
+        "body": "Leave room for a walk through the Large Beguinage before your journey home. Travelling with children? Make Technopolis your main outing and plan the journey there separately.",
+        "href": "#family",
+        "link": "Family days out"
+      }
+    ],
+    "faqLabel": "A few useful answers",
+    "faqTitle": "Planning a short stay?",
+    "faqs": [
+      {
+        "question": "What can we do in Mechelen when it rains?",
+        "answer": "Choose Museum Hof van Busleyden for art and the city’s Burgundian history, or Technopolis for hands-on science. Check their opening days before choosing your main indoor visit.",
+        "href": "#museums",
+        "link": "Explore museums"
+      },
+      {
+        "question": "Which activities suit a visit with children?",
+        "answer": "Technopolis offers interactive experiments, with age guidance for its different areas. Hof van Busleyden also offers a family route. Choose around your children’s ages and interests, and check the current visitor information.",
+        "href": "#family",
+        "link": "Plan a family outing"
+      },
+      {
+        "question": "What should we check if stairs or uneven surfaces are difficult?",
+        "answer": "The tower climb has 538 steps. The Het Anker brewery tour also involves stairs; the boat has boarding steps, and the Dyle Towpath has steep ramps. Hof van Busleyden is listed as wheelchair accessible. Contact each venue about your needs before booking.",
+        "href": "#hof-van-busleyden",
+        "link": "Museum visitor information"
+      },
+      {
+        "question": "Are these activities included in a hotel booking?",
+        "answer": "This is a guide to independent visits. Admission, tours, boat trips and transport are arranged separately unless your booked offer explicitly includes them. You can find the hotel’s current offers on the Packages page.",
+        "href": "packages.html",
+        "link": "View hotel packages"
+      }
+    ],
+    "itineraryNav": "One-night stay",
+    "faqNav": "Practical questions"
+  },
+  "nl": {
+    "itineraryLabel": "Plan uw bezoek",
+    "itineraryTitle": "Eén nacht in Mechelen. Op uw eigen tempo.",
+    "itineraryIntro": "Een voorstel voor een middag, een avond en de volgende ochtend. Kies één hoofdbezoek en laat ruimte om te wandelen. Tickets en activiteiten boekt u afzonderlijk.",
+    "itinerarySteps": [
+      {
+        "title": "Voor uw aankomst",
+        "body": "Bekijk eerst de aankomst- en parkeerinformatie van het hotel. Kies de toren of Hof van Busleyden als hoofdbezoek en controleer de openingsuren en tickets voor uw data.",
+        "href": "info.html",
+        "link": "Aankomst & parkeren"
+      },
+      {
+        "title": "Een middag in de stad",
+        "body": "Begin met uw gekozen bezoek en verken daarna de Grote Markt. Liever langs het water? Kies het Dijlepad of een boottocht wanneer er afvaarten zijn.",
+        "href": "#water",
+        "link": "Boottochten & wandelingen"
+      },
+      {
+        "title": "Een ontspannen avond",
+        "body": "Houd de avond vrij voor een diner en een wandeling rond de Grote Markt. Wilt u de brouwerij bezoeken? Reserveer dan een beschikbare rondleiding eerder op de dag en neem ’s avonds de tijd om te tafelen.",
+        "href": "#food",
+        "link": "Eten & drinken"
+      },
+      {
+        "title": "De volgende ochtend",
+        "body": "Maak tijd voor een wandeling door het Groot Begijnhof voor u naar huis vertrekt. Met kinderen? Maak van Technopolis uw hoofduitstap en plan de verplaatsing ernaartoe apart.",
+        "href": "#family",
+        "link": "Uitstappen met kinderen"
+      }
+    ],
+    "faqLabel": "Een paar praktische antwoorden",
+    "faqTitle": "Een kort verblijf plannen?",
+    "faqs": [
+      {
+        "question": "Wat kunnen we in Mechelen doen als het regent?",
+        "answer": "Kies Museum Hof van Busleyden voor kunst en de Bourgondische geschiedenis van de stad, of Technopolis om zelf met wetenschap te experimenteren. Controleer de openingsdagen voordat u uw belangrijkste binnenactiviteit kiest.",
+        "href": "#museums",
+        "link": "Ontdek de musea"
+      },
+      {
+        "question": "Welke activiteiten zijn geschikt voor een bezoek met kinderen?",
+        "answer": "Technopolis biedt interactieve experimenten, met leeftijdsadvies per zone. Hof van Busleyden heeft ook een gezinsparcours. Kies op basis van de leeftijd en interesses van uw kinderen en raadpleeg de actuele bezoekersinformatie.",
+        "href": "#family",
+        "link": "Plan een gezinsuitstap"
+      },
+      {
+        "question": "Waar letten we op als trappen of een ongelijke ondergrond moeilijk zijn?",
+        "answer": "De toren heeft 538 treden. Ook de brouwerijrondleiding bij Het Anker omvat trappen. De boot heeft instaptreden en het Dijlepad heeft steile hellingen. Hof van Busleyden staat vermeld als rolstoeltoegankelijk. Bespreek uw behoeften vóór het boeken met de locatie.",
+        "href": "#hof-van-busleyden",
+        "link": "Bezoekersinformatie van het museum"
+      },
+      {
+        "question": "Zijn deze activiteiten inbegrepen bij een hotelboeking?",
+        "answer": "Deze gids helpt u om zelf uitstappen te plannen. Toegang, rondleidingen, boottochten en vervoer regelt u afzonderlijk, tenzij uw geboekte aanbod ze uitdrukkelijk omvat. De actuele hotelaanbiedingen vindt u op de pagina Arrangementen.",
+        "href": "packages.html",
+        "link": "Bekijk hotelarrangementen"
+      }
+    ],
+    "itineraryNav": "Eén nacht",
+    "faqNav": "Praktische vragen"
+  },
+  "fr": {
+    "itineraryLabel": "Préparez votre visite",
+    "itineraryTitle": "Une nuit à Malines. À votre rythme.",
+    "itineraryIntro": "Une suggestion pour un après-midi, une soirée et le lendemain matin. Choisissez une visite principale et gardez du temps pour flâner. Billets et activités se réservent séparément.",
+    "itinerarySteps": [
+      {
+        "title": "Avant votre arrivée",
+        "body": "Consultez les informations d’arrivée et de parking de l’hôtel. Choisissez la tour ou Hof van Busleyden comme visite principale, puis vérifiez les horaires et billets pour vos dates.",
+        "href": "info.html",
+        "link": "Arrivée & parking"
+      },
+      {
+        "title": "Un après-midi en ville",
+        "body": "Commencez par la visite choisie, puis découvrez la Grand-Place. Pour une pause au bord de l’eau, optez pour le sentier de la Dyle ou une balade en bateau si des départs sont proposés.",
+        "href": "#water",
+        "link": "Bateaux & promenades"
+      },
+      {
+        "title": "Une soirée à votre rythme",
+        "body": "Gardez la soirée pour dîner et vous promener autour de la Grand-Place. Si vous souhaitez visiter la brasserie, réservez une visite disponible plus tôt dans la journée et profitez du soir pour un repas.",
+        "href": "#food",
+        "link": "À boire & à manger"
+      },
+      {
+        "title": "Le lendemain matin",
+        "body": "Gardez du temps pour le Grand Béguinage avant de repartir. Avec des enfants ? Faites de Technopolis votre sortie principale et prévoyez séparément le trajet pour vous y rendre.",
+        "href": "#family",
+        "link": "Sorties en famille"
+      }
+    ],
+    "faqLabel": "Quelques réponses utiles",
+    "faqTitle": "Vous préparez un court séjour ?",
+    "faqs": [
+      {
+        "question": "Que faire à Malines quand il pleut ?",
+        "answer": "Choisissez le Musée Hof van Busleyden pour l’art et l’histoire bourguignonne de la ville, ou Technopolis pour expérimenter les sciences. Vérifiez les jours d’ouverture avant de choisir votre principale visite en intérieur.",
+        "href": "#museums",
+        "link": "Explorer les musées"
+      },
+      {
+        "question": "Quelles activités choisir avec des enfants ?",
+        "answer": "Technopolis propose des expériences interactives, avec des indications d’âge pour ses différents espaces. Hof van Busleyden propose également un parcours familial. Choisissez selon l’âge et les centres d’intérêt de vos enfants, puis consultez les informations actualisées.",
+        "href": "#family",
+        "link": "Préparer une sortie en famille"
+      },
+      {
+        "question": "Que vérifier si les escaliers ou les sols irréguliers posent problème ?",
+        "answer": "La tour compte 538 marches. La visite de la brasserie Het Anker comporte aussi des escaliers. L’embarquement sur le bateau se fait par des marches et le sentier de la Dyle présente des rampes raides. Hof van Busleyden est indiqué comme accessible en fauteuil roulant. Contactez chaque lieu avant de réserver.",
+        "href": "#hof-van-busleyden",
+        "link": "Informations pratiques du musée"
+      },
+      {
+        "question": "Ces activités sont-elles comprises dans une réservation à l’hôtel ?",
+        "answer": "Ce guide vous aide à organiser vos visites librement. Entrées, visites guidées, balades en bateau et transports se réservent séparément, sauf mention explicite dans votre offre. Retrouvez les offres actuelles de l’hôtel sur la page Forfaits.",
+        "href": "packages.html",
+        "link": "Voir les forfaits de l’hôtel"
+      }
+    ],
+    "itineraryNav": "Une nuit à Malines",
+    "faqNav": "Questions pratiques"
+  },
+  "es": {
+    "itineraryLabel": "Planifica tu visita",
+    "itineraryTitle": "Una noche en Malinas. A tu ritmo.",
+    "itineraryIntro": "Una propuesta para una tarde, una noche y la mañana siguiente. Elige una visita principal y deja tiempo para pasear. Las entradas y actividades se reservan por separado.",
+    "itinerarySteps": [
+      {
+        "title": "Antes de llegar",
+        "body": "Consulta la información de llegada y aparcamiento del hotel. Elige la torre o Hof van Busleyden como visita principal y comprueba los horarios y entradas para tus fechas.",
+        "href": "info.html",
+        "link": "Llegada y aparcamiento"
+      },
+      {
+        "title": "Una tarde en la ciudad",
+        "body": "Empieza con la visita elegida y después explora la Grote Markt. Si prefieres estar junto al agua, elige el paseo del Dyle o un paseo en barco cuando haya salidas.",
+        "href": "#water",
+        "link": "Barcos y paseos"
+      },
+      {
+        "title": "Una noche sin prisas",
+        "body": "Deja la noche libre para cenar y pasear por la Grote Markt. Si quieres visitar la cervecería, reserva una visita disponible durante el día y disfruta de la cena sin prisas.",
+        "href": "#food",
+        "link": "Comida y bebida"
+      },
+      {
+        "title": "La mañana siguiente",
+        "body": "Reserva tiempo para pasear por el Gran Beguinaje antes de volver a casa. ¿Viajas con niños? Dedica tu salida principal a Technopolis y planifica el trayecto por separado.",
+        "href": "#family",
+        "link": "Planes en familia"
+      }
+    ],
+    "faqLabel": "Algunas respuestas útiles",
+    "faqTitle": "¿Preparas una estancia corta?",
+    "faqs": [
+      {
+        "question": "¿Qué podemos hacer en Malinas si llueve?",
+        "answer": "Elige el Museo Hof van Busleyden para descubrir arte e historia de la época borgoñona, o Technopolis para experimentar con la ciencia. Consulta los días de apertura antes de elegir tu visita principal a cubierto.",
+        "href": "#museums",
+        "link": "Descubre los museos"
+      },
+      {
+        "question": "¿Qué actividades son adecuadas para visitar con niños?",
+        "answer": "Technopolis ofrece experimentos interactivos e indica las edades recomendadas para sus distintas zonas. Hof van Busleyden también dispone de un recorrido familiar. Elige según la edad y los intereses de tus hijos y consulta la información actual para visitantes.",
+        "href": "#family",
+        "link": "Planifica una salida en familia"
+      },
+      {
+        "question": "¿Qué debemos comprobar si las escaleras o los suelos irregulares son un problema?",
+        "answer": "La torre tiene 538 escalones. La visita a la cervecería Het Anker también incluye escaleras; el barco tiene escalones de acceso y el paseo del Dyle cuenta con rampas pronunciadas. Hof van Busleyden figura como accesible en silla de ruedas. Consulta tus necesidades con cada lugar antes de reservar.",
+        "href": "#hof-van-busleyden",
+        "link": "Información práctica del museo"
+      },
+      {
+        "question": "¿Estas actividades están incluidas en la reserva del hotel?",
+        "answer": "Esta guía te ayuda a organizar visitas por tu cuenta. Las entradas, visitas guiadas, paseos en barco y transportes se reservan aparte, salvo que tu oferta los incluya expresamente. Encontrarás las ofertas actuales del hotel en la página Paquetes.",
+        "href": "packages.html",
+        "link": "Ver los paquetes del hotel"
+      }
+    ],
+    "itineraryNav": "Una noche en Malinas",
+    "faqNav": "Preguntas prácticas"
+  },
+  "de": {
+    "itineraryLabel": "Planen Sie Ihren Besuch",
+    "itineraryTitle": "Eine Nacht in Mechelen. In Ihrem Tempo.",
+    "itineraryIntro": "Ein Vorschlag für einen Nachmittag, einen Abend und den nächsten Morgen. Wählen Sie einen Hauptbesuch und lassen Sie Zeit zum Bummeln. Tickets und Aktivitäten werden separat gebucht.",
+    "itinerarySteps": [
+      {
+        "title": "Vor Ihrer Anreise",
+        "body": "Lesen Sie zuerst die Anreise- und Parkinformationen des Hotels. Wählen Sie den Turm oder Hof van Busleyden als Hauptbesuch und prüfen Sie Öffnungszeiten und Tickets für Ihre Reisedaten.",
+        "href": "info.html",
+        "link": "Anreise & Parken"
+      },
+      {
+        "title": "Ein Nachmittag in der Stadt",
+        "body": "Beginnen Sie mit Ihrem gewählten Besuch und erkunden Sie dann den Grote Markt. Lieber am Wasser? Wählen Sie den Dyle-Pfad oder eine Bootsfahrt, wenn Fahrten angeboten werden.",
+        "href": "#water",
+        "link": "Bootsfahrten & Spaziergänge"
+      },
+      {
+        "title": "Ein entspannter Abend",
+        "body": "Lassen Sie den Abend für ein Essen und einen Spaziergang rund um den Grote Markt frei. Wenn Sie die Brauerei besichtigen möchten, buchen Sie eine verfügbare Führung früher am Tag und genießen Sie abends Ihr Essen.",
+        "href": "#food",
+        "link": "Essen & Trinken"
+      },
+      {
+        "title": "Am nächsten Morgen",
+        "body": "Nehmen Sie sich vor der Heimreise Zeit für den Großen Beginenhof. Mit Kindern unterwegs? Planen Sie Technopolis als Hauptausflug und organisieren Sie die Anfahrt dorthin gesondert.",
+        "href": "#family",
+        "link": "Ausflüge mit Kindern"
+      }
+    ],
+    "faqLabel": "Ein paar praktische Antworten",
+    "faqTitle": "Planen Sie einen Kurzaufenthalt?",
+    "faqs": [
+      {
+        "question": "Was können wir bei Regen in Mechelen unternehmen?",
+        "answer": "Wählen Sie das Museum Hof van Busleyden für Kunst und die burgundische Stadtgeschichte oder Technopolis für Wissenschaft zum Ausprobieren. Prüfen Sie die Öffnungstage, bevor Sie Ihren Besuch im Trockenen planen.",
+        "href": "#museums",
+        "link": "Museen entdecken"
+      },
+      {
+        "question": "Welche Aktivitäten eignen sich für einen Besuch mit Kindern?",
+        "answer": "Technopolis bietet interaktive Experimente und Altersempfehlungen für die verschiedenen Bereiche. Auch Hof van Busleyden bietet einen Familienrundgang. Wählen Sie nach Alter und Interessen Ihrer Kinder und prüfen Sie die aktuellen Besucherinformationen.",
+        "href": "#family",
+        "link": "Familienausflug planen"
+      },
+      {
+        "question": "Was sollten wir prüfen, wenn Treppen oder unebene Wege schwierig sind?",
+        "answer": "Der Turmaufstieg führt über 538 Stufen. Auch die Brauereiführung bei Het Anker umfasst Treppen. Das Boot hat Einstiegsstufen, der Dyle-Pfad steile Rampen. Hof van Busleyden wird als rollstuhlgerecht ausgewiesen. Besprechen Sie Ihre Bedürfnisse vor der Buchung mit dem jeweiligen Anbieter.",
+        "href": "#hof-van-busleyden",
+        "link": "Besucherinformationen des Museums"
+      },
+      {
+        "question": "Sind diese Aktivitäten in einer Hotelbuchung enthalten?",
+        "answer": "Dieser Stadtführer hilft Ihnen, eigene Ausflüge zu planen. Eintritte, Führungen, Bootsfahrten und Transport werden separat organisiert, sofern Ihr gebuchtes Angebot sie nicht ausdrücklich einschließt. Die aktuellen Hotelangebote finden Sie auf der Seite Angebote.",
+        "href": "packages.html",
+        "link": "Hotelangebote ansehen"
+      }
+    ],
+    "itineraryNav": "Eine Übernachtung",
+    "faqNav": "Praktische Fragen"
+  }
+}

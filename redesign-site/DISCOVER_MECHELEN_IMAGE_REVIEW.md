@@ -6,7 +6,7 @@ Updated 30 November 2026. Branch: `discover-mechelen`. Not approved for launch.
 
 | Asset | Origin | Review status |
 | --- | --- | --- |
-| `images/elisabeth/attractions/st-rumbolds-tower-sunny.webp` | AI-assisted summer/weather edit of the Laura Paredis photograph licensed through Pexels | Full-height tower beside the Grote Markt in sunshine. Replaces the rejected gloomy photograph. Owner visual review still required. |
+| `images/elisabeth/attractions/st-rumbolds-tower-sunny.webp` | AI-assisted summer/weather edit of the Laura Paredis photograph licensed through Pexels | Full-height tower beside the Grote Markt in sunshine. Replaces the rejected gloomy photograph. Retained as selected after Norbert asked to move on to the next stage. |
 | `images/elisabeth/attractions/hof-van-busleyden.webp` | Text-generated illustration | Draft only. Arcade details and courtyard arrangement are approximate, not verified as a documentary view. |
 | `images/elisabeth/attractions/technopolis.webp` | Text-generated illustration | Draft only. Entrance/signage differ from the reference photograph; must be corrected or replaced before an accurate-location launch. |
 | `images/elisabeth/attractions/mechelen-ijzerenleen.webp` | Text-generated illustration | Draft only. Streetscape and facade sequence are approximate; not a verified view from a specific position. |

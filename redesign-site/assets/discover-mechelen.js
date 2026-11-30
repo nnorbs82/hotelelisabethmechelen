@@ -1,7 +1,7 @@
 /* Optional navigation highlight. All guide content and links work without JS. */
 (() => {
   const links = [...document.querySelectorAll('.discover-jump a')];
-  const sections = [...document.querySelectorAll('.discover-section')];
+  const sections = [...document.querySelectorAll('.discover-section, .discover-itinerary, .discover-faq')];
   if (!('IntersectionObserver' in window)) return;
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {

@@ -16,5 +16,10 @@
   "imageFile": "/images/elisabeth/attractions/1769868398442-large_beguinage_web.webp",
   "category": "landmarks",
   "address": "Hoviusstraat, Mechelen",
-  "verifiedOn": "2026-11-30"
+  "verifiedOn": "2026-11-30",
+  "visitTip_en": "The cobbled streets are uneven. Visit Mechelen advises against this route for wheelchair users, pushchairs and visitors who have difficulty walking.",
+  "visitTip_nl": "De straten zijn met ongelijke kasseien geplaveid. Visit Mechelen raadt deze route af voor rolstoelgebruikers, kinderwagens en bezoekers die moeilijk stappen.",
+  "visitTip_fr": "Les rues sont pavées et irrégulières. Visit Mechelen déconseille ce parcours aux personnes en fauteuil roulant, avec une poussette ou ayant des difficultés à marcher.",
+  "visitTip_es": "Las calles tienen adoquines irregulares. Visit Mechelen desaconseja esta ruta para personas en silla de ruedas, con cochecitos de bebé o con dificultades para caminar.",
+  "visitTip_de": "Die Kopfsteinpflasterstraßen sind uneben. Visit Mechelen rät von dieser Route mit Rollstuhl oder Kinderwagen sowie bei Gehschwierigkeiten ab."
 }

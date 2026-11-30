@@ -47,3 +47,9 @@ See `DISCOVER_MECHELEN_IMAGE_REVIEW.md` for asset provenance, generation prompts
 rejected tower drafts and the remaining accuracy limitations.
 
 See `DISCOVER_MECHELEN_SEO_REVIEW.md` for completed work, keyword hypotheses and remaining evidence.
+
+## Practical content completion - 30 November 2026
+
+Added a four-stage overnight plan, four expandable visitor questions, direct jump links and verified access notes in all five languages. The guide remains separate from hotel packages. Planning text and image descriptions are editable in the CMS. Historical Search Console data is unavailable; Norbert explicitly authorized proceeding with the new `.com` property and accepted the redirect work as completed. This does not authorize merging the draft branch.
+
+Verification: the rebuilt 60 language pages passed accessibility and language/booking checks. Guide validation covers all five itineraries/question sets and their fragment links. CMS field coverage matches the five-language planning JSON. Browser review confirmed the aligned desktop itinerary, expanding questions, French language switch and Dutch mobile question-to-package navigation, with no horizontal overflow in the 390px mobile frame.
