@@ -37,8 +37,8 @@
       "description": "Find practical Hotel Elisabeth information including check-in, check-out, breakfast, parking, traffic access, services and payment methods."
     },
     "attractions.html": {
-      "title": "Things to Do in Mechelen | Hotel Elisabeth",
-      "description": "Explore Mechelen from Hotel Elisabeth with selected local attractions, heritage, brewery visits, walks and experiences in the city centre."
+      "title": "Discover Mechelen | Hotel Elisabeth Mechelen",
+      "description": "Museums to wander through. Water to slow down beside. Streets with a story around every corner. Make a little room for Mechelen."
     },
     "grouprequest.html": {
       "title": "Group Accommodation | Hotel Elisabeth Mechelen",
@@ -59,6 +59,22 @@
     "termsandconditions.html": {
       "title": "Terms & Conditions | Hotel Elisabeth Mechelen",
       "description": "Read the terms and conditions that apply to reservations and stays at Hotel Elisabeth Mechelen."
+    },
+    "attractions-nl.html": {
+      "title": "Ontdek Mechelen | Hotel Elisabeth Mechelen",
+      "description": "Musea om in rond te dwalen. Water om even bij stil te staan. Straten met verhalen om elke hoek. Maak wat tijd voor Mechelen."
+    },
+    "attractions-fr.html": {
+      "title": "Découvrir Malines | Hotel Elisabeth Mechelen",
+      "description": "Des musées à explorer. Des berges où ralentir. Des rues pleines d’histoires. Accordez un peu de temps à Malines."
+    },
+    "attractions-es.html": {
+      "title": "Descubre Malinas | Hotel Elisabeth Mechelen",
+      "description": "Museos para explorar. Riberas para bajar el ritmo. Calles con historias en cada esquina. Dedica un poco de tiempo a Malinas."
+    },
+    "attractions-de.html": {
+      "title": "Mechelen entdecken | Hotel Elisabeth Mechelen",
+      "description": "Museen zum Erkunden. Wasser zum Innehalten. Straßen voller Geschichten. Nehmen Sie sich Zeit für Mechelen."
     }
   }
 }

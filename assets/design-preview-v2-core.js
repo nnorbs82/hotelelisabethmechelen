@@ -98,6 +98,8 @@
   };
 
   const initialLanguage = () => {
+    const guideLanguage = document.documentElement.dataset.guideLanguage;
+    if (SUPPORTED.includes(guideLanguage)) return guideLanguage;
     const query = new URLSearchParams(location.search).get('lang');
     if (SUPPORTED.includes(query)) return query;
     const stored = localStorage.getItem(STORE_KEY);

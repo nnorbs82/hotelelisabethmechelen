@@ -396,7 +396,7 @@ content:
       - { name: legacyPhotos, label: Legacy photo records, type: object, list: true, hidden: true, fields: [{ name: url, type: string }, { name: filename, type: string }, { name: order, type: number }] }
 
   - name: city
-    label: Explore Mechelen
+    label: Discover Mechelen
     type: collection
     path: redesign-site/content/attractions
     format: json
@@ -406,12 +406,31 @@ content:
     subfolders: false
     view:
       primary: title_en
-      fields: [title_en, order]
+      fields: [title_en, category, order]
       sort: [order, title_en]
       default: { sort: order, order: asc }
     fields:
       - { name: id, label: Internal ID, type: string, hidden: true }
       - { name: order, label: Display order, type: number, required: true }
+      - name: category
+        label: Guide section
+        type: select
+        required: true
+        options:
+          values:
+            - { value: museums, label: "Museums & history" }
+            - { value: landmarks, label: "Sights & landmarks" }
+            - { value: water, label: "Boat trips & walks" }
+            - { value: food, label: "Food & drink" }
+            - { value: family, label: "With children" }
+            - { value: events, label: "Events & seasons" }
+      - { name: address, label: "Destination address (for route planning)", type: string }
+      - { name: verifiedOn, label: "Information last checked (YYYY-MM-DD)", type: string }
+      - { name: visitTip_en, label: "Before you go - English", type: text }
+      - { name: visitTip_nl, label: "Before you go - Dutch", type: text }
+      - { name: visitTip_fr, label: "Before you go - French", type: text }
+      - { name: visitTip_es, label: "Before you go - Spanish", type: text }
+      - { name: visitTip_de, label: "Before you go - German", type: text }
       - { name: title_en, label: "Title - English", type: string, required: true }
       - { name: title_nl, label: "Title - Dutch", type: string }
       - { name: title_fr, label: "Title - French", type: string }

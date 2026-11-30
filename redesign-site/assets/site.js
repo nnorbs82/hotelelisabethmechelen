@@ -87,6 +87,8 @@
   };
 
   const language = () => {
+    const guideLanguage = document.documentElement.dataset.guideLanguage;
+    if (supported.includes(guideLanguage)) return guideLanguage;
     const q = new URLSearchParams(location.search).get('lang');
     if (supported.includes(q)) return q;
     const stored = localStorage.getItem('elisabeth_redesign_preview_language');
@@ -99,6 +101,12 @@
   };
 
   const applyGuestCopy = () => {
+    const guideNames={en:"Discover Mechelen",nl:"Ontdek Mechelen",fr:"Découvrir Malines",es:"Descubre Malinas",de:"Mechelen entdecken"};
+    document.querySelectorAll("[data-discover-nav]").forEach(link=>{
+      link.textContent=guideNames[language()];
+      link.href=(language()==="en"?"attractions.html":`attractions-${language()}.html`)+`?lang=${language()}`;
+      if(document.documentElement.dataset.guideLanguage) link.setAttribute("aria-current","page");
+    });
     const copy = guestCopy[language()] || guestCopy.en;
 
     if (document.body.classList.contains('home-page')) {

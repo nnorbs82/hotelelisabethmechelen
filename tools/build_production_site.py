@@ -147,10 +147,12 @@ def build(target: Path):
         text = rewrite_route_refs(text)
         text = clean_development_chrome(text)
         text = remove_star_rating_claims(text)
+        text = text.replace('../images/', 'images/')
         text = text.replace('../logo/', 'logo/')
         text = text.replace('../headers/', 'headers/')
         text = text.replace('../mainslide/', 'mainslide/')
         text = text.replace('../design-preview-v2.js', 'design-preview-v2.js')
+        text = re.sub(r'(hreflang="[^\"]+" href=")([^\"]+)(")', lambda m: m[1] + SITE["baseUrl"].rstrip("/") + "/" + m[2] + m[3], text)
         text = inject_meta(text, target_name)
         (target / target_name).write_text(text, encoding='utf-8')
 

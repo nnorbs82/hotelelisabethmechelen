@@ -4,14 +4,17 @@
   "description_nl": "Ontdek Mechelen vanop het water tijdens een ontspannen tocht over de Binnendijle. Terwijl u door het historische centrum vaart, krijgt u bezienswaardigheden en verhalen over de stad vanuit een heel ander perspectief te zien.\n\nRederij Malinska vaart met elektrische rondvaartboten door het centrum van Mechelen.\n\n- 1 april tot 31 oktober: dagelijks\n- Maart en november: zaterdag- en zondagnamiddag\n\nVertrektijden kunnen variëren. Controleer daarom voor vertrek de pagina van Visit Mechelen.",
   "link": "https://www.visitmechelen.be/en/boat-trip-inner-dyle",
   "timestamp": 1769868164287,
-  "title_en": "MECHELEN BY BOAT",
-  "title_fr": "MECHELEN EN BATEAU",
-  "title_nl": "MECHELEN PER BOOT",
+  "title_en": "Mechelen by boat",
+  "title_fr": "Malines en bateau",
+  "title_nl": "Mechelen per boot",
   "description_es": "Descubre Malinas desde el agua con un tranquilo paseo por el Dijle interior. Mientras navegas por el centro histórico, podrás conocer monumentos, historias y rincones de la ciudad desde una perspectiva completamente diferente.\n\nRederij Malinska opera barcos turísticos eléctricos por el centro de Malinas.\n\n- Del 1 de abril al 31 de octubre: todos los días\n- Marzo y noviembre: sábados y domingos por la tarde\n\nLos horarios de salida pueden variar, así que consulta la página de Visit Mechelen antes de ir.",
   "description_de": "Entdecken Sie Mechelen bei einer entspannten Fahrt auf der Inneren Dijle vom Wasser aus. Während Sie durch das historische Zentrum fahren, erleben Sie Sehenswürdigkeiten, Geschichten und besondere Ecken der Stadt aus einer ganz neuen Perspektive.\n\nRederij Malinska fährt mit elektrischen Ausflugsbooten durch das Zentrum von Mechelen.\n\n- 1. April bis 31. Oktober: täglich\n- März und November: samstags und sonntags am Nachmittag\n\nDie Abfahrtszeiten können variieren. Prüfen Sie daher vor Ihrem Besuch die aktuellen Angaben bei Visit Mechelen.",
-  "title_es": "MALINAS EN BARCO",
-  "title_de": "MECHELEN VOM WASSER",
+  "title_es": "Malinas en barco",
+  "title_de": "Mechelen vom Wasser",
   "id": "attraction_1769868164287",
   "order": 1,
-  "imageFile": "/images/elisabeth/attractions/1769868154609-mechelen_by_boat_web.webp"
+  "imageFile": "/images/elisabeth/attractions/1769868154609-mechelen_by_boat_web.webp",
+  "category": "water",
+  "address": "Haverwerf, Mechelen",
+  "verifiedOn": "2026-11-30"
 }

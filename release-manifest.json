@@ -13,7 +13,11 @@
     "careers.html",
     "policies.html",
     "privacypolicy.html",
-    "termsandconditions.html"
+    "termsandconditions.html",
+    "attractions-nl.html",
+    "attractions-fr.html",
+    "attractions-es.html",
+    "attractions-de.html"
   ],
   "source": "redesign-site"
 }
