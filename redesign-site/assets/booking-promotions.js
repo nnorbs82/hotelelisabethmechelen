@@ -73,6 +73,7 @@
       url.searchParams.set('mewsChildCount',form.querySelector('[data-count="children"]').textContent.trim());
       url.searchParams.set('language',LOCALES[getLanguage()]);
       url.searchParams.set('mewsVoucherCode',voucher.value.trim());
+      window.ElisabethAnalytics?.trackBookingEngine('booking_bar');
       window.open(url.href,'_blank','noopener,noreferrer');
     });
     new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});

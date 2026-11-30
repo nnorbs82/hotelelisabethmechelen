@@ -4,6 +4,7 @@ The approved redesign is the main website at https://hotelelisabethmechelen.com/
 GitHub Pages serves the generated production files from the root of `main`.
 
 Edit website source in `redesign-site/`; Pages CMS continues to use `.pages.yml`.
+Install build dependencies once with Node 24 and `npm ci --ignore-scripts`.
 Run `python3 tools/promote_production_site.py` to rebuild content and publish the
 production pages, assets and SEO files to the repository root. Never pass the
 repository root to `build_production_site.py`, which clears its output directory.

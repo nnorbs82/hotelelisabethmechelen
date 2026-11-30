@@ -25,6 +25,9 @@
   };
 
   const privacyHref = () => {
+    if (document.documentElement.dataset.siteLanguage && window.ElisabethLanguages) {
+      return window.ElisabethLanguages.route('privacypolicy',language());
+    }
     const preview = location.pathname.includes('/redesign-site/');
     const file = preview ? 'privacy.html' : 'privacypolicy.html';
     const url = new URL(file, location.href);
@@ -78,6 +81,24 @@
     if (typeof window.gtag === 'function') window.gtag('consent','update',{analytics_storage:'denied'});
     deleteAnalyticsCookies();
   }
+
+  // An outbound booking click is interest, not a confirmed reservation.
+  // Do not send dates, guest counts, voucher codes or the booking URL as event data.
+  window.ElisabethAnalytics = {
+    trackBookingEngine(source) {
+      if (getChoice() !== 'accepted' || typeof window.gtag !== 'function' || window[`ga-disable-${GA_ID}`]) return;
+      if (!['booking_bar','booking_link'].includes(source)) return;
+      window.gtag('event','booking_engine_open',{booking_source:source,page_language:language()});
+    }
+  };
+  document.addEventListener('click',event => {
+    const link=event.target.closest('a[href]');
+    if (!link) return;
+    const url=new URL(link.href);
+    if (url.hostname === 'app.mews.com' && url.pathname.startsWith('/distributor/')) {
+      window.ElisabethAnalytics.trackBookingEngine('booking_link');
+    }
+  });
 
   function renderCopy(){
     if (!banner || !settingsButton) return;

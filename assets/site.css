@@ -165,3 +165,6 @@
 .booking-error{color:#8b2626;font-size:13px;margin:12px 0 0}
 .promo-toggle:focus-visible,.promo-entry button:focus-visible,[data-promo-remove]:focus-visible{outline:2px solid var(--sage-dark);outline-offset:3px}
 @media(max-width:760px){.booking-foot{align-items:flex-start;gap:12px}.promo-toggle{font-size:11px;padding-top:0}.booking-foot .booking-note{max-width:45%;font-size:8px;text-align:right;padding-top:3px}.promo-panel{padding:17px}.promo-help-row small{font-size:10px}}
+/* Language choices are crawlable links on the generated multilingual pages. */
+.actual-site .lang-menu a{display:block;padding:10px 12px;color:rgba(255,255,255,.8);font-size:14px;text-decoration:none;text-align:left}
+.actual-site .lang-menu a:hover,.actual-site .lang-menu a[aria-current=page]{background:rgba(255,255,255,.08);color:white}

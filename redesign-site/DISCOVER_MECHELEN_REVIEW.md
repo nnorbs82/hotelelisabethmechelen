@@ -10,13 +10,14 @@ Open `redesign-site/attractions.html` or the generated `dist/attractions.html`.
 The guide extends the existing Attractions collection, separate from hotel Packages.
 Six sections cover museums, landmarks, boat trips/walks, food/drink, families and events.
 All nine entries have images. The four attribution-bearing additions have now been replaced
-with an enhanced public-domain tower photograph and three generated illustration drafts.
+with a sunny edit of a Pexels-licensed tower photograph and three generated illustration drafts.
 No photography-credit disclosure is rendered for the current records.
 The generated museum, Technopolis and streetscape images need factual review before launch;
 they are not verified documentary photographs. See `DISCOVER_MECHELEN_IMAGE_REVIEW.md`.
 
-All five current site languages have complete pre-rendered pages, language links and
-production hreflang/canonical metadata. Source preview pages remain noindex.
+The guide has five pre-rendered pages. The multilingual build now extends this to all
+12 public page types (60 URLs), including language links and production hreflang/canonical
+metadata. See `MULTILINGUAL_REVIEW.md` for verification and remaining review items. Source preview pages remain noindex.
 Edit records under `redesign-site/content/attractions`; choose a category, display order,
 image, official URL, address and optional translated visitor tip in Pages CMS.
 Guide headings and section introductions live in `redesign-site/content/discover-mechelen.json`.

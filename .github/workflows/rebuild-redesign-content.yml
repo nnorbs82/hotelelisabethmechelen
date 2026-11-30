@@ -9,6 +9,9 @@ on:
       - 'tools/build_redesign_content.py'
       - 'tools/build_discover_pages.py'
       - 'tools/build_production_site.py'
+      - 'tools/render_languages.cjs'
+      - 'package.json'
+      - 'package-lock.json'
       - 'tools/promote_production_site.py'
       - 'images/elisabeth/**'
       - 'logo/**'
@@ -35,6 +38,16 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        if: github.ref_name == 'main'
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install static renderer
+        if: github.ref_name == 'main'
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Build static content indexes
         run: python tools/build_redesign_content.py
