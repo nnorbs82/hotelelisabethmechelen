@@ -40,13 +40,11 @@
     "title_de": "Museum Hof van Busleyden",
     "description_de": "Entdecken Sie Kunst und Alltag im burgundischen Mechelen in einem Renaissancepalast. Kunstwerke, Objekte und persönliche Geschichten machen die Stadtgeschichte lebendig.",
     "visitTip_de": "Informieren Sie sich vor Ihrem Besuch über aktuelle Ausstellungen und Besucherinformationen.",
-    "imageCredit": {
-      "author": "Ymblanter",
-      "title": "Mechelen Hof van Busleyden seen from the eastern entrance 1.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Mechelen_Hof_van_Busleyden_seen_from_the_eastern_entrance_1.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
+    "imageAlt_en": "AI-generated visualisation inspired by Museum Hof van Busleyden",
+    "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Museum Hof van Busleyden",
+    "imageAlt_fr": "Visualisation générée par IA inspirée de Museum Hof van Busleyden",
+    "imageAlt_es": "Visualización generada por IA inspirada en Museum Hof van Busleyden",
+    "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Museum Hof van Busleyden",
     "image": {
       "filename": "images/elisabeth/attractions/hof-van-busleyden.webp",
       "url": "images/elisabeth/attractions/hof-van-busleyden.webp"
@@ -72,13 +70,11 @@
     "title_de": "Was ist los in Mechelen?",
     "description_de": "Ausstellungen, Stadtaktivitäten und saisonale Höhepunkte machen jeden Besuch anders. Entdecken Sie das aktuelle Programm von Visit Mechelen für Ihre Reisedaten.",
     "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen.",
-    "imageCredit": {
-      "author": "Michielverbeek",
-      "title": "Mechelen, straatzicht de IJzerenleen IMG 0087 2019-06-23 11.34.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Mechelen%2C_straatzicht_de_IJzerenleen_IMG_0087_2019-06-23_11.34.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
+    "imageAlt_en": "AI-generated visualisation inspired by What’s on in Mechelen",
+    "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Wat is er te doen in Mechelen?",
+    "imageAlt_fr": "Visualisation générée par IA inspirée de Que faire à Malines ?",
+    "imageAlt_es": "Visualización generada por IA inspirada en ¿Qué pasa en Malinas?",
+    "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Was ist los in Mechelen?",
     "image": {
       "filename": "images/elisabeth/attractions/mechelen-ijzerenleen.webp",
       "url": "images/elisabeth/attractions/mechelen-ijzerenleen.webp"
@@ -104,13 +100,11 @@
     "title_de": "St.-Rombouts-Turm",
     "description_de": "Erleben Sie Mechelen von oben. Der Aufstieg durch die historischen Turmräume endet auf dem Skywalk mit weitem Blick über die Stadt. Ein besonderer Auftakt für Ihren Stadtspaziergang.",
     "visitTip_de": "Der Aufstieg umfasst 538 Stufen und ist nicht rollstuhlgerecht. Prüfen Sie vorab die Ticketverfügbarkeit.",
-    "imageCredit": {
-      "author": "Ymblanter",
-      "title": "Mechelen Sint-Romboutstoren and Grote Markt 1-5 seen from the southeast.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Mechelen_Sint-Romboutstoren_and_Grote_Markt_1-5_seen_from_the_southeast.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
+    "imageAlt_en": "St Rumbold’s Tower: restored photograph of its stone crown and belfry",
+    "imageAlt_nl": "Sint-Romboutstoren: gerestaureerde foto van de stenen kroon en klokkentoren",
+    "imageAlt_fr": "Tour Saint-Rombaut : photographie restaurée de son couronnement et de son clocher",
+    "imageAlt_es": "Torre de San Rumoldo: fotografía restaurada del remate de piedra y del campanario",
+    "imageAlt_de": "St.-Rombouts-Turm: restaurierte Fotografie der steinernen Turmkrone und des Glockenturms",
     "image": {
       "filename": "images/elisabeth/attractions/st-rumbolds-tower.webp",
       "url": "images/elisabeth/attractions/st-rumbolds-tower.webp"
@@ -136,13 +130,11 @@
     "title_de": "Technopolis",
     "description_de": "Ein Tag zum Ausprobieren, Experimentieren und Fragenstellen: Im Wissenschaftszentrum Technopolis entdecken Kinder und Erwachsene selbst, wie Dinge funktionieren.",
     "visitTip_de": "Planen Sie Ihre Anreise zur Technologielaan und prüfen Sie Öffnungszeiten und Altersempfehlungen auf der offiziellen Website.",
-    "imageCredit": {
-      "author": "Technopolis-AF",
-      "title": "Technopolis-ingang-roze-kegel.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Technopolis-ingang-roze-kegel.jpg",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    },
+    "imageAlt_en": "AI-generated visualisation inspired by Technopolis",
+    "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Technopolis",
+    "imageAlt_fr": "Visualisation générée par IA inspirée de Technopolis",
+    "imageAlt_es": "Visualización generada por IA inspirada en Technopolis",
+    "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Technopolis",
     "image": {
       "filename": "images/elisabeth/attractions/technopolis.webp",
       "url": "images/elisabeth/attractions/technopolis.webp"

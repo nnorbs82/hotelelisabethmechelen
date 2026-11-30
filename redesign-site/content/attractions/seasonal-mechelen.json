@@ -21,11 +21,9 @@
   "title_de": "Was ist los in Mechelen?",
   "description_de": "Ausstellungen, Stadtaktivitäten und saisonale Höhepunkte machen jeden Besuch anders. Entdecken Sie das aktuelle Programm von Visit Mechelen für Ihre Reisedaten.",
   "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen.",
-  "imageCredit": {
-    "author": "Michielverbeek",
-    "title": "Mechelen, straatzicht de IJzerenleen IMG 0087 2019-06-23 11.34.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Mechelen%2C_straatzicht_de_IJzerenleen_IMG_0087_2019-06-23_11.34.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  }
+  "imageAlt_en": "AI-generated visualisation inspired by What’s on in Mechelen",
+  "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Wat is er te doen in Mechelen?",
+  "imageAlt_fr": "Visualisation générée par IA inspirée de Que faire à Malines ?",
+  "imageAlt_es": "Visualización generada por IA inspirada en ¿Qué pasa en Malinas?",
+  "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Was ist los in Mechelen?"
 }

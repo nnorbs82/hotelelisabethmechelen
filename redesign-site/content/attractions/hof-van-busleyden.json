@@ -21,11 +21,9 @@
   "title_de": "Museum Hof van Busleyden",
   "description_de": "Entdecken Sie Kunst und Alltag im burgundischen Mechelen in einem Renaissancepalast. Kunstwerke, Objekte und persönliche Geschichten machen die Stadtgeschichte lebendig.",
   "visitTip_de": "Informieren Sie sich vor Ihrem Besuch über aktuelle Ausstellungen und Besucherinformationen.",
-  "imageCredit": {
-    "author": "Ymblanter",
-    "title": "Mechelen Hof van Busleyden seen from the eastern entrance 1.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Mechelen_Hof_van_Busleyden_seen_from_the_eastern_entrance_1.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  }
+  "imageAlt_en": "AI-generated visualisation inspired by Museum Hof van Busleyden",
+  "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Museum Hof van Busleyden",
+  "imageAlt_fr": "Visualisation générée par IA inspirée de Museum Hof van Busleyden",
+  "imageAlt_es": "Visualización generada por IA inspirada en Museum Hof van Busleyden",
+  "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Museum Hof van Busleyden"
 }

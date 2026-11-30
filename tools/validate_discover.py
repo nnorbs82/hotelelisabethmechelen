@@ -28,7 +28,11 @@ for lang in LANGUAGES:
     assert canonicals==['https://hotelelisabethmechelen.com/'+name]
     assert 'id="one-night"' in live and 'discover-photo-credit' not in live
     assert len([a for tag,a in tags if tag=='img' and a.get('loading')=='lazy'])==len(items)
-    assert 'discover-credits' in live and 'creativecommons.org/licenses/by-sa/4.0/' in live
+    has_credits=any(item.get('imageCredit') and item.get('imageFile') for item in items)
+    assert ('class="container-wide discover-credits"' in live)==has_credits
+    for item in items:
+        if item.get('imageAlt_'+lang):
+            assert any(a.get('alt')==item['imageAlt_'+lang] for tag,a in tags if tag=='img'),item['id']
     assert alternatives['x-default']=='https://hotelelisabethmechelen.com/attractions.html'
     for item in items:
         title=item[f'title_{lang}'].replace('&','&amp;').replace('’','’')

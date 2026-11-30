@@ -21,11 +21,9 @@
   "title_de": "Technopolis",
   "description_de": "Ein Tag zum Ausprobieren, Experimentieren und Fragenstellen: Im Wissenschaftszentrum Technopolis entdecken Kinder und Erwachsene selbst, wie Dinge funktionieren.",
   "visitTip_de": "Planen Sie Ihre Anreise zur Technologielaan und prüfen Sie Öffnungszeiten und Altersempfehlungen auf der offiziellen Website.",
-  "imageCredit": {
-    "author": "Technopolis-AF",
-    "title": "Technopolis-ingang-roze-kegel.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Technopolis-ingang-roze-kegel.jpg",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-  }
+  "imageAlt_en": "AI-generated visualisation inspired by Technopolis",
+  "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Technopolis",
+  "imageAlt_fr": "Visualisation générée par IA inspirée de Technopolis",
+  "imageAlt_es": "Visualización generada por IA inspirada en Technopolis",
+  "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Technopolis"
 }

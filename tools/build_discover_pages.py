@@ -37,7 +37,8 @@ def build(root):
             title = local(item, 'title')
             paragraphs = local(item, 'description').split('\n\n')
             photo = item.get('imageFile') or ''
-            media = f'<div class="discover-card-media"><img src="..{e(photo)}" alt="{e(title)}" width="800" height="600" loading="lazy" decoding="async"></div>' if photo.startswith('/images/') else ''
+            image_alt = local(item, 'imageAlt') or title
+            media = f'<div class="discover-card-media"><img src="..{e(photo)}" alt="{e(image_alt)}" width="800" height="600" loading="lazy" decoding="async"></div>' if photo.startswith('/images/') else ''
             more = ''.join(f'<p>{e(p).replace(chr(10), "<br>")}</p>' for p in paragraphs[1:])
             details = f'<details class="discover-details"><summary>{e(t["read"])}</summary>{more}</details>' if more else ''
             tip = local(item, 'visitTip')
