@@ -100,14 +100,14 @@
     "title_de": "St.-Rombouts-Turm",
     "description_de": "Erleben Sie Mechelen von oben. Der Aufstieg durch die historischen Turmräume endet auf dem Skywalk mit weitem Blick über die Stadt. Ein besonderer Auftakt für Ihren Stadtspaziergang.",
     "visitTip_de": "Der Aufstieg umfasst 538 Stufen und ist nicht rollstuhlgerecht. Prüfen Sie vorab die Ticketverfügbarkeit.",
-    "imageAlt_en": "Full-height view of St Rumbold’s Tower beside the historic houses on Mechelen’s Grote Markt",
-    "imageAlt_nl": "De Sint-Romboutstoren van voet tot top naast de historische huizen aan de Grote Markt in Mechelen",
-    "imageAlt_fr": "Vue de la tour Saint-Rombaut de sa base à son sommet, à côté des maisons historiques de la Grand-Place de Malines",
-    "imageAlt_es": "Vista de la torre de San Rumoldo desde la base hasta la cima, junto a las casas históricas de la Grote Markt de Malinas",
-    "imageAlt_de": "Blick auf den St.-Rombouts-Turm vom Fuß bis zur Spitze neben den historischen Häusern am Grote Markt in Mechelen",
+    "imageAlt_en": "Full-height view of St Rumbold’s Tower and the Grote Markt in sunshine under a blue sky",
+    "imageAlt_nl": "De Sint-Romboutstoren van voet tot top en de Grote Markt in de zon onder een blauwe hemel",
+    "imageAlt_fr": "Vue de la tour Saint-Rombaut de sa base à son sommet et de la Grand-Place au soleil sous un ciel bleu",
+    "imageAlt_es": "Vista de la torre de San Rumoldo desde la base hasta la cima y de la Grote Markt al sol bajo un cielo azul",
+    "imageAlt_de": "Blick auf den St.-Rombouts-Turm vom Fuß bis zur Spitze und den Grote Markt bei Sonnenschein unter blauem Himmel",
     "image": {
-      "filename": "images/elisabeth/attractions/st-rumbolds-tower-full.webp",
-      "url": "../images/elisabeth/attractions/st-rumbolds-tower-full.webp"
+      "filename": "images/elisabeth/attractions/st-rumbolds-tower-sunny.webp",
+      "url": "../images/elisabeth/attractions/st-rumbolds-tower-sunny.webp"
     }
   },
   "technopolis": {

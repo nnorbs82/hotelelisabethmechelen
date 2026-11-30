@@ -6,14 +6,14 @@ Updated 30 November 2026. Branch: `discover-mechelen`. Not approved for launch.
 
 | Asset | Origin | Review status |
 | --- | --- | --- |
-| `images/elisabeth/attractions/st-rumbolds-tower-full.webp` | Actual photograph by Laura Paredis, licensed through Pexels | Full-height tower beside the Grote Markt. Replaces the rejected close-up. No AI changes to architecture; owner visual review still required. |
+| `images/elisabeth/attractions/st-rumbolds-tower-sunny.webp` | AI-assisted summer/weather edit of the Laura Paredis photograph licensed through Pexels | Full-height tower beside the Grote Markt in sunshine. Replaces the rejected gloomy photograph. Owner visual review still required. |
 | `images/elisabeth/attractions/hof-van-busleyden.webp` | Text-generated illustration | Draft only. Arcade details and courtyard arrangement are approximate, not verified as a documentary view. |
 | `images/elisabeth/attractions/technopolis.webp` | Text-generated illustration | Draft only. Entrance/signage differ from the reference photograph; must be corrected or replaced before an accurate-location launch. |
 | `images/elisabeth/attractions/mechelen-ijzerenleen.webp` | Text-generated illustration | Draft only. Streetscape and facade sequence are approximate; not a verified view from a specific position. |
 
 All selected assets are local WebP files. The three text-generated images have translated alt text describing them as AI visualisations. The tower alt text describes the full-height view and its actual surroundings. The earlier CC BY-SA photos and their associated credit records have been replaced, so the conditional photography-credits section is no longer rendered. The five pre-existing hotel-provided attraction images were not changed or relicensed. Removing photographer attribution is not a claim that AI imagery proves first-hand local experience.
 
-The initial text-generated tower was rejected because it invented architecture. The later public-domain-photo restoration was also rejected because it showed only the crown and belfry. Both are superseded by the real full-height photograph below. Do not present the remaining approximate illustration drafts as verified photographs of the venues.
+The initial text-generated tower was rejected because it invented architecture. The later public-domain-photo restoration was also rejected because it showed only the crown and belfry. The unedited full-height photograph was then rejected for its gloomy winter appearance. These versions are superseded by the sunny photo-based edit below. Do not present the remaining approximate illustration drafts as verified photographs of the venues.
 
 ## Selected tower source
 
@@ -22,13 +22,17 @@ The initial text-generated tower was rejected because it invented architecture. 
 - Source date: 4 August 2022; location listed as Mechelen, Belgium.
 - Original download: https://images.pexels.com/photos/13095192/pexels-photo-13095192.jpeg?cs=srgb&dl=pexels-laura-paredis-1047081-13095192.jpg&fm=jpg
 - Licence checked 30 November 2026: https://www.pexels.com/license/ allows website use, modification and use without attribution. No guest-facing credit is required. Source retained here for provenance.
-- Changes: proportional resize from 4000 × 2667 to 1600 × 1067 and WebP encoding only. No generated or reconstructed architecture.
-- Presentation: the 3:2 photograph fills the existing 4:3 card, anchored to the left. Only the right side of the square is cropped; the entire vertical photograph remains visible. Tower hover enlargement is disabled so its base and crown stay in view. The new filename avoids reusing a cached close-up.
-- The dated photograph records the actual architecture and square, not current street furniture or access arrangements.
+- Changes: built-in image generation edited the source into a sunny early-summer scene with blue sky, warm illumination and green foliage, removing foreground figures and parked cars. The real photograph anchors the full-height tower, viewpoint and surrounding facades. AI editing may alter fine details; this is an edited photograph, not an unmodified documentary capture. Output 1536 × 1024, converted to WebP.
+- Presentation: the 3:2 photograph fills the existing 4:3 card, anchored to the left. Only the right side of the square is cropped; the entire vertical photograph remains visible. Tower hover enlargement is disabled so its base and crown stay in view. The new filename avoids reusing either rejected image from browser cache.
+- The source records actual architecture and the square. The edited weather, foliage, people and street presentation are illustrative and do not establish current conditions or access arrangements.
+
+## Selected tower edit prompt
+
+Use case: lighting-weather. Edit target: the supplied actual photograph of St Rumbold's Tower and Grote Markt in Mechelen. Create a beautiful, bright, inviting early-summer travel photograph for an elegant hotel website. Transform the gloomy flat winter atmosphere into a clear sunny day: a clean rich natural BLUE SKY, no overcast haze, warm direct late-morning SUNSHINE illuminating the limestone tower and historic facades, believable light and crisp soft-edged shadows, bright exposure without blown stone highlights. Existing trees have fresh green summer leaves, restrained and not hiding the tower base. Remove the foreground seated people and distracting parked cars, retain a few unobtrusive distant pedestrians in light summer clothes for real-life scale. Preserve EXACT actual architecture, the tower's distinctive flat crenellated crown, proportions, all windows, buttresses, masonry patterns, neighboring stepped gables, facade order and existing street perspective. This is a photographic weather/season edit, NOT a new imagined building. Keep the camera position and 3:2 landscape framing, with the FULL TOWER from street-level base through crown and flags visibly inside the image, plenty of sky above and paving below; do not crop any part of the tower. Tower remains in the left third as in the photo so it fits a left-anchored 4:3 website card. Natural authentic limestone texture and believable colors, crisp professional photography, no dark grey grading, no HDR, no oversaturation, no dramatic fantasy lighting, no added architecture or landmarks, no text overlay or watermark.
 
 ## Generation prompts for remaining illustrations
 
-Mode: built-in image generation tool. No API/CLI fallback was used. The selected tower image is not generated.
+Mode: built-in image generation tool. No API/CLI fallback was used. The selected tower uses the source photograph as an edit target; the other three illustrations were generated from text.
 
 ### hof-van-busleyden
 
