@@ -24,6 +24,11 @@ for lang in LANGUAGES:
     alternatives={a['hreflang']:a['href'] for tag,a in tags if tag=='link' and a.get('rel')=='alternate'}
     for other in LANGUAGES:
         assert alternatives[other]=='https://hotelelisabethmechelen.com/'+route(other),(lang,other)
+    canonicals=[a['href'] for tag,a in tags if tag=='link' and a.get('rel')=='canonical']
+    assert canonicals==['https://hotelelisabethmechelen.com/'+name]
+    assert 'id="one-night"' in live and 'discover-photo-credit' not in live
+    assert len([a for tag,a in tags if tag=='img' and a.get('loading')=='lazy'])==len(items)
+    assert 'discover-credits' in live and 'creativecommons.org/licenses/by-sa/4.0/' in live
     assert alternatives['x-default']=='https://hotelelisabethmechelen.com/attractions.html'
     for item in items:
         title=item[f'title_{lang}'].replace('&','&amp;').replace('’','’')

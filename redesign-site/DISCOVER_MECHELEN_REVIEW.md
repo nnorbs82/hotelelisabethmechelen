@@ -10,7 +10,7 @@ Open `redesign-site/attractions.html` or the generated `dist/attractions.html`.
 The guide extends the existing Attractions collection, separate from hotel Packages.
 Six sections cover museums, landmarks, boat trips/walks, food/drink, families and events.
 All nine entries now have photographs. The four added photographs show the actual
-locations and use CC BY-SA 4.0 images with source and license links below each image.
+locations and use CC BY-SA 4.0 images with source and license links in an expandable photography section at the bottom.
 Photo credits can be updated alongside images in the same CMS collection.
 
 All five current site languages have complete pre-rendered pages, language links and
@@ -46,7 +46,9 @@ These derived image assets retain CC BY-SA 4.0. No AI-generated scenes were used
 
 - `hof-van-busleyden.webp`: Mechelen Hof van Busleyden seen from the eastern entrance 1.jpg, Ymblanter. Source: https://commons.wikimedia.org/wiki/File:Mechelen_Hof_van_Busleyden_seen_from_the_eastern_entrance_1.jpg
 - `technopolis.webp`: Technopolis-ingang-roze-kegel.jpg, Technopolis-AF. Source: https://commons.wikimedia.org/wiki/File:Technopolis-ingang-roze-kegel.jpg
-- `st-rumbolds-tower.webp`: Sint-Romboutstoren 8 augustus 2020.jpg, SPQRobin. Source: https://commons.wikimedia.org/wiki/File:Sint-Romboutstoren_8_augustus_2020.jpg
+- `st-rumbolds-tower.webp`: Mechelen Sint-Romboutstoren and Grote Markt 1-5 seen from the southeast.jpg, Ymblanter. Source: https://commons.wikimedia.org/wiki/File:Mechelen_Sint-Romboutstoren_and_Grote_Markt_1-5_seen_from_the_southeast.jpg
 - `mechelen-ijzerenleen.webp`: Mechelen, straatzicht de IJzerenleen IMG 0087 2019-06-23 11.34.jpg, Michielverbeek. Source: https://commons.wikimedia.org/wiki/File:Mechelen%2C_straatzicht_de_IJzerenleen_IMG_0087_2019-06-23_11.34.jpg
 
 License: https://creativecommons.org/licenses/by-sa/4.0/
+
+See `DISCOVER_MECHELEN_SEO_REVIEW.md` for completed work, keyword hypotheses and remaining evidence.

@@ -38,14 +38,6 @@ def build(root):
             paragraphs = local(item, 'description').split('\n\n')
             photo = item.get('imageFile') or ''
             media = f'<div class="discover-card-media"><img src="..{e(photo)}" alt="{e(title)}" width="800" height="600" loading="lazy" decoding="async"></div>' if photo.startswith('/images/') else ''
-            if media and item.get('imageCredit'):
-                credit = item['imageCredit']
-                source_url, license_url = safe_url(credit.get('source')), safe_url(credit.get('licenseUrl'))
-                credit_label = {'en':'Photo','nl':'Foto','fr':'Photo','es':'Foto','de':'Foto'}[lang]
-                changes = {'en':'Resized; WebP conversion; display crop.', 'nl':'Verkleind; WebP-conversie; bijgesneden weergave.', 'fr':'Redimensionnée ; conversion WebP ; recadrage à l’affichage.', 'es':'Redimensionada; conversión a WebP; recorte de presentación.', 'de':'Verkleinert; WebP-Konvertierung; Bildausschnitt.'}[lang]
-                adapted = {'en':'adapted','nl':'bewerkt','fr':'adaptée','es':'adaptada','de':'bearbeitet'}[lang]
-                attribution = f'<figcaption class="discover-photo-credit">{credit_label}: <a href="{e(source_url)}" target="_blank" rel="noopener noreferrer" title="{e(credit.get("title"))}">{e(credit.get("author"))}</a> · <a href="{e(license_url)}" target="_blank" rel="license noopener noreferrer">{e(credit.get("license"))}</a> · <span title="{e(changes)}">{adapted}</span></figcaption>'
-                media = f'<figure class="discover-card-figure">{media}{attribution}</figure>'
             more = ''.join(f'<p>{e(p).replace(chr(10), "<br>")}</p>' for p in paragraphs[1:])
             details = f'<details class="discover-details"><summary>{e(t["read"])}</summary>{more}</details>' if more else ''
             tip = local(item, 'visitTip')
@@ -56,7 +48,7 @@ def build(root):
             if item.get('address'):
                 url = 'https://www.google.com/maps/dir/?' + urlencode({'api':1,'origin':'Hotel Elisabeth, Goswin de Stassartstraat 26, Mechelen','destination':item['address']})
                 directions = f'<a class="discover-link secondary" href="{e(url)}" target="_blank" rel="noopener noreferrer">{e(t["directions"])}</a>'
-            return f'''<article class="discover-card {'has-image' if media else 'text-card'}" id="{e(item['id'])}">{media}<div class="discover-card-copy"><h3>{e(title)}</h3><p>{e(paragraphs[0])}</p>{details}{tip}<div class="discover-card-links">{link}{directions}</div></div></article>'''
+            return f'''<article class="discover-card {'has-image' if media else 'text-card'}" id="{e(item['id'])}">{media}<div class="discover-card-copy"><h3>{e(title)}</h3><p class="discover-card-description">{e(paragraphs[0])}</p><div class="discover-card-extra">{details}{tip}<div class="discover-card-links">{link}{directions}</div></div></div></article>'''
         groups = []
         nav = []
         for index, category in enumerate(CATEGORIES):
@@ -65,21 +57,33 @@ def build(root):
                 continue
             nav.append(f'<a href="#{category}">{e(t["categories"][index])}</a>')
             groups.append(f'''<section class="discover-section" id="{category}" aria-labelledby="heading-{category}"><div class="discover-section-heading"><h2 id="heading-{category}">{e(t['categories'][index])}</h2><p>{e(t['categoryIntro'][index])}</p></div><div class="discover-grid count-{len(selected)}">{''.join(card(item) for item in selected)}</div></section>''')
+        credits = []
+        for item in items:
+            credit = item.get('imageCredit')
+            if not credit or not item.get('imageFile'): continue
+            credits.append(f'<li><strong>{e(local(item, "title"))}</strong>: <a href="{e(safe_url(credit.get("source")))}" target="_blank" rel="noopener noreferrer">{e(credit.get("title"))}</a> · {e(credit.get("author"))} · <a href="{e(safe_url(credit.get("licenseUrl")))}" target="_blank" rel="license noopener noreferrer">{e(credit.get("license"))}</a>.</li>')
+        credit_block = f'<div class="container-wide discover-credits"><details><summary>{e(t["photoCredits"])}</summary><p>{e(t["photoChanges"])}</p><ul>{"".join(credits)}</ul></details></div>' if credits else ''
+        itinerary = '<section class="discover-itinerary container-wide" id="one-night" aria-labelledby="itinerary-heading"><p class="eyebrow">'+e(t['itineraryLabel'])+'</p><h2 id="itinerary-heading">'+e(t['itineraryTitle'])+'</h2><p class="discover-itinerary-intro">'+e(t['itineraryIntro'])+'</p><div class="discover-itinerary-grid">'
+        for step in t['itinerarySteps']:
+            itinerary += f'<div><h3>{e(step["title"])}</h3><p>{e(step["body"])}</p><a class="discover-link" href="{e(step["href"])}">{e(step["link"])}</a></div>'
+        itinerary += '</div></section>'
         main = f'''<main id="main-content" tabindex="-1">
 <section class="discover-hero"><img src="../headers/attractions.webp" alt="" width="800" height="600" fetchpriority="high"><div class="container-wide discover-hero-copy"><p class="eyebrow">{e(t['eyebrow'])}</p><h1>{e(t['hero']).replace(chr(10),'<br>')}</h1><p>{e(t['intro'])}</p><a class="btn" href="#discover-guide">{e(t['name'])}</a></div></section>
 <section class="discover-intro container-wide" id="discover-guide"><p class="eyebrow">{e(t['name'])}</p><div><h2>{e(t['browse'])}</h2><p>{e(t['browseIntro'])}</p></div></section>
 <nav class="discover-jump" aria-label="{e(t['jump'])}"><div class="container-wide">{''.join(nav)}</div></nav>
 <div class="container-wide discover-collection">{''.join(groups)}</div>
+{itinerary}
 <section class="discover-planning"><div class="container-wide discover-planning-inner"><h2>{e(t['plan'])}</h2><div><p>{e(t['planBody'])}</p><a class="discover-link" href="info.html?lang={lang}" data-site-link>{e(t['planLink'])}</a></div></div></section>
 <section class="discover-closing"><div class="container-wide"><p class="eyebrow">Hotel Elisabeth · Mechelen</p><h2>{e(t['closing']).replace(chr(10),'<br>')}</h2><p>{e(t['closingBody'])}</p><div class="discover-closing-links"><a class="btn btn-solid" href="rooms.html?lang={lang}" data-site-link>{e(t['rooms'])}</a><a class="btn" href="mailto:info@elisabeth-hotel.be">{e(t['contact'])}</a></div></div></section>
+{credit_block}
 </main>'''
         page = shell.replace('{{MAIN}}', main)
         page = page.replace('<html lang="en">',f'<html lang="{lang}" data-guide-language="{lang}">')
         page = page.replace('actual-site attractions-page','actual-site attractions-page discover-page')
         page = page.replace('assets/experience-pages.css','assets/discover-mechelen.css')
         page = page.replace('assets/attractions.js','assets/discover-mechelen.js')
-        page = re.sub(r'<title>.*?</title>',f'<title>{e(t["name"])} | Hotel Elisabeth Mechelen</title>',page)
-        page = re.sub(r'<meta name="description" content="[^"]*">',f'<meta name="description" content="{e(t["intro"])}">',page)
+        page = re.sub(r'<title>.*?</title>',f'<title>{e(t["seoTitle"])}</title>',page)
+        page = re.sub(r'<meta name="description" content="[^"]*">',f'<meta name="description" content="{e(t["seoDescription"])}">',page)
         alternatives = '\n'.join(f'<link rel="alternate" hreflang="{l}" href="{route(l)}">' for l in LANGUAGES)
         page = page.replace('</head>',alternatives+'\n<link rel="alternate" hreflang="x-default" href="attractions.html">\n</head>')
         # The guide uses regular language links: every translated page works without JS.
@@ -89,10 +93,13 @@ def build(root):
         page = page.replace('Explore Mechelen',e(t['name'])).replace('Discover Mechelen',e(t['name']))
         # Only the guide link is current, including on translated routes.
         page = re.sub(r'<a ([^>]*data-discover-nav[^>]*)>', lambda m: '<a '+re.sub(r'href="[^"]*"', f'href="{route(lang)}"', m.group(1))+'>', page)
+        for key, value in t['shell'].items():
+            page = re.sub(r'(<[^>]+data-i18n="'+re.escape(key)+r'"[^>]*>)[^<]*(</[^>]+>)',lambda m:m[1]+e(value)+m[2],page)
+        page = re.sub(r'(<a[^>]+data-site-link[^>]+href=")([^"?#]+\.html)(")',lambda m:m[1]+m[2]+'?lang='+lang+m[3],page)
         # Restore x-default after changing navigation paths.
         page = re.sub(r'hreflang="x-default" href="[^"]+"','hreflang="x-default" href="attractions.html"',page)
         (source / route(lang)).write_text(page,encoding='utf-8')
-        metadata['pages'][route(lang)]={'title':f'{t["name"]} | Hotel Elisabeth Mechelen','description':t['intro']}
+        metadata['pages'][route(lang)]={'title':t['seoTitle'],'description':t['seoDescription']}
     # Keep launch metadata deterministic and synchronized with editable guide copy.
     (source / 'launch-metadata.json').write_text(json.dumps(metadata,ensure_ascii=False,indent=2)+'\n')
     print(f'Rendered Discover Mechelen: {len(items)} places, {len(LANGUAGES)} languages')
