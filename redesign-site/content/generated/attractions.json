@@ -45,14 +45,14 @@
     "title_de": "Museum Hof van Busleyden",
     "description_de": "Entdecken Sie Kunst und Alltag im burgundischen Mechelen in einem Renaissancepalast. Kunstwerke, Objekte und persönliche Geschichten machen die Stadtgeschichte lebendig.",
     "visitTip_de": "Das Museum wird als rollstuhlgerecht ausgewiesen und verfügt über barrierefreie Toiletten. Prüfen Sie Ausstellungen, Öffnungstage und den Familienrundgang vor Ihrem Besuch.",
-    "imageAlt_en": "AI-generated visualisation inspired by Museum Hof van Busleyden",
-    "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Museum Hof van Busleyden",
-    "imageAlt_fr": "Visualisation générée par IA inspirée de Museum Hof van Busleyden",
-    "imageAlt_es": "Visualización generada por IA inspirada en Museum Hof van Busleyden",
-    "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Museum Hof van Busleyden",
+    "imageAlt_en": "Detail of the alabaster Calvary relief attributed to Jehan Mone, from the Museum Hof van Busleyden collection",
+    "imageAlt_nl": "Detail van het albasten Calvariereliëf toegeschreven aan Jehan Mone, uit de collectie van Museum Hof van Busleyden",
+    "imageAlt_fr": "Détail du relief du Calvaire en albâtre attribué à Jehan Mone, dans la collection de Museum Hof van Busleyden",
+    "imageAlt_es": "Detalle del relieve del Calvario en alabastro atribuido a Jehan Mone, de la colección de Museum Hof van Busleyden",
+    "imageAlt_de": "Detail des Jehan Mone zugeschriebenen Alabasterreliefs der Kreuzigung aus der Sammlung des Museum Hof van Busleyden",
     "image": {
-      "filename": "images/elisabeth/attractions/hof-van-busleyden.webp",
-      "url": "../images/elisabeth/attractions/hof-van-busleyden.webp"
+      "filename": "images/elisabeth/attractions/hof-van-busleyden-calvary.webp",
+      "url": "../images/elisabeth/attractions/hof-van-busleyden-calvary.webp"
     }
   },
   "seasonal-mechelen": {
@@ -135,14 +135,14 @@
     "title_de": "Technopolis",
     "description_de": "Ein Tag zum Ausprobieren, Experimentieren und Fragenstellen: Im Wissenschaftszentrum Technopolis entdecken Kinder und Erwachsene selbst, wie Dinge funktionieren.",
     "visitTip_de": "Planen Sie Ihre Anreise zur Technologielaan und prüfen Sie Öffnungszeiten und Altersempfehlungen auf der offiziellen Website.",
-    "imageAlt_en": "AI-generated visualisation inspired by Technopolis",
-    "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Technopolis",
-    "imageAlt_fr": "Visualisation générée par IA inspirée de Technopolis",
-    "imageAlt_es": "Visualización generada por IA inspirada en Technopolis",
-    "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Technopolis",
+    "imageAlt_en": "Technopolis entrance, with its magenta cone and large facade lettering beneath a blue sky",
+    "imageAlt_nl": "De ingang van Technopolis, met de magenta kegel en grote gevelletters onder een blauwe hemel",
+    "imageAlt_fr": "L’entrée de Technopolis, avec son cône magenta et les grandes lettres de la façade sous un ciel bleu",
+    "imageAlt_es": "La entrada de Technopolis, con su cono magenta y las grandes letras de la fachada bajo un cielo azul",
+    "imageAlt_de": "Der Eingang von Technopolis mit dem magentafarbenen Kegel und großen Fassadenbuchstaben unter blauem Himmel",
     "image": {
-      "filename": "images/elisabeth/attractions/technopolis.webp",
-      "url": "../images/elisabeth/attractions/technopolis.webp"
+      "filename": "images/elisabeth/attractions/technopolis-official-entrance.webp",
+      "url": "../images/elisabeth/attractions/technopolis-official-entrance.webp"
     }
   },
   "attraction_1769868261502": {

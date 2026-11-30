@@ -5,7 +5,7 @@
   "link": "https://www.visitmechelen.be/en/technopolis",
   "address": "Technologielaan, Mechelen",
   "verifiedOn": "2026-11-30",
-  "imageFile": "/images/elisabeth/attractions/technopolis.webp",
+  "imageFile": "/images/elisabeth/attractions/technopolis-official-entrance.webp",
   "title_en": "Technopolis",
   "description_en": "For a day of trying, testing and asking questions, head to Technopolis. This hands-on science centre invites children and adults to discover how things work through interactive experiments.",
   "visitTip_en": "Plan your journey to Technologielaan and check opening hours and age guidance on the official website.",
@@ -21,9 +21,9 @@
   "title_de": "Technopolis",
   "description_de": "Ein Tag zum Ausprobieren, Experimentieren und Fragenstellen: Im Wissenschaftszentrum Technopolis entdecken Kinder und Erwachsene selbst, wie Dinge funktionieren.",
   "visitTip_de": "Planen Sie Ihre Anreise zur Technologielaan und prüfen Sie Öffnungszeiten und Altersempfehlungen auf der offiziellen Website.",
-  "imageAlt_en": "AI-generated visualisation inspired by Technopolis",
-  "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Technopolis",
-  "imageAlt_fr": "Visualisation générée par IA inspirée de Technopolis",
-  "imageAlt_es": "Visualización generada por IA inspirada en Technopolis",
-  "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Technopolis"
+  "imageAlt_en": "Technopolis entrance, with its magenta cone and large facade lettering beneath a blue sky",
+  "imageAlt_nl": "De ingang van Technopolis, met de magenta kegel en grote gevelletters onder een blauwe hemel",
+  "imageAlt_fr": "L’entrée de Technopolis, avec son cône magenta et les grandes lettres de la façade sous un ciel bleu",
+  "imageAlt_es": "La entrada de Technopolis, con su cono magenta y las grandes letras de la fachada bajo un cielo azul",
+  "imageAlt_de": "Der Eingang von Technopolis mit dem magentafarbenen Kegel und großen Fassadenbuchstaben unter blauem Himmel"
 }

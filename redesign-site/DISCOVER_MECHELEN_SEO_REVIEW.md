@@ -8,7 +8,7 @@ Review date: 30 November 2026. Draft branch only. Nothing in this document autho
 - Their production output has self-referencing canonical URLs, reciprocal `hreflang` (en/nl/fr/es/de plus x-default to English), and sitemap entries. Language links are normal anchors; the selected file determines the guide language rather than browser-language detection.
 - Guide content, navigation and footer translations exist in HTML before JavaScript runs. Descriptive titles and descriptions explain the visitor-guide topic, rather than relying on the decorative hero headline.
 - The draft source remains noindex. Production output is prepared for indexing after approval; being indexable does not mean Google has indexed or ranked the page. No sitemap submission or indexing request has been made for this draft.
-- Nine attraction/activity entries, local WebP images (two generated venue drafts still awaiting replacement), directions from the hotel, official visitor links, accessibility/seasonal notes and arrival/parking links.
+- Nine attraction/activity entries, local WebP images (the two generated venue drafts have been replaced with real photographs), directions from the hotel, official visitor links, accessibility/seasonal notes and arrival/parking links.
 - An original, flexible four-stage one-night itinerary now covers arrival, afternoon, evening and the following morning. Four practical questions cover rain, children, access limitations and what is included in a hotel booking. This is a suggested plan, not a package, bundled admission or claim of first-hand experience. It has no invented travel times, prices or availability.
 - Shared grid rows align images, titles, descriptions and links without truncating translations or imposing fixed title heights. Mobile cards stack naturally.
 
@@ -67,7 +67,7 @@ The existing canonical host was checked on 30 November 2026: HTTP and the HTTPS 
 
 ## Recommended completion order
 
-1. **Finish image and local-content approval.** Reject invented landmark architecture. Two venue drafts still need replacement as documented in `DISCOVER_MECHELEN_IMAGE_REVIEW.md`. Add hotel-team recommendations only after the team supplies or verifies them. Keep attractions separate from existing Packages.
+1. **Finish image and local-content approval.** Reject invented landmark architecture. Review the real museum collection and Technopolis replacements documented in `DISCOVER_MECHELEN_IMAGE_REVIEW.md`. Add hotel-team recommendations only after the team supplies or verifies them. Keep attractions separate from existing Packages.
 2. **Site-wide language foundation implemented and regression checked.** All 60 routes, metadata, reciprocal alternates, internal links, legacy language requests and booking parameters passed validation. The guide’s new itinerary, questions and practical notes are translated into all five languages. Final hotel-team wording review remains part of branch approval.
 3. **Continue without historical data, as authorized.** Use one destination per distinct visitor intent and avoid duplicate keyword pages. Collect new-domain evidence as it becomes available; no old-domain export is required. Ranking and volume claims remain unvalidated.
 4. **Finish on-page and local technical checks.** Confirm descriptive unique titles and headings, natural internal links, image dimensions/compression, preferred domain, HTTPS/redirect behavior, crawlable navigation, robots/indexing settings, sitemap and valid factual Hotel/LocalBusiness structured data where appropriate. Check the hotel details against its actual Google Business Profile. Never invent ratings, amenities or availability for schema. Measure performance rather than assuming WebP alone establishes good Core Web Vitals.
@@ -83,7 +83,7 @@ Remaining review inputs: GA4/Mews reporting details or existing configuration ev
 - Added relevant access details for boat boarding, the brewery tour, palace, Beguinage, Dyle path and museum. Avoided fixed ticket prices and promises of access or availability.
 - Added a complete evening to the suggested overnight plan and a compact visitor-question section, with jump navigation and localized internal links. These are editorial planning suggestions, not claims of a staff visit or a package. No FAQ rich-result claim is made.
 - Added a CMS file entry for all five itinerary/question translations and editable image descriptions on attraction records. Corrected the City Twin bed text in English, Dutch and French.
-- Preserved the selected imagery and tower crop. The events card now uses a sunny edit of a real Mechelen City Hall photograph. Two venue illustration drafts still require replacement before a final accurate-location launch.
+- Preserved the selected imagery and tower crop. The events card now uses a sunny edit of a real Mechelen City Hall photograph. The two venue illustration drafts have now been replaced by a real museum collection image and official Technopolis photograph; final visual approval remains pending.
 
 Visitor sources checked:
 

@@ -7,13 +7,13 @@ Updated 30 November 2026. Branch: `discover-mechelen`. Not approved for launch.
 | Asset | Origin | Review status |
 | --- | --- | --- |
 | `images/elisabeth/attractions/st-rumbolds-tower-sunny.webp` | AI-assisted summer/weather edit of the Laura Paredis photograph licensed through Pexels | Full-height tower beside the Grote Markt in sunshine. Replaces the rejected gloomy photograph. Retained as selected after Norbert asked to move on to the next stage. |
-| `images/elisabeth/attractions/hof-van-busleyden.webp` | Text-generated illustration | Draft only. Arcade details and courtyard arrangement are approximate, not verified as a documentary view. |
-| `images/elisabeth/attractions/technopolis.webp` | Text-generated illustration | Draft only. Entrance/signage differ from the reference photograph; must be corrected or replaced before an accurate-location launch. |
+| `images/elisabeth/attractions/hof-van-busleyden-calvary.webp` | Cedric Verhelst photograph of a collection artwork; CC0 photograph / public-domain artwork | Real museum collection image, shown as a detail. Replaces the approximate generated courtyard. Subject choice awaits Norbert’s visual review. |
+| `images/elisabeth/attractions/technopolis-official-entrance.webp` | Official Technopolis entrance photograph | Real exterior and lettering. Used with the venue clearly named beside the image, under its published image-use permission. Technopolis retains rights. |
 | `images/elisabeth/attractions/mechelen-city-hall-sunny.webp` | AI-assisted lighting edit of Ayman Elkandoussi’s real Mechelen City Hall photograph, Unsplash licence | Replaces the approximate generated streetscape on the What’s on card. Actual facade, flags, flowers and viewpoint retained; weather/lighting edited. |
 
-All selected assets are local WebP files. The two remaining text-generated venue images have translated alt text describing them as AI visualisations. The events card now has translated descriptions of the photographed city hall. The tower alt text describes the full-height view and its actual surroundings. The earlier CC BY-SA photos and their associated credit records have been replaced, so the conditional photography-credits section is no longer rendered. The five pre-existing hotel-provided attraction images were not changed or relicensed. Removing photographer attribution is not a claim that AI imagery proves first-hand local experience.
+All selected assets are local WebP files. The museum and Technopolis cards now use real photographs with translated descriptions of the photographed subjects. The museum image shows an artwork detail, not the building or a claim about the current exhibition layout. The events card now has translated descriptions of the photographed city hall. The tower alt text describes the full-height view and its actual surroundings. The earlier CC BY-SA photos and their associated credit records have been replaced, so the conditional photography-credits section is no longer rendered. Technopolis remains clearly named in the adjacent heading and copy in all five languages; that is a condition of its published permission, not a transfer of ownership. The five pre-existing hotel-provided attraction images were not changed or relicensed. Removing photographer attribution is not a claim that AI imagery proves first-hand local experience.
 
-The initial text-generated tower was rejected because it invented architecture. The later public-domain-photo restoration was also rejected because it showed only the crown and belfry. The unedited full-height photograph was then rejected for its gloomy winter appearance. These versions are superseded by the sunny photo-based edit below. Do not present the remaining approximate illustration drafts as verified photographs of the venues.
+The initial text-generated tower was rejected because it invented architecture. The later public-domain-photo restoration was also rejected because it showed only the crown and belfry. The unedited full-height photograph was then rejected for its gloomy winter appearance. These versions are superseded by the sunny photo-based edit below. The original museum and Technopolis generated files are superseded and no longer referenced by attraction records. Do not present them as verified photographs of the venues.
 
 ## Selected tower source
 
@@ -32,7 +32,7 @@ Use case: lighting-weather. Edit target: the supplied actual photograph of St Ru
 
 ## Generation prompts for original illustration drafts
 
-Mode: built-in image generation tool. No API/CLI fallback was used. The selected tower uses the source photograph as an edit target; the museum and Technopolis drafts were generated from text. The former streetscape illustration is superseded by the photo-based city-hall edit.
+Mode: built-in image generation tool. No API/CLI fallback was used. The selected tower uses the source photograph as an edit target; the superseded museum and Technopolis drafts were generated from text. The former streetscape illustration is superseded by the photo-based city-hall edit.
 
 ### hof-van-busleyden
 
@@ -57,8 +57,25 @@ Use case: photorealistic-natural. Create an independently composed photorealisti
 - Edit: built-in image generation lifted the dark exposure, replaced the teal grading with natural blue sky and bright sunlight, and retained the real photographic viewpoint and facade arrangement. It is an edited photograph; fine detail may change. Output 1448 × 1086, WebP quality 87, approximately 316 KiB.
 - Prompt: “Use case: lighting-weather / restrained photographic color correction. Edit this REAL photograph of Mechelen City Hall for an elegant hotel visitor guide. Preserve the exact composition, building geometry, carved Gothic facade, window shapes, statues, flag placement, lamp posts, flowers and every architectural feature. Do not invent, reconstruct, extend or relocate architecture. Make the existing daylight brighter and more welcoming: clear natural blue sky rather than teal, warm late-morning sunlight, lifted shadow detail on the beautiful stone facade, neutral true-to-life stone color, healthy natural flower colors. A realistic high-quality travel photograph on a sunny day; subtle and believable. Keep the same 4:3 landscape framing. No added people, graphics, labels, watermarks or text. No HDR, exaggerated saturation, fantasy lighting or new objects. Return only the edited photograph.”
 
-## Remaining image blockers
+## Selected museum collection photograph
 
-Hof van Busleyden and Technopolis are still approximate drafts, not launch-approved venue photographs. Searches of Pexels, Unsplash and Wikimedia Commons did not identify a suitable verified contemporary exterior photograph that permits use without attribution. The checked Commons exterior photographs require CC BY or CC BY-SA credits; the public-domain Busleyden building images found were historical drawings/photographs. Unrelated buildings and archival views have not been substituted.
+- Source: https://commons.wikimedia.org/wiki/File:Calvarieberg_-_Jehan_Mone_-_Museum_Hof_van_Busleyden_-_1.jpg
+- Original source linked by the record: https://artinflanders.be/en/artwork/0160040000
+- Photographer: Cedric Verhelst. Object: Calvarieberg, attributed to Jehan Mone; Museum Hof van Busleyden collection, accession B0105.
+- Rights checked 30 November 2026: the file page separately identifies the artwork as public domain and the photograph as CC0 1.0. No photographer credit is required. The original Art in Flanders page could not be retrieved in this session; the Commons record is the accessible image-specific rights record, not the generic metadata footer.
+- Download: https://upload.wikimedia.org/wikipedia/commons/2/20/Calvarieberg_-_Jehan_Mone_-_Museum_Hof_van_Busleyden_-_1.jpg
+- Treatment: resized from 1500 × 2000 to 1200 × 1600 and converted to WebP quality 87, with no AI edits. The existing 4:3 card shows a central detail, identified as a detail in all five alt texts. This is a collection image, not an exterior photograph or an assertion of current display availability.
+- Subject choice remains for Norbert’s review on the draft branch.
 
-Technopolis offers its own images on condition that Technopolis is clearly mentioned (https://www.technopolis.be/en/press/). That is not an unconditional no-attribution licence, so no official image has been copied under that assumption. A hotel-owned photograph or an appropriate licensed image/permission is needed to meet the current brief. AI editing of an attribution-bearing photograph would not remove its licence conditions. No photographer, attraction or hotel colleague has been contacted.
+## Selected Technopolis photograph
+
+- Source page: https://www.technopolis.be/en/directions-and-contact/
+- Photo: `Praktisch-en-rest/Gebouw-gevel/KEGEL-22.jpg`, from the official Technopolis image CDN. The page’s legacy image alt label says “Sporttentoonstelling 175”; visual inspection confirms the actual asset is the entrance with its magenta cone and large facade lettering. The website alt texts describe the image itself.
+- Download: https://technopolis-rebrand.imgix.net/Praktisch-en-rest/Gebouw-gevel/KEGEL-22.jpg?auto=format&crop=focalpoint&fit=crop&fp-x=0.3&fp-y=0.2108&ixlib=php-2.1.1&ratio=1.5003663003663&w=1440&s=1ca76f07396a1a8346d918f1ff301ba8
+- Published permission checked 30 November 2026: https://www.technopolis.be/en/press/ says photos may be used on condition that Technopolis is clearly mentioned; Technopolis retains all rights.
+- Implementation: the adjacent visible heading and copy explicitly name Technopolis in every language. We interpret this as fulfilling the stated clear-mention requirement without a separate credit caption. This is conditional permission, not CC0, an unconditional no-attribution licence, or hotel ownership. Keep the visible venue name with this photo if it is reused elsewhere.
+- Treatment: 1440 × 960, converted to WebP quality 87; no AI edits, invented lettering or architecture. Hover enlargement is disabled to preserve the photographed cone tip.
+
+## Review status
+
+Both approximate generated venue images have been replaced in the five-language guide. The selected tower and city-hall edits and five hotel-provided images remain unchanged. No image has been copied almost identically and relabelled as hotel-owned. No photographer or attraction has been contacted, and no stock image has been purchased. These replacements resolve the invented-architecture issue; final visual/content review and explicit permission to merge main are still required.

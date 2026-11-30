@@ -9,11 +9,12 @@ Do not merge or deploy this work to main until Norbert explicitly gives his fina
 Open `redesign-site/attractions.html` or the generated `dist/attractions.html`.
 The guide extends the existing Attractions collection, separate from hotel Packages.
 Six sections cover museums, landmarks, boat trips/walks, food/drink, families and events.
-All nine entries have images. The four attribution-bearing additions have now been replaced
-with sunny photo-based edits of the tower and city hall, plus two generated venue drafts.
-No photography-credit disclosure is rendered for the current records.
-The generated museum and Technopolis images still need replacement before launch;
-they are not verified documentary photographs. See `DISCOVER_MECHELEN_IMAGE_REVIEW.md`.
+All nine entries have images. The four attribution-bearing additions have been replaced
+with sunny photo-based edits of the tower and city hall, a real CC0 museum collection
+photograph and an official Technopolis entrance photograph. Technopolis is clearly named
+beside its image as required by its published permission; no separate photo-credit caption
+is rendered. The museum card now shows an artwork detail, not an invented courtyard.
+Final visual approval is still pending. See `DISCOVER_MECHELEN_IMAGE_REVIEW.md`.
 
 The guide has five pre-rendered pages. The multilingual build now extends this to all
 12 public page types (60 URLs), including language links and production hreflang/canonical
