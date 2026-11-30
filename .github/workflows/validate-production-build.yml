@@ -13,6 +13,8 @@ on:
       - 'design-preview-v2.js'
       - 'tools/*.py'
       - 'tools/*.cjs'
+      - '*admin*.html'
+      - '*test.html'
       - 'package.json'
       - 'package-lock.json'
       - 'tools/build_production_site.py'
@@ -173,3 +175,8 @@ jobs:
 
       - name: Validate static languages and booking URLs
         run: node tools/validate_languages.cjs
+
+      - name: Validate search-facing content and meeting links
+        run: |
+          python tools/validate_seo.py
+          node tools/validate_meeting_links.cjs

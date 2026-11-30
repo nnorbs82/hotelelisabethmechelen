@@ -56,7 +56,7 @@
     return `<div class="meeting-story-choice"><span class="meeting-story-choice-label">${escape(l.choose)}</span><div class="meeting-story-tabs" role="tablist" aria-label="${escape(l.choose)}">${entries.map(([id,item],index)=>{
       const name=shortName(localized(item,'name'));
       const active=id===activeMeeting;
-      return `<button type="button" role="tab" class="meeting-story-tab ${active?'active':''}" data-meeting-tab="${escape(id)}" aria-selected="${active?'true':'false'}"><span>${String(index+1).padStart(2,'0')}</span><strong>${escape(name)}</strong></button>`;
+      return `<button type="button" role="tab" id="meeting-${escape(id)}" class="meeting-story-tab ${active?'active':''}" data-meeting-tab="${escape(id)}" aria-selected="${active?'true':'false'}"><span>${String(index+1).padStart(2,'0')}</span><strong>${escape(name)}</strong></button>`;
     }).join('')}</div></div>`;
   }
 
@@ -179,7 +179,12 @@
 
   document.addEventListener('click',event=>{
     const tab=event.target.closest('[data-meeting-tab]');
-    if(tab){closePhotoViewer();activeMeeting=tab.dataset.meetingTab;render(activeMeeting);return;}
+    if(tab){
+      closePhotoViewer();activeMeeting=tab.dataset.meetingTab;render(activeMeeting);
+      history.replaceState({},'',location.pathname+location.search+`#meeting-${activeMeeting}`);
+      window.ElisabethLanguages?.sync();
+      return;
+    }
     const nav=event.target.closest('[data-story-nav]');
     if(nav){showPhoto((galleryIndex.get(activeMeeting)||0)+(nav.dataset.storyNav==='next'?1:-1));return;}
     const viewerNav=event.target.closest('[data-photo-viewer-nav]');
@@ -230,12 +235,24 @@
     });
   }
 
+  function meetingFromHash(){
+    const hash=location.hash;
+    if(!hash.startsWith('#meeting-'))return null;
+    const id=hash.slice(9);
+    return Object.prototype.hasOwnProperty.call(meetings,id)?id:null;
+  }
+
+  window.addEventListener('hashchange',()=>{
+    const id=meetingFromHash();
+    if(id&&id!==activeMeeting){closePhotoViewer();activeMeeting=id;render();}
+  });
+
   async function init(){
     translateStatic();setupForm();ensureStoryStyles();
     try{
       const [m,p]=await Promise.all([fetch(MEETINGS_PATH),fetch(PHOTOS_PATH)]);
       if(!m.ok||!p.ok)throw new Error('Meeting content unavailable');
-      meetings=await m.json();photoLibrary=await p.json();activeMeeting=Object.keys(meetings)[0]||null;render();
+      meetings=await m.json();photoLibrary=await p.json();activeMeeting=meetingFromHash()||Object.keys(meetings)[0]||null;render();
     }catch(error){console.error(error);const target=document.getElementById('meetings-list');if(target)target.innerHTML='<p class="rooms-loading">Meeting information is temporarily unavailable in this development preview.</p>';}
   }
 

@@ -196,7 +196,6 @@
     enhanced.get(input)?.shell.classList.add('is-open');
     calendar.classList.add('open');
     calendar.setAttribute('aria-hidden','false');
-    input.setAttribute('aria-expanded','true');
     renderCalendar(input.value);
   }
 
@@ -204,7 +203,6 @@
     if(!calendar?.classList.contains('open'))return;
     const input=activeInput;
     enhanced.get(input)?.shell.classList.remove('is-open');
-    input?.setAttribute('aria-expanded','false');
     calendar.classList.remove('open');
     calendar.setAttribute('aria-hidden','true');
     activeInput=null;
@@ -262,7 +260,6 @@
     shell.appendChild(glyph);
     input.classList.add('eli-date-input');
     input.setAttribute('aria-haspopup','dialog');
-    input.setAttribute('aria-expanded','false');
     input.setAttribute('autocomplete','off');
     input.dataset.eliDateEnhanced=String(index+1);
     enhanced.set(input,{shell,display,glyph});

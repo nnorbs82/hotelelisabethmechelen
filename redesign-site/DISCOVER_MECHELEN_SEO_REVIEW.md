@@ -52,7 +52,7 @@ This is outbound interest, not a reservation or revenue. GA4 enhanced measuremen
 
 Start with this useful guide and a small number of distinct follow-up themes selected from evidence, rather than many near-duplicate keyword pages. A standalone one-night page is not implemented yet; the itinerary is currently a section on the guide. Keep commercial hotel offers on the existing Packages page.
 
-The existing canonical host was checked on 30 November 2026: HTTP and the HTTPS www host both resolved to https://hotelelisabethmechelen.com/ with a successful final response. No domain settings were changed. Before an approved launch: complete the content review, validate the language URLs and sitemap on the deployed host, inspect rendering/indexability in Search Console when available, and record the first measurement date. Technical build checks do not establish Core Web Vitals or actual indexing; field performance, local Business Profile consistency, backlinks and ongoing search performance still need separate verification. Do not promise a rank or timeline.
+The existing canonical host was checked on 30 November 2026: HTTP and the HTTPS www host both resolved to https://hotelelisabethmechelen.com/ with a successful final response. No domain settings were changed. Before an approved launch: complete the content review, validate the language URLs and sitemap on the deployed host, inspect rendering/indexability in Search Console when available, and record the first measurement date. Technical build checks do not establish Core Web Vitals or actual indexing; the draft’s field performance, authenticated Business Profile consistency, backlinks and ongoing search performance still need separate verification. The live homepage baseline is recorded below. Do not promise a rank or timeline.
 
 ## Sources reviewed
 
@@ -97,3 +97,33 @@ Visitor sources checked:
 - https://www.visitmechelen.be/en/large-beguinage
 - https://www.visitmechelen.be/en/dyle-towpath
 - https://www.visitmechelen.be/en
+
+
+## Final technical audit pass - 30 November 2026
+
+- 60 production routes checked for unique titles, descriptions and canonical URLs, exactly one main heading, complete sitemap coverage, image alt attributes and working internal section targets. The existing reciprocal language/booking/consent checks remain in place.
+- Homepage and city-guide main headings now explicitly name Mechelen (Malines/Malinas in the relevant languages), preserving the existing typography and layout. This is a relevance/clarity improvement, not evidence of keyword volume or a ranking promise.
+- Found and fixed homepage meeting-room deep links: the selected room now follows the URL fragment, and changing room preserves the language and campaign query. Both room choices have real anchor IDs. A five-language regression checks selection and URL changes without sending a form.
+- Added noindex to five old admin/test HTML pages. The two prototype pages were already noindex. All seven stay out of the public sitemap; robots.txt does not prevent Google from reading their noindex tags. This is indexing control, not an access-control mechanism.
+- Converted all nine Rooftop PNGs to WebP quality 88 at their original 1448 × 1086 dimensions, retaining originals. Combined bytes fell from 18,966,122 to 1,390,652 (92.7% reduction). The homepage and meeting gallery now reference these versions.
+- Below-the-fold homepage media use lazy loading. The sum of unique eagerly requested homepage image files dropped from 2,280,262 to 398,342 bytes; total unique image files referenced by the homepage fell from 6,912,985 to 4,920,276 bytes. These are source-payload measurements, not measured network speed or Core Web Vitals.
+- Production CSS now includes the approved base design directly, and Google Fonts is linked from the HTML with preconnects. This removes the serial site-CSS → base-CSS → font-CSS import chain while preserving styling and font choices. Source preview styling is unchanged.
+- Browser review: all five guide and homepage languages fit a 390px iframe (375px usable content width with the browser scrollbar) without horizontal page overflow. English/German guide and Dutch homepage were visually reviewed. The new headlines fit; homepage images load and slideshow runs. Desktop navigation from the homepage now selects the Rooftop meeting room correctly.
+- PageSpeed’s API initially returned HTTP 429, but its official browser interface completed successfully. Live main homepage baseline on 30 November 2026: mobile Performance 93, Accessibility 90, Best Practices 100, SEO 100. Field Core Web Vitals assessment passed, with LCP 1.7s, INP 103ms and CLS 0. Lab LCP was 1.7s, TBT 0ms, CLS 0 and Speed Index 6.3s. These are measurements of the existing live main homepage, not the unpublished draft or a guarantee of search ranking. Report: https://pagespeed.web.dev/analysis/https-hotelelisabethmechelen-com/el4p1n654o5mz1kabd0ztj?form_factor=mobile
+- The live report also identified image weight, render-blocking CSS, date-field ARIA and text contrast. In addition to the payload/CSS work above, removed unsupported aria-expanded attributes from native date inputs while preserving calendar controls, and improved contrast on availability/promo/consent buttons, the room introduction and footer copyright. The colours remain within the existing palette. Browser verification confirmed the calendar opens and selecting an arrival advances an invalid earlier departure to the next day; the promotion panel accepts typed text. Computed styles confirmed the revised colours. Recheck the approved deployed branch with PageSpeed; no improved draft score is claimed.
+
+### Public business details comparison
+
+Public sources inspected: https://www.visitmechelen.be/hotel-elisabeth and the indexed Google Hotels listing https://www.google.com/travel/hotels/entity/CgsI--DVwpnX0a_FARAB . Google’s direct retrieval returned an unsupported-browser page; the indexed listing was available through search and may be stale. This is a public listing comparison, not an authenticated Google Business Profile audit.
+
+| Detail | Website / saved CMS | Public listing evidence | Action |
+| --- | --- | --- | --- |
+| Telephone | +32 15 28 84 00 | Same on Google and Visit Mechelen | Consistent |
+| Address | Goswin de Stassartstraat 26/28, 2800 Mechelen | Google and Visit Mechelen hotel listing use 28 | Keep saved hotel address; owner to confirm preferred guest-facing format before external edits |
+| Arrival / departure | 15:00 / 11:00 in the saved CMS and homepage | Indexed Google listing shows 14:00 / 10:00 | Confirm current times with Norbert before changing any public profile |
+| Hotel website | hotelelisabethmechelen.com | Visit Mechelen still links to www.elisabeth-hotel.be | Old-domain redirects are already accepted as completed; a direct link update is a useful external follow-up |
+| Rooms | 66 | Visit Mechelen says 66 | Consistent |
+
+No profile edits, listing-update requests, messages, bookings or purchases have been made. No old-domain data or access is required to continue. Keyword demand, real Google indexing, account-side analytics receipt and completed-reservation attribution remain unverified; they must not be presented as completed by a code audit. Final owner review and explicit merge/launch approval are still required.
+
+Validation commands added: `python3 tools/validate_seo.py` and `node tools/validate_meeting_links.cjs`. Both run in the production validation workflow alongside the existing language/booking, guide and accessibility checks.

@@ -23,6 +23,11 @@ PAGE_META = META['pages']
 LANGUAGES = ('en', 'nl', 'fr', 'es', 'de')
 TRANSLATED_META = json.loads((SOURCE / 'seo-translations.json').read_text(encoding='utf-8'))
 BASE_ROUTES = [route for route in PAGE_META if not re.search(r'-(nl|fr|es|de)\.html$', route)]
+BASE_CSS = (ROOT / 'design-preview-v2.css').read_text(encoding='utf-8')
+FONT_IMPORT = re.search(r"@import url\('([^']+)'\);", BASE_CSS)
+if not FONT_IMPORT or not FONT_IMPORT[1].startswith('https://fonts.googleapis.com/'):
+    raise ValueError('Expected the existing Google Fonts stylesheet in the base design')
+FONT_URL = FONT_IMPORT[1]
 
 
 def language_route(base: str, lang: str) -> str:
@@ -115,6 +120,9 @@ def inject_meta(text: str, route: str, base: str, lang: str) -> str:
         text = text.replace('</title>', '</title>\n  <meta name="robots" content="index,follow,max-image-preview:large">', 1)
 
     extras = [
+        '<link rel="preconnect" href="https://fonts.googleapis.com">',
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
+        f'<link rel="stylesheet" href="{html.escape(FONT_URL, quote=True)}">',
         f'<link rel="canonical" href="{canonical}">',
         *[f'<link rel="alternate" hreflang="{other}" href="{canonical_url(language_route(base, other))}">' for other in LANGUAGES],
         f'<link rel="alternate" hreflang="x-default" href="{canonical_url(base)}">',
@@ -183,7 +191,11 @@ def build(target: Path):
     preview_js.write_text(remove_star_rating_claims(preview_js.read_text(encoding='utf-8')), encoding='utf-8')
 
     css = target / 'assets' / 'site.css'
-    text = css.read_text(encoding='utf-8').replace("../../design-preview-v2.css", "../design-preview-v2.css")
+    # Preserve the approved CSS order while removing two serial @import requests.
+    # Fonts are discoverable from HTML; the base design is in the site stylesheet.
+    base_css = BASE_CSS.replace(FONT_IMPORT[0], '', 1)
+    text = css.read_text(encoding='utf-8').replace(
+        "@import url('../../design-preview-v2.css');", base_css, 1)
     css.write_text(text, encoding='utf-8')
 
     for path in (target / 'content' / 'generated').glob('*.json'):

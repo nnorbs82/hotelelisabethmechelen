@@ -41,4 +41,6 @@ Commands: `node tools/validate_languages.cjs`, `python3 tools/validate_accessibi
 
 The guide itinerary and visitor questions can now be edited in Pages CMS under “Discover Mechelen - itineraries & questions”, with one group per language. Practical attraction notes remain under “Discover Mechelen”. Both are rendered as static translated content by the existing build.
 
-Account check on 30 November 2026: Google Analytics opened at a Google sign-in screen in the available browser; no authenticated account, property receipt, Mews integration or completed-booking event has been inspected. Source-side automated checks do not establish account-side receipt.
+Earlier account check on 30 November 2026: Google verification cleared, but Analytics displayed an internal error and incomplete property controls. Event receipt, Mews integration and completed-booking reporting have not been verified. This SEO audit did not retry that failed account session. Source-side automated checks do not establish account-side receipt.
+
+Final technical audit, performance payload reductions and public-listing discrepancies are recorded in `DISCOVER_MECHELEN_SEO_REVIEW.md`. All five guide languages fit the mobile review frame without horizontal overflow. New tests cover unique metadata, sitemap/anchor integrity, utility-page noindex and meeting-room deep links.

@@ -13,6 +13,7 @@
 /* Homepage: the sideways reveal now uncovers real rooms, not prototype messaging. */
 .home-room-back{display:flex;align-items:center;background:var(--mist)}
 .home-room-back .home-room-inner{width:100%}
+.home-room-back .lead{color:#606560}
 .home-room-back .section-head{margin-bottom:34px}
 .home-room-back .section-head h2{font-size:clamp(46px,5.5vw,82px)}
 .home-room-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -163,6 +164,9 @@
 .booking-form [hidden]{display:none!important}
 .booking-form{margin:0}
 .booking-error{color:#8b2626;font-size:13px;margin:12px 0 0}
+.booking-submit,.promo-entry button{background:var(--sage-dark)}
+.booking-submit:hover,.promo-entry button:hover{background:var(--graphite)}
+.footer-bottom{color:rgba(255,255,255,.64)}
 .promo-toggle:focus-visible,.promo-entry button:focus-visible,[data-promo-remove]:focus-visible{outline:2px solid var(--sage-dark);outline-offset:3px}
 @media(max-width:760px){.booking-foot{align-items:flex-start;gap:12px}.promo-toggle{font-size:11px;padding-top:0}.booking-foot .booking-note{max-width:45%;font-size:8px;text-align:right;padding-top:3px}.promo-panel{padding:17px}.promo-help-row small{font-size:10px}}
 /* Language choices are crawlable links on the generated multilingual pages. */
