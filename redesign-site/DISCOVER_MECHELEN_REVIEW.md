@@ -10,9 +10,9 @@ Open `redesign-site/attractions.html` or the generated `dist/attractions.html`.
 The guide extends the existing Attractions collection, separate from hotel Packages.
 Six sections cover museums, landmarks, boat trips/walks, food/drink, families and events.
 All nine entries have images. The four attribution-bearing additions have now been replaced
-with a sunny edit of a Pexels-licensed tower photograph and three generated illustration drafts.
+with sunny photo-based edits of the tower and city hall, plus two generated venue drafts.
 No photography-credit disclosure is rendered for the current records.
-The generated museum, Technopolis and streetscape images need factual review before launch;
+The generated museum and Technopolis images still need replacement before launch;
 they are not verified documentary photographs. See `DISCOVER_MECHELEN_IMAGE_REVIEW.md`.
 
 The guide has five pre-rendered pages. The multilingual build now extends this to all

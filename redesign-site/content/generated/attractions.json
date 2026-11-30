@@ -75,14 +75,14 @@
     "title_de": "Was ist los in Mechelen?",
     "description_de": "Ausstellungen, Stadtaktivitäten und saisonale Höhepunkte machen jeden Besuch anders. Entdecken Sie das aktuelle Programm von Visit Mechelen für Ihre Reisedaten.",
     "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen.",
-    "imageAlt_en": "AI-generated visualisation inspired by What’s on in Mechelen",
-    "imageAlt_nl": "AI-gegenereerde visualisatie geïnspireerd op Wat is er te doen in Mechelen?",
-    "imageAlt_fr": "Visualisation générée par IA inspirée de Que faire à Malines ?",
-    "imageAlt_es": "Visualización generada por IA inspirada en ¿Qué pasa en Malinas?",
-    "imageAlt_de": "KI-generierte Visualisierung, inspiriert von Was ist los in Mechelen?",
+    "imageAlt_en": "Sunlit Gothic facade of Mechelen City Hall with flags and flowers on the Grote Markt",
+    "imageAlt_nl": "Zonovergoten gotische gevel van het stadhuis van Mechelen met vlaggen en bloemen op de Grote Markt",
+    "imageAlt_fr": "Façade gothique ensoleillée de l’hôtel de ville de Malines, avec drapeaux et fleurs sur la Grand-Place",
+    "imageAlt_es": "Fachada gótica del ayuntamiento de Malinas al sol, con banderas y flores en la Grote Markt",
+    "imageAlt_de": "Sonnige gotische Fassade des Mechelner Rathauses mit Fahnen und Blumen am Grote Markt",
     "image": {
-      "filename": "images/elisabeth/attractions/mechelen-ijzerenleen.webp",
-      "url": "../images/elisabeth/attractions/mechelen-ijzerenleen.webp"
+      "filename": "images/elisabeth/attractions/mechelen-city-hall-sunny.webp",
+      "url": "../images/elisabeth/attractions/mechelen-city-hall-sunny.webp"
     }
   },
   "st-rumbolds-tower": {

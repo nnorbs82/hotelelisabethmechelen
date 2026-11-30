@@ -34,9 +34,11 @@ Commands: `node tools/validate_languages.cjs`, `python3 tools/validate_accessibi
 ## Still needed before launch / measurement
 
 1. Hotel-team review of translated content and local recommendations. Existing commercial copy and legal terms have not been reinterpreted as part of this migration.
-2. Factual approval or correction of the three remaining generated attraction illustration drafts described in `DISCOVER_MECHELEN_IMAGE_REVIEW.md`. The sunny tower edit is kept as selected.
+2. Replacement of the two remaining generated venue illustration drafts described in `DISCOVER_MECHELEN_IMAGE_REVIEW.md`. The sunny tower edit is kept as selected; the events card now uses a real city-hall photograph with a lighting edit.
 3. New-domain measurement when reports become available. Norbert confirmed the `.com` property was just added, old `.be` data is unavailable and redirects are completed. Continue without historical data; it is not a launch prerequisite. Future reports can refine priorities. No search volumes or ranking guarantees have been invented.
 4. Account-side verification of GA4 event receipt, Mews completed-booking/revenue reporting and cross-domain attribution. Existing GA4 enhanced measurement may also log generic outbound clicks; do not count both as separate bookings.
 5. Final branch review and Norbert's explicit approval. Then deploy, inspect representative live URLs in Search Console and submit the new sitemap.
 
 The guide itinerary and visitor questions can now be edited in Pages CMS under “Discover Mechelen - itineraries & questions”, with one group per language. Practical attraction notes remain under “Discover Mechelen”. Both are rendered as static translated content by the existing build.
+
+Account check on 30 November 2026: Google Analytics opened at a Google sign-in screen in the available browser; no authenticated account, property receipt, Mews integration or completed-booking event has been inspected. Source-side automated checks do not establish account-side receipt.
