@@ -120,7 +120,7 @@ Public sources inspected: https://www.visitmechelen.be/hotel-elisabeth and the i
 | --- | --- | --- | --- |
 | Telephone | +32 15 28 84 00 | Same on Google and Visit Mechelen | Consistent |
 | Address | Goswin de Stassartstraat 26/28, 2800 Mechelen | Google and Visit Mechelen hotel listing use 28 | Keep saved hotel address; owner to confirm preferred guest-facing format before external edits |
-| Arrival / departure | 15:00 / 11:00 in the saved CMS and homepage | Indexed Google listing shows 14:00 / 10:00 | Confirm current times with Norbert before changing any public profile |
+| Arrival / departure | 15:00 / 11:00 in the saved CMS and homepage | Indexed Google listing shows 14:00 / 10:00 | Norbert confirmed on 30 November 2026 that 15:00 / 11:00 are correct. Keep website times; the external listing needs correction when authorized. |
 | Hotel website | hotelelisabethmechelen.com | Visit Mechelen still links to www.elisabeth-hotel.be | Old-domain redirects are already accepted as completed; a direct link update is a useful external follow-up |
 | Rooms | 66 | Visit Mechelen says 66 | Consistent |
 

@@ -79,3 +79,18 @@ Use case: photorealistic-natural. Create an independently composed photorealisti
 ## Review status
 
 Both approximate generated venue images have been replaced in the five-language guide. The selected tower and city-hall edits and five hotel-provided images remain unchanged. No image has been copied almost identically and relabelled as hotel-owned. No photographer or attraction has been contacted, and no stock image has been purchased. These replacements resolve the invented-architecture issue; final visual/content review and explicit permission to merge main are still required.
+
+
+## Museum replacement search - 30 November 2026
+
+Norbert requested a better Museum Hof van Busleyden photo. A sunny exterior is the preferred replacement for the collection detail. The current website image has not yet been changed because the suitable exterior photographs checked require attribution or additional permission, while Norbert’s no-required-attribution instruction remains in force. No contact or permission request has been sent.
+
+Recommended review candidate: `Buitenaanzicht Museum Hof van Busleyden.jpg` (1620 × 1080), showing the real red-brick museum facade, stone arcades and courtyard in sunshine under blue sky. This is a 2018 photograph and predates the redesigned gardens; do not describe it as a photograph of the current planting.
+
+- File record: https://commons.wikimedia.org/wiki/File:Buitenaanzicht_Museum_Hof_van_Busleyden.jpg
+- Original: https://upload.wikimedia.org/wikipedia/commons/d/d2/Buitenaanzicht_Museum_Hof_van_Busleyden.jpg
+- Credited creator/uploader: Hof van Busleyden; source marked own work.
+- Image-specific Commons API metadata checked: CC BY-SA 4.0, `AttributionRequired: true`, licence https://creativecommons.org/licenses/by-sa/4.0 . This is not CC0 and must not be used without the required credit/licence information or separate permission.
+- Possible implementation, only if Norbert accepts the change to his credit preference: one unobtrusive Photo credits link to a proper attribution page in the footer, without a caption beneath the museum photograph. Alternatively request separate permission for use without attribution.
+
+The museum’s press page directs high-resolution-image enquiries to Femke Bolsens (femke.bolsens@mechelen.be): https://www.hofvanbusleyden.be/en/press . No email is authorized or sent by this record.
