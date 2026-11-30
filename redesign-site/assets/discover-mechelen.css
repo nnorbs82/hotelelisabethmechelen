@@ -26,6 +26,8 @@
 .discover-card-media{aspect-ratio:4/3;overflow:hidden;background:var(--mist)}
 .discover-card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
 .discover-card:hover .discover-card-media img{transform:scale(1.025)}
+/* The wider photograph keeps the tower's full height inside the 4:3 card. */
+#st-rumbolds-tower .discover-card-media img{object-position:left center;transform:none;transition:none}
 .discover-card-copy{padding-top:26px}
 .discover-card h3{font-family:var(--display);font-size:clamp(28px,2.8vw,40px);font-weight:400;letter-spacing:-.035em;line-height:1.12;margin:0 0 18px}
 .discover-card p{font-size:16px;line-height:1.8;margin:0 0 20px;color:#555b54}

@@ -6,31 +6,29 @@ Updated 30 November 2026. Branch: `discover-mechelen`. Not approved for launch.
 
 | Asset | Origin | Review status |
 | --- | --- | --- |
-| `images/elisabeth/attractions/st-rumbolds-tower.webp` | AI-assisted restoration and reframing of a public-domain photograph | Replaced the rejected invented tower. Uses a closer view of the real crown and belfry; owner visual review still required. |
+| `images/elisabeth/attractions/st-rumbolds-tower-full.webp` | Actual photograph by Laura Paredis, licensed through Pexels | Full-height tower beside the Grote Markt. Replaces the rejected close-up. No AI changes to architecture; owner visual review still required. |
 | `images/elisabeth/attractions/hof-van-busleyden.webp` | Text-generated illustration | Draft only. Arcade details and courtyard arrangement are approximate, not verified as a documentary view. |
 | `images/elisabeth/attractions/technopolis.webp` | Text-generated illustration | Draft only. Entrance/signage differ from the reference photograph; must be corrected or replaced before an accurate-location launch. |
 | `images/elisabeth/attractions/mechelen-ijzerenleen.webp` | Text-generated illustration | Draft only. Streetscape and facade sequence are approximate; not a verified view from a specific position. |
 
-All selected assets are local WebP files. The three text-generated images have translated alt text describing them as AI visualisations. The tower alt text describes a restored photograph. The earlier CC BY-SA photos and their associated credit records have been replaced, so the conditional photography-credits section is no longer rendered. The five pre-existing hotel-provided attraction images were not changed or relicensed. Removing photographer attribution is not a claim that AI imagery proves first-hand local experience.
+All selected assets are local WebP files. The three text-generated images have translated alt text describing them as AI visualisations. The tower alt text describes the full-height view and its actual surroundings. The earlier CC BY-SA photos and their associated credit records have been replaced, so the conditional photography-credits section is no longer rendered. The five pre-existing hotel-provided attraction images were not changed or relicensed. Removing photographer attribution is not a claim that AI imagery proves first-hand local experience.
 
-The initial text-generated tower was rejected because it invented architecture. A subsequent reference-guided trial was not selected. The final selected tower is a faithful restoration/reframing using only the public-domain source below. If exact detail cannot be retained in an AI restoration, use the actual source crop or a hotel-owned photograph instead. Do not present the remaining approximate illustration drafts as verified photographs of the venues.
+The initial text-generated tower was rejected because it invented architecture. The later public-domain-photo restoration was also rejected because it showed only the crown and belfry. Both are superseded by the real full-height photograph below. Do not present the remaining approximate illustration drafts as verified photographs of the venues.
 
-## Tower source
+## Selected tower source
 
-- Source: https://commons.wikimedia.org/wiki/File:Sint-Romboutstoren_Mechelen_b.JPG
-- Photographer credited by the source: WO2~commonswiki (assumed based on copyright claims).
-- Source date: 10 September 2006.
-- Source rights statement checked 30 November 2026: copyright holder releases the work into the public domain worldwide, with a fallback grant for any purpose without conditions where public-domain release is not possible.
-- The dated photograph verifies the tower's architecture, not current street furniture, opening access or today's visitor experience.
-- Changes: AI-assisted clarity/exposure/sky restoration, architectural crop, WebP conversion. No attribution notice is required by the source's stated grant. Source retained here for provenance rather than as a guest-facing credit.
+- Source: https://www.pexels.com/photo/townhouses-on-square-in-city-13095192/
+- Photographer: Laura Paredis.
+- Source date: 4 August 2022; location listed as Mechelen, Belgium.
+- Original download: https://images.pexels.com/photos/13095192/pexels-photo-13095192.jpeg?cs=srgb&dl=pexels-laura-paredis-1047081-13095192.jpg&fm=jpg
+- Licence checked 30 November 2026: https://www.pexels.com/license/ allows website use, modification and use without attribution. No guest-facing credit is required. Source retained here for provenance.
+- Changes: proportional resize from 4000 × 2667 to 1600 × 1067 and WebP encoding only. No generated or reconstructed architecture.
+- Presentation: the 3:2 photograph fills the existing 4:3 card, anchored to the left. Only the right side of the square is cropped; the entire vertical photograph remains visible. Tower hover enlargement is disabled so its base and crown stay in view. The new filename avoids reusing a cached close-up.
+- The dated photograph records the actual architecture and square, not current street furniture or access arrangements.
 
-## Generation prompts
+## Generation prompts for remaining illustrations
 
-Mode: built-in image generation tool. No API/CLI fallback was used.
-
-### Selected tower restoration
-
-Use case: lighting-weather / faithful photographic restoration. Edit the supplied PUBLIC-DOMAIN real photograph of St Rumbold's Tower in Mechelen. This is an accuracy-critical architectural image: KEEP THE ACTUAL TOWER EXACTLY AS PHOTOGRAPHED, its width, all openings, buttresses, shields, parapet and blunt rectangular crown. No redesign, no added carved elements, no spire, no invented windows, no invented street. Improve image clarity, natural stone texture, white balance and exposure to look like a clean modern professional travel photograph. Make the sky a natural lighter blue with a few soft small white clouds, keep realistic sunny light and believable existing building shadows. Composition: landscape 4:3, a tasteful closer architectural crop of the tower's crown and upper shaft, cropping out the unrelated modern grey block at the bottom and dark overhanging building at upper right. It is fine to crop the tower's lower portion below the long belfry windows; do NOT invent a tower base or surroundings. Keep the entire actual crown and flags with ample sky margin above, tower slightly left of centre, extend only sky on sides if needed. The recognisable actual upper stone structure should remain large and clear in a website card. Preserve the building's photographed proportions and asymmetrical weathered masonry precisely. No stylization, no CGI, no dramatic golden fantasy lighting, no oversharpening, no text or watermark. This is a restoration and reframing of the supplied real photo, not a newly imagined building.
+Mode: built-in image generation tool. No API/CLI fallback was used. The selected tower image is not generated.
 
 ### hof-van-busleyden
 
