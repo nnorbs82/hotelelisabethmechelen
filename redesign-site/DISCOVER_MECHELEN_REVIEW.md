@@ -9,8 +9,9 @@ Do not merge or deploy this work to main until Norbert explicitly gives his fina
 Open `redesign-site/attractions.html` or the generated `dist/attractions.html`.
 The guide extends the existing Attractions collection, separate from hotel Packages.
 Six sections cover museums, landmarks, boat trips/walks, food/drink, families and events.
-New entries without approved photography use intentional text cards. Existing approved
-attraction imagery is reused. Their images can be added via the same CMS collection.
+All nine entries now have photographs. The four added photographs show the actual
+locations and use CC BY-SA 4.0 images with source and license links below each image.
+Photo credits can be updated alongside images in the same CMS collection.
 
 All five current site languages have complete pre-rendered pages, language links and
 production hreflang/canonical metadata. Source preview pages remain noindex.
@@ -36,3 +37,16 @@ Official visitor information checked on Visit Mechelen:
 No estimated walking times or ticket prices have been invented. Route links allow visitors
 to check current directions. Seasonal events link to the official current programme.
 The new museum/family/landmark entries are editorial suggestions for owner review.
+
+## Added photography - 30 November 2026
+
+The four WebP photographs below are licensed under CC BY-SA 4.0. The source
+photographs were resized and converted to WebP; the layout displays a crop.
+These derived image assets retain CC BY-SA 4.0. No AI-generated scenes were used.
+
+- `hof-van-busleyden.webp`: Mechelen Hof van Busleyden seen from the eastern entrance 1.jpg, Ymblanter. Source: https://commons.wikimedia.org/wiki/File:Mechelen_Hof_van_Busleyden_seen_from_the_eastern_entrance_1.jpg
+- `technopolis.webp`: Technopolis-ingang-roze-kegel.jpg, Technopolis-AF. Source: https://commons.wikimedia.org/wiki/File:Technopolis-ingang-roze-kegel.jpg
+- `st-rumbolds-tower.webp`: Sint-Romboutstoren 8 augustus 2020.jpg, SPQRobin. Source: https://commons.wikimedia.org/wiki/File:Sint-Romboutstoren_8_augustus_2020.jpg
+- `mechelen-ijzerenleen.webp`: Mechelen, straatzicht de IJzerenleen IMG 0087 2019-06-23 11.34.jpg, Michielverbeek. Source: https://commons.wikimedia.org/wiki/File:Mechelen%2C_straatzicht_de_IJzerenleen_IMG_0087_2019-06-23_11.34.jpg
+
+License: https://creativecommons.org/licenses/by-sa/4.0/

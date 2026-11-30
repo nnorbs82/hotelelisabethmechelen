@@ -445,6 +445,15 @@ content:
         label: Attraction image
         type: image
         options: { media: attraction_images, extensions: [jpg, jpeg, png, webp] }
+      - name: imageCredit
+        label: Photo credit (update when replacing the image)
+        type: object
+        fields:
+          - { name: author, label: Photographer, type: string }
+          - { name: title, label: Original photo title, type: string }
+          - { name: source, label: Original photo URL, type: string }
+          - { name: license, label: License name, type: string }
+          - { name: licenseUrl, label: License URL, type: string }
       - { name: image, label: Legacy image record, type: object, hidden: true, fields: [{ name: filename, type: string }, { name: url, type: string }] }
       - { name: link, label: External information URL, type: string }
 

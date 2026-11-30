@@ -38,6 +38,14 @@ def build(root):
             paragraphs = local(item, 'description').split('\n\n')
             photo = item.get('imageFile') or ''
             media = f'<div class="discover-card-media"><img src="..{e(photo)}" alt="{e(title)}" width="800" height="600" loading="lazy" decoding="async"></div>' if photo.startswith('/images/') else ''
+            if media and item.get('imageCredit'):
+                credit = item['imageCredit']
+                source_url, license_url = safe_url(credit.get('source')), safe_url(credit.get('licenseUrl'))
+                credit_label = {'en':'Photo','nl':'Foto','fr':'Photo','es':'Foto','de':'Foto'}[lang]
+                changes = {'en':'Resized; WebP conversion; display crop.', 'nl':'Verkleind; WebP-conversie; bijgesneden weergave.', 'fr':'Redimensionnée ; conversion WebP ; recadrage à l’affichage.', 'es':'Redimensionada; conversión a WebP; recorte de presentación.', 'de':'Verkleinert; WebP-Konvertierung; Bildausschnitt.'}[lang]
+                adapted = {'en':'adapted','nl':'bewerkt','fr':'adaptée','es':'adaptada','de':'bearbeitet'}[lang]
+                attribution = f'<figcaption class="discover-photo-credit">{credit_label}: <a href="{e(source_url)}" target="_blank" rel="noopener noreferrer" title="{e(credit.get("title"))}">{e(credit.get("author"))}</a> · <a href="{e(license_url)}" target="_blank" rel="license noopener noreferrer">{e(credit.get("license"))}</a> · <span title="{e(changes)}">{adapted}</span></figcaption>'
+                media = f'<figure class="discover-card-figure">{media}{attribution}</figure>'
             more = ''.join(f'<p>{e(p).replace(chr(10), "<br>")}</p>' for p in paragraphs[1:])
             details = f'<details class="discover-details"><summary>{e(t["read"])}</summary>{more}</details>' if more else ''
             tip = local(item, 'visitTip')

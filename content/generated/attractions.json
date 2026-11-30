@@ -39,7 +39,18 @@
     "visitTip_es": "Consulta las exposiciones actuales y la información práctica antes de ir.",
     "title_de": "Museum Hof van Busleyden",
     "description_de": "Entdecken Sie Kunst und Alltag im burgundischen Mechelen in einem Renaissancepalast. Kunstwerke, Objekte und persönliche Geschichten machen die Stadtgeschichte lebendig.",
-    "visitTip_de": "Informieren Sie sich vor Ihrem Besuch über aktuelle Ausstellungen und Besucherinformationen."
+    "visitTip_de": "Informieren Sie sich vor Ihrem Besuch über aktuelle Ausstellungen und Besucherinformationen.",
+    "imageCredit": {
+      "author": "Ymblanter",
+      "title": "Mechelen Hof van Busleyden seen from the eastern entrance 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mechelen_Hof_van_Busleyden_seen_from_the_eastern_entrance_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "image": {
+      "filename": "images/elisabeth/attractions/hof-van-busleyden.webp",
+      "url": "images/elisabeth/attractions/hof-van-busleyden.webp"
+    }
   },
   "seasonal-mechelen": {
     "category": "events",
@@ -60,7 +71,18 @@
     "visitTip_es": "Consulta el programa oficial para confirmar fechas, disponibilidad y reservas.",
     "title_de": "Was ist los in Mechelen?",
     "description_de": "Ausstellungen, Stadtaktivitäten und saisonale Höhepunkte machen jeden Besuch anders. Entdecken Sie das aktuelle Programm von Visit Mechelen für Ihre Reisedaten.",
-    "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen."
+    "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen.",
+    "imageCredit": {
+      "author": "Michielverbeek",
+      "title": "Mechelen, straatzicht de IJzerenleen IMG 0087 2019-06-23 11.34.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mechelen%2C_straatzicht_de_IJzerenleen_IMG_0087_2019-06-23_11.34.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "image": {
+      "filename": "images/elisabeth/attractions/mechelen-ijzerenleen.webp",
+      "url": "images/elisabeth/attractions/mechelen-ijzerenleen.webp"
+    }
   },
   "st-rumbolds-tower": {
     "category": "landmarks",
@@ -81,7 +103,18 @@
     "visitTip_es": "La subida tiene 538 escalones y no es accesible en silla de ruedas. Consulta la disponibilidad de entradas.",
     "title_de": "St.-Rombouts-Turm",
     "description_de": "Erleben Sie Mechelen von oben. Der Aufstieg durch die historischen Turmräume endet auf dem Skywalk mit weitem Blick über die Stadt. Ein besonderer Auftakt für Ihren Stadtspaziergang.",
-    "visitTip_de": "Der Aufstieg umfasst 538 Stufen und ist nicht rollstuhlgerecht. Prüfen Sie vorab die Ticketverfügbarkeit."
+    "visitTip_de": "Der Aufstieg umfasst 538 Stufen und ist nicht rollstuhlgerecht. Prüfen Sie vorab die Ticketverfügbarkeit.",
+    "imageCredit": {
+      "author": "SPQRobin",
+      "title": "Sint-Romboutstoren 8 augustus 2020.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sint-Romboutstoren_8_augustus_2020.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "image": {
+      "filename": "images/elisabeth/attractions/st-rumbolds-tower.webp",
+      "url": "images/elisabeth/attractions/st-rumbolds-tower.webp"
+    }
   },
   "technopolis": {
     "category": "family",
@@ -102,7 +135,18 @@
     "visitTip_es": "Planifica el trayecto hasta Technologielaan y consulta los horarios y las edades recomendadas en la web oficial.",
     "title_de": "Technopolis",
     "description_de": "Ein Tag zum Ausprobieren, Experimentieren und Fragenstellen: Im Wissenschaftszentrum Technopolis entdecken Kinder und Erwachsene selbst, wie Dinge funktionieren.",
-    "visitTip_de": "Planen Sie Ihre Anreise zur Technologielaan und prüfen Sie Öffnungszeiten und Altersempfehlungen auf der offiziellen Website."
+    "visitTip_de": "Planen Sie Ihre Anreise zur Technologielaan und prüfen Sie Öffnungszeiten und Altersempfehlungen auf der offiziellen Website.",
+    "imageCredit": {
+      "author": "Technopolis-AF",
+      "title": "Technopolis-ingang-roze-kegel.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Technopolis-ingang-roze-kegel.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    "image": {
+      "filename": "images/elisabeth/attractions/technopolis.webp",
+      "url": "images/elisabeth/attractions/technopolis.webp"
+    }
   },
   "attraction_1769868261502": {
     "description_en": "Tucked beside Mechelen's Large Beguinage, Het Anker is one of Belgium's oldest breweries and the home of Gouden Carolus. Founded in 1471, the family brewery still combines its historic setting with modern brewing and distilling.\n\nGuided visits introduce the story of the brewery, its beers and the whisky produced from beer, with tastings included on selected tours. Places are limited and booking in advance is recommended. Check the Visit Mechelen page for current tour times and tickets.",

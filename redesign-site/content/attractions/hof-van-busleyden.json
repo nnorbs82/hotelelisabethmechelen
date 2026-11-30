@@ -5,7 +5,7 @@
   "link": "https://www.visitmechelen.be/en/node/20/museum-hof-van-busleyden",
   "address": "Frederik de Merodestraat 65, Mechelen",
   "verifiedOn": "2026-11-30",
-  "imageFile": "",
+  "imageFile": "/images/elisabeth/attractions/hof-van-busleyden.webp",
   "title_en": "Museum Hof van Busleyden",
   "description_en": "Discover art and life in Burgundian Mechelen inside a Renaissance city palace. The museum brings the city’s past into focus through artworks, objects and the people behind them.",
   "visitTip_en": "Check current exhibitions and visitor information before your visit.",
@@ -20,5 +20,12 @@
   "visitTip_es": "Consulta las exposiciones actuales y la información práctica antes de ir.",
   "title_de": "Museum Hof van Busleyden",
   "description_de": "Entdecken Sie Kunst und Alltag im burgundischen Mechelen in einem Renaissancepalast. Kunstwerke, Objekte und persönliche Geschichten machen die Stadtgeschichte lebendig.",
-  "visitTip_de": "Informieren Sie sich vor Ihrem Besuch über aktuelle Ausstellungen und Besucherinformationen."
+  "visitTip_de": "Informieren Sie sich vor Ihrem Besuch über aktuelle Ausstellungen und Besucherinformationen.",
+  "imageCredit": {
+    "author": "Ymblanter",
+    "title": "Mechelen Hof van Busleyden seen from the eastern entrance 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mechelen_Hof_van_Busleyden_seen_from_the_eastern_entrance_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
 }

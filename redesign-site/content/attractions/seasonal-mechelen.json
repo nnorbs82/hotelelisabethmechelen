@@ -5,7 +5,7 @@
   "link": "https://www.visitmechelen.be/en",
   "address": "",
   "verifiedOn": "2026-11-30",
-  "imageFile": "",
+  "imageFile": "/images/elisabeth/attractions/mechelen-ijzerenleen.webp",
   "title_en": "What’s on in Mechelen",
   "description_en": "Exhibitions, city activities and seasonal highlights give each visit a different rhythm. Explore Visit Mechelen’s current programme to find something happening during your stay.",
   "visitTip_en": "Use the official programme for confirmed dates, availability and booking details.",
@@ -20,5 +20,12 @@
   "visitTip_es": "Consulta el programa oficial para confirmar fechas, disponibilidad y reservas.",
   "title_de": "Was ist los in Mechelen?",
   "description_de": "Ausstellungen, Stadtaktivitäten und saisonale Höhepunkte machen jeden Besuch anders. Entdecken Sie das aktuelle Programm von Visit Mechelen für Ihre Reisedaten.",
-  "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen."
+  "visitTip_de": "Im offiziellen Programm finden Sie bestätigte Termine, Verfügbarkeit und Buchungsinformationen.",
+  "imageCredit": {
+    "author": "Michielverbeek",
+    "title": "Mechelen, straatzicht de IJzerenleen IMG 0087 2019-06-23 11.34.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mechelen%2C_straatzicht_de_IJzerenleen_IMG_0087_2019-06-23_11.34.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
 }

@@ -58,3 +58,8 @@
 @media(max-width:1000px){.discover-grid.count-3{grid-template-columns:repeat(2,minmax(0,1fr))}.discover-intro{grid-template-columns:1fr;gap:15px}.discover-section-heading{align-items:start;flex-direction:column;gap:14px}.discover-section-heading>p{max-width:600px}}
 @media(max-width:650px){.discover-hero{height:auto;min-height:710px}.discover-hero-copy{padding-top:150px;padding-bottom:55px}.discover-hero h1{font-size:clamp(44px,11.5vw,70px);overflow-wrap:anywhere}.discover-hero-copy>p:not(.eyebrow){font-size:16px}.discover-intro{padding-top:55px;padding-bottom:35px}.discover-intro p:not(.eyebrow){font-size:16px}.discover-jump>div{gap:0 20px}.discover-jump a{padding:12px 0;font-size:14px}.discover-section{padding:45px 0}.discover-grid,.discover-grid.count-3,.count-1 .has-image,.discover-planning-inner{grid-template-columns:1fr}.count-1 .text-card .discover-card-copy{display:block}.count-1 .text-card h3{font-size:35px}.discover-card.text-card{padding:25px}.discover-closing{padding:65px 0}.discover-planning{padding:45px 0;margin-top:45px}.discover-card-links{gap:14px 24px}.discover-closing .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){.discover-card:hover .discover-card-media img{transform:none}}
+
+.discover-card-figure{margin:0;min-width:0}
+.discover-photo-credit{font-size:12px;line-height:1.6;color:var(--muted);padding-top:10px}
+.discover-photo-credit a{color:inherit;text-underline-offset:3px}
+@media(min-width:1001px){.discover-grid.count-3 .discover-card>.discover-card-media{margin-bottom:29.2px}}
