@@ -1,6 +1,6 @@
 # Discover Mechelen: SEO implementation and remaining evidence
 
-Review date: 30 November 2026. Draft branch only. Nothing in this document authorizes merging or publishing to main.
+Review history starts on 30 November 2026. The earlier sections describe draft work; see the approved-launch record at the end for the current deployment status. This document does not itself authorize a release.
 
 ## What is implemented
 
@@ -197,3 +197,15 @@ Public sources inspected: https://www.visitmechelen.be/hotel-elisabeth and the i
 No profile edits, listing-update requests, messages, bookings or purchases have been made. No old-domain data or access is required to continue. Keyword demand, real Google indexing and completed-reservation attribution remain unverified; they must not be presented as completed by a code audit. GA4 receipt of the preview's page-view and room-list events was subsequently verified by Norbert's DebugView screenshot, as recorded above. Final owner review and explicit merge/launch approval are still required.
 
 Validation commands added: `python3 tools/validate_seo.py` and `node tools/validate_meeting_links.cjs`. Both run in the production validation workflow alongside the existing language/booking, guide and accessibility checks.
+
+## Approved website launch - 1 December 2026
+
+- After reviewing the page and the remaining launch steps, Norbert said “ok lets move forward.” The reviewed branch was merged into main through PR #215 (`34c3a1429f8b3075d516dabe75b3230b666ca507`), and the GitHub Pages deployment succeeded. The guide is live at `https://hotelelisabethmechelen.com/attractions.html`.
+- All 60 live sitemap URLs returned HTTP 200, self-referencing canonical URLs, all five language alternates plus x-default, and no indexing prohibition. The live guide contains all nine attraction cards and the overnight itinerary.
+- The first Search Console submission exposed an incorrect sitemap XML namespace. Corrected the generator, root sitemap and namespace validation through PR #216 (`0590cd47e7765899155e54cfa2026a5dd1c3efab`). A regression check confirms the malformed namespace is rejected. After deployment and resubmission, Search Console showed **Success**, last read 1 December 2026, **60 discovered pages**. Discovery is not proof that all pages are indexed.
+- Search Console's live test of the English guide reported **URL is available to Google / Page can be indexed**. The pre-existing English URL was already indexed; this does not establish that Google has indexed the newly published content. Indexing requests for the updated English guide and new Dutch guide were accepted into the priority crawl queue. The Dutch URL was not yet indexed when inspected.
+- A live homepage promotion Search with an empty code opened Mews and displayed 15-16 December 2026, two adults, and room categories. No reservation, payment or guest details were submitted. This verifies the live booking handoff, not completed-booking analytics.
+- A post-release CI run exposed a race in the meeting-link regression test's zero-delay timer. The test now waits for the matching hashchange event before asserting the selected room; the room-selection assertions are retained. The corrected test, 60-page language/90-submission checks, and SEO validation passed locally.
+- **GTM version 2 remains unpublished.** Automatic approval review rejected the publication attempt because the general launch go-ahead did not explicitly approve the tracking release. No workaround was attempted. Obtain explicit tracking-publication approval before proceeding, and retain the outstanding Mews consent/funnel verification and intentionally skipped completed-booking/revenue test from the earlier record.
+- The currently signed-in Google Business Profile account showed **0 businesses**. No external listing was changed. The hotel's correct check-in/check-out times remain 15:00/11:00; correcting the Google listing requires the account that manages that profile. No listing-update messages were sent to Visit Mechelen.
+- Search Console monitoring should use this release date as the starting point. Do not equate launch, sitemap success or crawl requests with an improvement in rankings or measured keyword demand. No recurring monitoring automation has been scheduled.
