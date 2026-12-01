@@ -8,6 +8,20 @@ const dist = path.resolve(__dirname, '../dist');
 const read = file => fs.readFileSync(path.join(dist, file), 'utf8');
 const ids = Object.keys(JSON.parse(read('content/generated/meetings.json')));
 const selected = d => d.querySelector('[data-meeting-tab][aria-selected="true"]')?.dataset.meetingTab;
+const changeHash = (w, hash) => new Promise((resolve, reject) => {
+  const onChange = event => {
+    if (new URL(event.newURL).hash !== hash) return;
+    clearTimeout(deadline);
+    w.removeEventListener('hashchange', onChange);
+    resolve();
+  };
+  const deadline = setTimeout(() => {
+    w.removeEventListener('hashchange', onChange);
+    reject(new Error('Timed out waiting for hashchange: ' + hash));
+  }, 2000);
+  w.addEventListener('hashchange', onChange);
+  w.location.hash = hash;
+});
 
 (async () => {
   assert(ids.length >= 2, 'Need both published meeting rooms for the regression');
@@ -37,11 +51,9 @@ const selected = d => d.querySelector('[data-meeting-tab][aria-selected="true"]'
     assert.equal(w.location.hash, '#meeting-' + ids[0]);
     assert.equal(w.location.search, '?utm_source=test');
     assert.equal(d.querySelector('.lang-menu a[hreflang="fr"]').hash, '#meeting-' + ids[0]);
-    w.location.hash = '#meeting-' + ids[1];
-    await new Promise(resolve => w.setTimeout(resolve, 0));
+    await changeHash(w, '#meeting-' + ids[1]);
     assert.equal(selected(d), ids[1], file + ' responds to a section URL change');
-    w.location.hash = '#meeting-nonexistent';
-    await new Promise(resolve => w.setTimeout(resolve, 0));
+    await changeHash(w, '#meeting-nonexistent');
     assert.equal(selected(d), ids[1], file + ' ignores unknown room IDs');
     w.close();
   }
