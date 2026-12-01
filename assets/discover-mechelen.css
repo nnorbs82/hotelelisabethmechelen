@@ -1,6 +1,6 @@
 /* City guide: extends the approved Elisabeth palette and typography. */
 .discover-page{--guide-gap:clamp(24px,3vw,48px)}
-.discover-hero{position:relative;min-height:720px;height:88svh;max-height:1000px;background:var(--black);color:var(--white);display:flex;align-items:flex-end;isolation:isolate}
+.discover-hero{position:relative;min-height:720px;height:88svh;max-height:1000px;background:var(--black);color:var(--white);display:flex;align-items:flex-end;isolation:isolate;overflow:hidden}
 .discover-hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 58%;z-index:-2}
 .discover-hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,8,7,.7),rgba(7,8,7,.12)),linear-gradient(0deg,rgba(7,8,7,.6),transparent 70%);z-index:-1}
 .discover-hero-copy{padding-top:155px;padding-bottom:72px}
@@ -24,12 +24,11 @@
 .discover-grid.count-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .discover-card{min-width:0}
 .discover-card-media{aspect-ratio:4/3;overflow:hidden;background:var(--mist)}
-.discover-card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-.discover-card:hover .discover-card-media img{transform:scale(1.025)}
+.discover-card-media img{width:100%;height:100%;object-fit:cover}
+.discover-hero>img,.discover-card-media img{transition:transform .6s ease}
+.discover-hero:hover>img,.discover-card:hover .discover-card-media img{transform:scale(1.025)}
 /* The wider photograph keeps the tower's full height inside the 4:3 card. */
-#st-rumbolds-tower .discover-card-media img{object-position:left center;transform:none;transition:none}
-/* Keep the Technopolis cone and the illustrated museum tower fully visible on hover. */
-#technopolis .discover-card-media img,#hof-van-busleyden .discover-card-media img{transform:none;transition:none}
+#st-rumbolds-tower .discover-card-media img{object-position:left center}
 .discover-card-copy{padding-top:26px}
 .discover-card h3{font-family:var(--display);font-size:clamp(28px,2.8vw,40px);font-weight:400;letter-spacing:-.035em;line-height:1.12;margin:0 0 18px}
 .discover-card p{font-size:16px;line-height:1.8;margin:0 0 20px;color:#555b54}
@@ -61,7 +60,7 @@
 .discover-page a:focus-visible,.discover-page summary:focus-visible{outline:2px solid var(--sage-dark);outline-offset:6px}
 @media(max-width:1000px){.discover-grid.count-3{grid-template-columns:repeat(2,minmax(0,1fr))}.discover-intro{grid-template-columns:1fr;gap:15px}.discover-section-heading{align-items:start;flex-direction:column;gap:14px}.discover-section-heading>p{max-width:600px}}
 @media(max-width:650px){.discover-hero{height:auto;min-height:710px}.discover-hero-copy{padding-top:150px;padding-bottom:55px}.discover-hero h1{font-size:clamp(44px,11.5vw,70px);overflow-wrap:anywhere}.discover-hero-copy>p:not(.eyebrow){font-size:16px}.discover-intro{padding-top:55px;padding-bottom:35px}.discover-intro p:not(.eyebrow){font-size:16px}.discover-jump>div{gap:0 20px}.discover-jump a{padding:12px 0;font-size:14px}.discover-section{padding:45px 0}.discover-grid,.discover-grid.count-3,.count-1 .has-image,.discover-planning-inner{grid-template-columns:1fr}.count-1 .text-card .discover-card-copy{display:block}.count-1 .text-card h3{font-size:35px}.discover-card.text-card{padding:25px}.discover-closing{padding:65px 0}.discover-planning{padding:45px 0;margin-top:45px}.discover-card-links{gap:14px 24px}.discover-closing .btn{width:100%}}
-@media(prefers-reduced-motion:reduce){.discover-card:hover .discover-card-media img{transform:none}}
+@media(prefers-reduced-motion:reduce){.discover-hero>img,.discover-card-media img{transition:none}.discover-hero:hover>img,.discover-card:hover .discover-card-media img{transform:none}}
 
 @media(min-width:651px){
  .discover-grid:not(.count-1){row-gap:0;align-items:stretch}
