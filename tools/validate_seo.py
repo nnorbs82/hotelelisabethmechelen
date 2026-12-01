@@ -71,7 +71,8 @@ for name, page in pages.items():
 for label, values in [('titles', titles), ('descriptions', descriptions), ('canonicals', canonicals)]:
     assert len(values) == len(set(values)), (label, [v for v, n in Counter(values).items() if n > 1])
 sitemap = ET.parse(DIST / 'sitemap.xml')
-locations = [node.text for node in sitemap.findall('.//{http://www.sitemaps.org/sitemap/0.9}loc')]
+assert sitemap.getroot().tag == '{http://www.sitemaps.org/schemas/sitemap/0.9}urlset', 'invalid sitemap namespace'
+locations = [node.text for node in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(locations) == len(set(locations)) and set(locations) == set(canonicals), 'sitemap coverage'
 for name in UTILITY_PAGES:
     page = Page(ROOT / name)
