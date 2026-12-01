@@ -37,8 +37,8 @@
       "description": "Find practical Hotel Elisabeth information including check-in, check-out, breakfast, parking, traffic access, services and payment methods."
     },
     "attractions.html": {
-      "title": "Things to Do in Mechelen | Hotel Elisabeth",
-      "description": "Explore Mechelen from Hotel Elisabeth with selected local attractions, heritage, brewery visits, walks and experiences in the city centre."
+      "title": "Things to do in Mechelen | Hotel Elisabeth City Guide",
+      "description": "Explore Mechelen from Hotel Elisabeth: museums, St Rumbold’s Tower, boat trips and family days, with a flexible plan for a one-night stay."
     },
     "grouprequest.html": {
       "title": "Group Accommodation | Hotel Elisabeth Mechelen",
@@ -59,6 +59,22 @@
     "termsandconditions.html": {
       "title": "Terms & Conditions | Hotel Elisabeth Mechelen",
       "description": "Read the terms and conditions that apply to reservations and stays at Hotel Elisabeth Mechelen."
+    },
+    "attractions-nl.html": {
+      "title": "Wat te doen in Mechelen | Stadsgids Hotel Elisabeth",
+      "description": "Ontdek Mechelen vanuit Hotel Elisabeth: musea, de Sint-Romboutstoren, boottochten en gezinsuitstappen, met een flexibel plan voor één overnachting."
+    },
+    "attractions-fr.html": {
+      "title": "Que faire à Malines | Guide de l’Hôtel Elisabeth",
+      "description": "Découvrez Malines depuis l’Hôtel Elisabeth : musées, tour Saint-Rombaut, balades en bateau et sorties en famille, avec des idées pour une nuit sur place."
+    },
+    "attractions-es.html": {
+      "title": "Qué hacer en Malinas | Guía del Hotel Elisabeth",
+      "description": "Descubre Malinas desde el Hotel Elisabeth: museos, la torre de San Rumoldo, paseos en barco y planes familiares, con ideas para una estancia de una noche."
+    },
+    "attractions-de.html": {
+      "title": "Sehenswürdigkeiten in Mechelen | Hotel Elisabeth Stadtführer",
+      "description": "Entdecken Sie Mechelen vom Hotel Elisabeth aus: Museen, den St.-Rombouts-Turm, Bootsfahrten und Familienausflüge, mit Ideen für eine Übernachtung."
     }
   }
 }

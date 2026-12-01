@@ -2,6 +2,9 @@
   'use strict';
 
   const GA_ID = 'G-3LDR6VB2J2';
+  // Google upgraded this property's tag to a container. Its installation ID
+  // differs from the GA4 destination; loading gtag.js with GA_ID returns 404.
+  const GOOGLE_TAG_ID = 'G-7FGWKLZ3GX';
   const STORAGE_KEY = 'elisabeth_analytics_consent_v1';
   const supported = ['en','nl','fr','es','de'];
   const copy = {
@@ -25,6 +28,9 @@
   };
 
   const privacyHref = () => {
+    if (document.documentElement.dataset.siteLanguage && window.ElisabethLanguages) {
+      return window.ElisabethLanguages.route('privacypolicy',language());
+    }
     const preview = location.pathname.includes('/redesign-site/');
     const file = preview ? 'privacypolicy.html' : 'privacypolicy.html';
     const url = new URL(file, location.href);
@@ -63,11 +69,16 @@
       return;
     }
     window.gtag('consent','default',{analytics_storage:'granted'});
+    window.gtag('set','linker',{
+      domains:['hotelelisabethmechelen.com','mews.com'],
+      decorate_forms:true
+    });
     window.gtag('js',new Date());
-    window.gtag('config',GA_ID);
+    // The container's existing Analytics destination initializes GA4. A separate
+    // legacy config command would try to load the retired destination script.
     const script = document.createElement('script');
     script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
+    script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(GOOGLE_TAG_ID)}`;
     script.dataset.elisabethAnalytics = 'true';
     document.head.appendChild(script);
     window.__elisabethAnalyticsLoaded = true;
@@ -77,7 +88,54 @@
     window[`ga-disable-${GA_ID}`] = true;
     if (typeof window.gtag === 'function') window.gtag('consent','update',{analytics_storage:'denied'});
     deleteAnalyticsCookies();
+    document.querySelectorAll('[data-booking-form]').forEach(stripFormLinker);
+    document.querySelectorAll('a[href]').forEach(stripMewsLinker);
   }
+
+  function stripFormLinker(form){
+    form.querySelectorAll('input[name="_gl"],input[name="_ga"]').forEach(input=>input.remove());
+    const url=new URL(form.action,location.href);
+    url.searchParams.delete('_gl');
+    url.searchParams.delete('_ga');
+    form.action=url.href;
+  }
+
+  function stripMewsLinker(link){
+    const url=new URL(link.href,location.href);
+    if(url.hostname!=='app.mews.com' || !url.pathname.startsWith('/distributor/'))return;
+    url.searchParams.delete('_gl');
+    url.searchParams.delete('_ga');
+    link.href=url.href;
+  }
+
+  // Google decorates at document level. Check again at the window, after that
+  // listener, so a previously loaded tag cannot carry IDs after withdrawal.
+  window.addEventListener('submit',event=>{
+    if(getChoice()!=='accepted' && event.target.matches('[data-booking-form]')) stripFormLinker(event.target);
+  });
+  window.addEventListener('click',event=>{
+    if(getChoice()==='accepted')return;
+    const link=event.target.closest('a[href]');
+    if(link)stripMewsLinker(link);
+  });
+
+  // An outbound booking click is interest, not a confirmed reservation.
+  // Do not send dates, guest counts, voucher codes or the booking URL as event data.
+  window.ElisabethAnalytics = {
+    trackBookingEngine(source) {
+      if (getChoice() !== 'accepted' || typeof window.gtag !== 'function' || window[`ga-disable-${GA_ID}`]) return;
+      if (!['booking_bar','booking_link'].includes(source)) return;
+      window.gtag('event','booking_engine_open',{booking_source:source,page_language:language()});
+    }
+  };
+  document.addEventListener('click',event => {
+    const link=event.target.closest('a[href]');
+    if (!link) return;
+    const url=new URL(link.href);
+    if (url.hostname === 'app.mews.com' && url.pathname.startsWith('/distributor/')) {
+      window.ElisabethAnalytics.trackBookingEngine('booking_link');
+    }
+  });
 
   function renderCopy(){
     if (!banner || !settingsButton) return;

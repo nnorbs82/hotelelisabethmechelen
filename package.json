@@ -1,0 +1,10 @@
+{
+  "name": "hotel-elisabeth-static-site",
+  "private": true,
+  "engines": { "node": ">=24.15.0 <25" },
+  "scripts": {
+    "build": "python3 tools/promote_production_site.py",
+    "test:languages": "node tools/validate_languages.cjs"
+  },
+  "devDependencies": { "jsdom": "31.0.1" }
+}

@@ -2,12 +2,12 @@ name: Validate Elisabeth redesign
 
 on:
   push:
-    branches: [elisabeth-redesign, main]
+    branches: [elisabeth-redesign, main, discover-mechelen]
     paths:
       - 'redesign-site/**'
       - 'images/elisabeth/**'
       - '.pages.yml'
-      - 'tools/build_redesign_content.py'
+      - 'tools/*.py'
       - '.github/workflows/rebuild-redesign-content.yml'
       - '.github/workflows/validate-redesign.yml'
   workflow_dispatch:

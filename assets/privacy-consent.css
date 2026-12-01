@@ -10,7 +10,7 @@
 .eli-privacy-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
 .eli-privacy-action{min-height:44px;padding:0 17px;border:1px solid rgba(255,255,255,.52);background:transparent;color:#fff;font-family:var(--display,Arial,sans-serif);font-size:9px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background .2s ease,color .2s ease,border-color .2s ease}
 .eli-privacy-action:hover,.eli-privacy-action:focus-visible{background:#fff;color:#080a09;border-color:#fff;outline:none}
-.eli-privacy-action.primary{background:var(--sage,#99a58f);border-color:var(--sage,#99a58f);color:#fff}
+.eli-privacy-action.primary{background:var(--sage-dark,#65695d);border-color:var(--sage-dark,#65695d);color:#fff}
 .eli-privacy-action.primary:hover,.eli-privacy-action.primary:focus-visible{background:#fff;border-color:#fff;color:#080a09}
 .eli-privacy-settings{position:fixed;z-index:13990;left:14px;bottom:14px;display:none;min-height:34px;padding:0 11px;border:1px solid rgba(255,255,255,.22);background:rgba(9,11,10,.86);color:rgba(255,255,255,.78);font-family:var(--display,Arial,sans-serif);font-size:7px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
 .eli-privacy-settings.visible{display:block}

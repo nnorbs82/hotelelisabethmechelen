@@ -1,0 +1,200 @@
+{
+  "index.html": {
+    "nl": {
+      "title": "Hotel Elisabeth Mechelen | Hotel in het centrum",
+      "description": "Overnacht bij Hotel Elisabeth in het centrum van Mechelen. Ontdek onze kamers en suites, het binnenzwembad, de binnentuin en de ondergrondse parking."
+    },
+    "fr": {
+      "title": "Hotel Elisabeth Malines | Hôtel au centre-ville",
+      "description": "Séjournez à l’Hotel Elisabeth au cœur de Malines. Découvrez nos chambres et suites, la piscine intérieure, la cour et le parking souterrain."
+    },
+    "es": {
+      "title": "Hotel Elisabeth Malinas | Hotel en el centro",
+      "description": "Alójate en Hotel Elisabeth, en el centro de Malinas. Descubre nuestras habitaciones y suites, piscina interior, patio y aparcamiento subterráneo."
+    },
+    "de": {
+      "title": "Hotel Elisabeth Mechelen | Hotel im Stadtzentrum",
+      "description": "Übernachten Sie im Hotel Elisabeth im Zentrum von Mechelen. Entdecken Sie Zimmer und Suiten, Innenpool, Innenhof und Tiefgarage."
+    }
+  },
+  "rooms.html": {
+    "nl": {
+      "title": "Kamers, suites en studio’s | Hotel Elisabeth Mechelen",
+      "description": "Vergelijk kamers, suites en studio’s bij Hotel Elisabeth in Mechelen. Bekijk foto’s, bedden, kamergrootte en voorzieningen en boek rechtstreeks."
+    },
+    "fr": {
+      "title": "Chambres, suites et studios | Hotel Elisabeth Malines",
+      "description": "Comparez les chambres, suites et studios de l’Hotel Elisabeth à Malines. Découvrez photos, literie, superficies et équipements, puis réservez directement."
+    },
+    "es": {
+      "title": "Habitaciones, suites y estudios | Hotel Elisabeth Malinas",
+      "description": "Compara habitaciones, suites y estudios de Hotel Elisabeth en Malinas. Consulta fotos, camas, tamaños y servicios y reserva directamente."
+    },
+    "de": {
+      "title": "Zimmer, Suiten und Studios | Hotel Elisabeth Mechelen",
+      "description": "Vergleichen Sie Zimmer, Suiten und Studios im Hotel Elisabeth in Mechelen. Entdecken Sie Fotos, Betten, Zimmergrößen und Ausstattung und buchen Sie direkt."
+    }
+  },
+  "facilities.html": {
+    "nl": {
+      "title": "Binnenzwembad en faciliteiten | Hotel Elisabeth Mechelen",
+      "description": "Ontdek het binnenzwembad en de faciliteiten van Hotel Elisabeth in Mechelen. Bekijk praktische informatie over toegang, openingstijden en voorzieningen."
+    },
+    "fr": {
+      "title": "Piscine intérieure et équipements | Hotel Elisabeth Malines",
+      "description": "Découvrez la piscine intérieure et les équipements de l’Hotel Elisabeth à Malines. Consultez les informations pratiques sur l’accès et les horaires."
+    },
+    "es": {
+      "title": "Piscina interior e instalaciones | Hotel Elisabeth Malinas",
+      "description": "Descubre la piscina interior y las instalaciones de Hotel Elisabeth en Malinas. Consulta información práctica sobre el acceso y los horarios."
+    },
+    "de": {
+      "title": "Innenpool und Ausstattung | Hotel Elisabeth Mechelen",
+      "description": "Entdecken Sie den Innenpool und die Ausstattung des Hotel Elisabeth in Mechelen. Informieren Sie sich über Zugang, Öffnungszeiten und praktische Hinweise."
+    }
+  },
+  "packages.html": {
+    "nl": {
+      "title": "Arrangementen en aanbiedingen | Hotel Elisabeth Mechelen",
+      "description": "Ontdek de actuele hotelarrangementen van Hotel Elisabeth in Mechelen. Vergelijk inbegrepen extra’s, voorwaarden en boekingsmogelijkheden."
+    },
+    "fr": {
+      "title": "Forfaits et offres | Hotel Elisabeth Malines",
+      "description": "Découvrez les forfaits et offres de l’Hotel Elisabeth à Malines. Comparez les prestations incluses, les conditions et les possibilités de réservation."
+    },
+    "es": {
+      "title": "Paquetes y ofertas | Hotel Elisabeth Malinas",
+      "description": "Descubre los paquetes y ofertas de Hotel Elisabeth en Malinas. Compara los extras incluidos, las condiciones y las opciones de reserva."
+    },
+    "de": {
+      "title": "Pakete und Angebote | Hotel Elisabeth Mechelen",
+      "description": "Entdecken Sie aktuelle Pakete und Angebote des Hotel Elisabeth in Mechelen. Vergleichen Sie enthaltene Extras, Bedingungen und Buchungsmöglichkeiten."
+    }
+  },
+  "meetings.html": {
+    "nl": {
+      "title": "Vergaderruimtes in Mechelen | Hotel Elisabeth",
+      "description": "Plan uw vergadering bij Hotel Elisabeth in het centrum van Mechelen. Bekijk onze ruimtes, opstellingen, faciliteiten en catering en vraag een voorstel aan."
+    },
+    "fr": {
+      "title": "Salles de réunion à Malines | Hotel Elisabeth",
+      "description": "Organisez votre réunion à l’Hotel Elisabeth au centre de Malines. Découvrez les salles, configurations, équipements et options de restauration et demandez un devis."
+    },
+    "es": {
+      "title": "Salas de reuniones en Malinas | Hotel Elisabeth",
+      "description": "Organiza tu reunión en Hotel Elisabeth, en el centro de Malinas. Consulta salas, montajes, equipamiento y catering y solicita una propuesta."
+    },
+    "de": {
+      "title": "Tagungsräume in Mechelen | Hotel Elisabeth",
+      "description": "Planen Sie Ihre Tagung im Hotel Elisabeth im Zentrum von Mechelen. Entdecken Sie Räume, Bestuhlungen, Ausstattung und Catering und fragen Sie ein Angebot an."
+    }
+  },
+  "info.html": {
+    "nl": {
+      "title": "Aankomst, parking en hotelinformatie | Hotel Elisabeth",
+      "description": "Bereid uw verblijf in Mechelen voor met informatie over inchecken, uitchecken, ontbijt, parking, betalingen en digitale toegang bij Hotel Elisabeth."
+    },
+    "fr": {
+      "title": "Arrivée, parking et informations | Hotel Elisabeth Malines",
+      "description": "Préparez votre séjour à Malines : arrivée, départ, petit-déjeuner, parking, paiements et accès numérique à l’Hotel Elisabeth."
+    },
+    "es": {
+      "title": "Llegada, aparcamiento e información | Hotel Elisabeth",
+      "description": "Prepara tu estancia en Malinas con información sobre llegada, salida, desayuno, aparcamiento, pagos y acceso digital a Hotel Elisabeth."
+    },
+    "de": {
+      "title": "Anreise, Parken und Hotelinformationen | Hotel Elisabeth",
+      "description": "Planen Sie Ihren Aufenthalt in Mechelen mit Informationen zu Check-in, Check-out, Frühstück, Parken, Zahlungen und digitalem Zugang im Hotel Elisabeth."
+    }
+  },
+  "grouprequest.html": {
+    "nl": {
+      "title": "Groepsverblijf in Mechelen aanvragen | Hotel Elisabeth",
+      "description": "Plant u een groepsverblijf in Mechelen? Deel uw data, aantal gasten, gewenste kamers en maaltijdvoorkeuren met Hotel Elisabeth voor een voorstel op maat."
+    },
+    "fr": {
+      "title": "Demande de séjour en groupe à Malines | Hotel Elisabeth",
+      "description": "Vous préparez un séjour en groupe à Malines ? Indiquez vos dates, le nombre de personnes, les chambres et les repas souhaités pour recevoir une proposition."
+    },
+    "es": {
+      "title": "Solicitar alojamiento para grupos | Hotel Elisabeth Malinas",
+      "description": "¿Preparas una estancia de grupo en Malinas? Indica fechas, número de huéspedes, habitaciones y preferencias de comidas para recibir una propuesta."
+    },
+    "de": {
+      "title": "Gruppenaufenthalt in Mechelen anfragen | Hotel Elisabeth",
+      "description": "Planen Sie einen Gruppenaufenthalt in Mechelen? Teilen Sie Ihre Daten, Gästezahl, Zimmerwünsche und Verpflegung mit uns, um ein passendes Angebot zu erhalten."
+    }
+  },
+  "careers.html": {
+    "nl": {
+      "title": "Werken bij Hotel Elisabeth | Vacatures in Mechelen",
+      "description": "Bekijk de vacatures bij Hotel Elisabeth in Mechelen en ontdek hoe u kunt solliciteren of een spontane sollicitatie kunt versturen."
+    },
+    "fr": {
+      "title": "Travailler à l’Hotel Elisabeth | Emplois à Malines",
+      "description": "Consultez les offres d’emploi de l’Hotel Elisabeth à Malines et découvrez comment postuler ou envoyer une candidature spontanée."
+    },
+    "es": {
+      "title": "Trabaja en Hotel Elisabeth | Empleo en Malinas",
+      "description": "Consulta las oportunidades de empleo de Hotel Elisabeth en Malinas y descubre cómo solicitar un puesto o enviar una candidatura espontánea."
+    },
+    "de": {
+      "title": "Arbeiten im Hotel Elisabeth | Stellen in Mechelen",
+      "description": "Entdecken Sie Stellenangebote im Hotel Elisabeth in Mechelen und erfahren Sie, wie Sie sich auf eine Stelle oder initiativ bewerben können."
+    }
+  },
+  "policies.html": {
+    "nl": {
+      "title": "Hotelbeleid en praktische afspraken | Hotel Elisabeth",
+      "description": "Lees de praktische afspraken van Hotel Elisabeth over aankomst, vertrek, parking, ontbijt, betalingen en toegang tot het centrum van Mechelen."
+    },
+    "fr": {
+      "title": "Politiques et informations pratiques | Hotel Elisabeth",
+      "description": "Consultez les règles de l’Hotel Elisabeth concernant l’arrivée, le départ, le parking, le petit-déjeuner, les paiements et l’accès au centre de Malines."
+    },
+    "es": {
+      "title": "Políticas e información práctica | Hotel Elisabeth",
+      "description": "Consulta las normas de Hotel Elisabeth sobre llegada, salida, aparcamiento, desayuno, pagos y acceso al centro de Malinas."
+    },
+    "de": {
+      "title": "Hotelrichtlinien und praktische Hinweise | Hotel Elisabeth",
+      "description": "Lesen Sie die Hinweise des Hotel Elisabeth zu Anreise, Abreise, Parken, Frühstück, Zahlungen und Zufahrt zum Zentrum von Mechelen."
+    }
+  },
+  "privacypolicy.html": {
+    "nl": {
+      "title": "Privacybeleid | Hotel Elisabeth Mechelen",
+      "description": "Lees hoe Hotel Elisabeth persoonsgegevens verwerkt en informatie over gasten beschermt. Bekijk het privacybeleid van het hotel."
+    },
+    "fr": {
+      "title": "Politique de confidentialité | Hotel Elisabeth Malines",
+      "description": "Découvrez comment l’Hotel Elisabeth traite les données personnelles et protège les informations des clients dans sa politique de confidentialité."
+    },
+    "es": {
+      "title": "Política de privacidad | Hotel Elisabeth Malinas",
+      "description": "Consulta cómo Hotel Elisabeth trata los datos personales y protege la información de sus huéspedes en su política de privacidad."
+    },
+    "de": {
+      "title": "Datenschutzerklärung | Hotel Elisabeth Mechelen",
+      "description": "Lesen Sie, wie das Hotel Elisabeth personenbezogene Daten verarbeitet und Gästeinformationen schützt. Hier finden Sie die Datenschutzerklärung."
+    }
+  },
+  "termsandconditions.html": {
+    "nl": {
+      "title": "Algemene voorwaarden | Hotel Elisabeth Mechelen",
+      "description": "Lees de algemene voorwaarden die gelden voor reserveringen en verblijven bij Hotel Elisabeth in Mechelen."
+    },
+    "fr": {
+      "title": "Conditions générales | Hotel Elisabeth Malines",
+      "description": "Consultez les conditions générales applicables aux réservations et aux séjours à l’Hotel Elisabeth à Malines."
+    },
+    "es": {
+      "title": "Términos y condiciones | Hotel Elisabeth Malinas",
+      "description": "Consulta los términos y condiciones aplicables a las reservas y estancias en Hotel Elisabeth en Malinas."
+    },
+    "de": {
+      "title": "Allgemeine Geschäftsbedingungen | Hotel Elisabeth Mechelen",
+      "description": "Lesen Sie die allgemeinen Geschäftsbedingungen für Reservierungen und Aufenthalte im Hotel Elisabeth in Mechelen."
+    }
+  }
+}

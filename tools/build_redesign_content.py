@@ -237,3 +237,7 @@ write_json(GENERATED / "privacyPolicy.json", legal_content("privacy"))
 write_json(GENERATED / "termsAndConditions.json", legal_content("terms"))
 
 print("Generated content indexes:", f"{len(rooms)} rooms, {len(packages)} packages, {len(facilities)} facilities,", f"{len(meetings)} meetings, {len(attractions)} attractions, {len(careers)} careers, {len(amenities)} amenities")
+
+# Pre-render every translated city-guide page from the same editable records.
+from build_discover_pages import build as build_discover_pages
+build_discover_pages(ROOT)

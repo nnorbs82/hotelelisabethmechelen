@@ -2,7 +2,7 @@ name: Validate Elisabeth production build
 
 on:
   push:
-    branches: [elisabeth-redesign, main]
+    branches: [elisabeth-redesign, main, discover-mechelen]
     paths:
       - 'redesign-site/**'
       - 'images/elisabeth/**'
@@ -11,7 +11,12 @@ on:
       - 'mainslide/**'
       - 'design-preview-v2.css'
       - 'design-preview-v2.js'
-      - 'tools/build_redesign_content.py'
+      - 'tools/*.py'
+      - 'tools/*.cjs'
+      - '*admin*.html'
+      - '*test.html'
+      - 'package.json'
+      - 'package-lock.json'
       - 'tools/build_production_site.py'
       - 'tools/validate_accessibility.py'
       - '.github/workflows/validate-production-build.yml'
@@ -31,6 +36,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Install static renderer
+        run: npm ci --ignore-scripts --no-audit --no-fund
 
       - name: Rebuild content indexes
         run: python tools/build_redesign_content.py
@@ -156,3 +169,14 @@ jobs:
           grep -q 'template_3syt07l' dist/assets/grouprequest.js
           grep -q 'date.min=`${now.getFullYear()}' dist/assets/meetings.js
           grep -q "aria-current','step" dist/assets/grouprequest.js
+
+      - name: Validate Discover Mechelen pages
+        run: python tools/validate_discover.py
+
+      - name: Validate static languages and booking URLs
+        run: node tools/validate_languages.cjs
+
+      - name: Validate search-facing content and meeting links
+        run: |
+          python tools/validate_seo.py
+          node tools/validate_meeting_links.cjs

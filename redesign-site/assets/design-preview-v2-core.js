@@ -98,6 +98,10 @@
   };
 
   const initialLanguage = () => {
+    const pageLanguage = document.documentElement.dataset.siteLanguage;
+    if (SUPPORTED.includes(pageLanguage)) return pageLanguage;
+    const guideLanguage = document.documentElement.dataset.guideLanguage;
+    if (SUPPORTED.includes(guideLanguage)) return guideLanguage;
     const query = new URLSearchParams(location.search).get('lang');
     if (SUPPORTED.includes(query)) return query;
     const stored = localStorage.getItem(STORE_KEY);
@@ -124,6 +128,10 @@
 
   const setLanguage = value => {
     if (!SUPPORTED.includes(value)) return;
+    if (document.documentElement.dataset.siteLanguage && window.ElisabethLanguages) {
+      location.assign(window.ElisabethLanguages.localizedUrl(location.href,value,location.href).href);
+      return;
+    }
     language = value;
     localStorage.setItem(STORE_KEY,value);
     const url = new URL(location.href);

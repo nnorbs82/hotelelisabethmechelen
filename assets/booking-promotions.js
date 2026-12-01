@@ -22,6 +22,24 @@
     const remove = form.querySelector('[data-promo-remove]');
     const error = form.querySelector('[data-booking-error]');
 
+    // Native GET submission lets Google's supported form linker decorate the
+    // navigation, including submissions made with Enter in the promo field.
+    form.action=MEWS_URL;
+    form.method='get';
+    form.target='_blank';
+    form.setAttribute('rel','noopener noreferrer');
+    arrival.name='mewsStart';
+    departure.name='mewsEnd';
+    voucher.name='mewsVoucherCode';
+    const fields={};
+    for(const name of ['mewsRoute','mewsAdultCount','mewsChildCount','language']) {
+      const input=form.querySelector(`input[type="hidden"][name="${name}"]`) || document.createElement('input');
+      input.type='hidden';
+      input.name=name;
+      form.appendChild(input);
+      fields[name]=input;
+    }
+
     function translate() {
       const copy = COPY[getLanguage()];
       form.querySelectorAll('[data-promo-copy]').forEach(node => { node.textContent=copy[node.dataset.promoCopy]; });
@@ -58,22 +76,19 @@
     form.addEventListener('input',() => {error.hidden=true;});
     form.addEventListener('change',() => {error.hidden=true;});
     form.addEventListener('submit',event => {
-      event.preventDefault();
       if(!arrival.value || !departure.value || arrival.value<arrival.min || departure.value<=arrival.value) {
+        event.preventDefault();
         error.hidden=false;
         (arrival.value && arrival.value>=arrival.min ? departure : arrival).focus();
         return;
       }
       error.hidden=true;
-      const url=new URL(MEWS_URL);
-      url.searchParams.set('mewsRoute','rooms');
-      url.searchParams.set('mewsStart',arrival.value);
-      url.searchParams.set('mewsEnd',departure.value);
-      url.searchParams.set('mewsAdultCount',form.querySelector('[data-count="adults"]').textContent.trim());
-      url.searchParams.set('mewsChildCount',form.querySelector('[data-count="children"]').textContent.trim());
-      url.searchParams.set('language',LOCALES[getLanguage()]);
-      url.searchParams.set('mewsVoucherCode',voucher.value.trim());
-      window.open(url.href,'_blank','noopener,noreferrer');
+      fields.mewsRoute.value='rooms';
+      fields.mewsAdultCount.value=form.querySelector('[data-count="adults"]').textContent.trim();
+      fields.mewsChildCount.value=form.querySelector('[data-count="children"]').textContent.trim();
+      fields.language.value=LOCALES[getLanguage()];
+      voucher.value=voucher.value.trim();
+      window.ElisabethAnalytics?.trackBookingEngine('booking_bar');
     });
     new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     translate();

@@ -12,6 +12,7 @@ import html
 import json
 import re
 import shutil
+import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,6 +20,22 @@ SOURCE = ROOT / 'redesign-site'
 META = json.loads((SOURCE / 'launch-metadata.json').read_text(encoding='utf-8'))
 SITE = META['site']
 PAGE_META = META['pages']
+LANGUAGES = ('en', 'nl', 'fr', 'es', 'de')
+TRANSLATED_META = json.loads((SOURCE / 'seo-translations.json').read_text(encoding='utf-8'))
+BASE_ROUTES = [route for route in PAGE_META if not re.search(r'-(nl|fr|es|de)\.html$', route)]
+BASE_CSS = (ROOT / 'design-preview-v2.css').read_text(encoding='utf-8')
+FONT_IMPORT = re.search(r"@import url\('([^']+)'\);", BASE_CSS)
+if not FONT_IMPORT or not FONT_IMPORT[1].startswith('https://fonts.googleapis.com/'):
+    raise ValueError('Expected the existing Google Fonts stylesheet in the base design')
+FONT_URL = FONT_IMPORT[1]
+
+
+def language_route(base: str, lang: str) -> str:
+    return base if lang == 'en' else base.replace('.html', f'-{lang}.html')
+
+
+def canonical_url(route: str) -> str:
+    return SITE['baseUrl'].rstrip('/') + ('/' if route == 'index.html' else '/' + route)
 
 CANONICAL_MAP = {
     'privacy.html': 'privacypolicy.html',
@@ -73,11 +90,16 @@ def production_schema() -> dict:
     }
 
 
-def inject_meta(text: str, route: str) -> str:
-    meta = PAGE_META[route]
+def inject_meta(text: str, route: str, base: str, lang: str) -> str:
+    meta = (PAGE_META[route] if base == 'attractions.html' or lang == 'en'
+            else TRANSLATED_META[base][lang])
     title = html.escape(meta['title'])
     description = html.escape(meta['description'], quote=True)
-    canonical = SITE['baseUrl'].rstrip('/') + ('/' if route == 'index.html' else '/' + route)
+    canonical = canonical_url(route)
+    text = re.sub(r'<link\s+rel="(?:canonical|alternate)"[^>]*>\s*', '', text)
+    text = re.sub(r'<html\s+lang="[^"]+"', f'<html lang="{lang}"', text, count=1)
+    text = text.replace('<head>', f'<head>\n  <script src="assets/language-routes.js"></script>', 1)
+    text = re.sub(r'(<html[^>]*)(>)', rf'\1 data-site-language="{lang}" data-site-page="{base[:-5]}"\2', text, count=1)
 
     text = re.sub(r'<title>.*?</title>', f'<title>{title}</title>', text, count=1, flags=re.S)
     text = re.sub(
@@ -98,7 +120,12 @@ def inject_meta(text: str, route: str) -> str:
         text = text.replace('</title>', '</title>\n  <meta name="robots" content="index,follow,max-image-preview:large">', 1)
 
     extras = [
+        '<link rel="preconnect" href="https://fonts.googleapis.com">',
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
+        f'<link rel="stylesheet" href="{html.escape(FONT_URL, quote=True)}">',
         f'<link rel="canonical" href="{canonical}">',
+        *[f'<link rel="alternate" hreflang="{other}" href="{canonical_url(language_route(base, other))}">' for other in LANGUAGES],
+        f'<link rel="alternate" hreflang="x-default" href="{canonical_url(base)}">',
         '<meta property="og:type" content="website">',
         f'<meta property="og:site_name" content="{html.escape(SITE["name"], quote=True)}">',
         f'<meta property="og:title" content="{title}">',
@@ -112,7 +139,7 @@ def inject_meta(text: str, route: str) -> str:
     ]
     text = text.replace('</head>', '  ' + '\n  '.join(extras) + '\n</head>', 1)
 
-    if route == 'index.html':
+    if base == 'index.html':
         schema = json.dumps(production_schema(), ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
         text = text.replace('</head>', f'  <script type="application/ld+json">{schema}</script>\n</head>', 1)
 
@@ -126,6 +153,8 @@ def clean_development_chrome(text: str) -> str:
 
 
 def build(target: Path):
+    if target == ROOT or target == SOURCE or target in ROOT.parents:
+        raise ValueError('Build into an isolated output directory, never the source or repository root')
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
@@ -138,21 +167,17 @@ def build(target: Path):
     shutil.copy2(ROOT / 'design-preview-v2.css', target / 'design-preview-v2.css')
     shutil.copy2(ROOT / 'design-preview-v2.js', target / 'design-preview-v2.js')
 
-    for source_page in sorted(SOURCE.glob('*.html')):
-        source_name = source_page.name
-        target_name = CANONICAL_MAP.get(source_name, source_name)
-        if target_name not in PAGE_META:
-            continue
-        text = source_page.read_text(encoding='utf-8')
-        text = rewrite_route_refs(text)
-        text = clean_development_chrome(text)
-        text = remove_star_rating_claims(text)
-        text = text.replace('../logo/', 'logo/')
-        text = text.replace('../headers/', 'headers/')
-        text = text.replace('../mainslide/', 'mainslide/')
-        text = text.replace('../design-preview-v2.js', 'design-preview-v2.js')
-        text = inject_meta(text, target_name)
-        (target / target_name).write_text(text, encoding='utf-8')
+    for base in BASE_ROUTES:
+        for lang in LANGUAGES:
+            target_name = language_route(base, lang)
+            source_name = (target_name if base == 'attractions.html'
+                           else next((key for key, value in CANONICAL_MAP.items() if value == base), base))
+            text = (SOURCE / source_name).read_text(encoding='utf-8')
+            text = remove_star_rating_claims(clean_development_chrome(rewrite_route_refs(text)))
+            for folder in ('images', 'logo', 'headers', 'mainslide'):
+                text = text.replace(f'../{folder}/', f'{folder}/')
+            text = text.replace('../design-preview-v2.js', 'design-preview-v2.js')
+            (target / target_name).write_text(inject_meta(text, target_name, base, lang), encoding='utf-8')
 
     for path in (target / 'assets').glob('*.js'):
         text = path.read_text(encoding='utf-8')
@@ -166,7 +191,11 @@ def build(target: Path):
     preview_js.write_text(remove_star_rating_claims(preview_js.read_text(encoding='utf-8')), encoding='utf-8')
 
     css = target / 'assets' / 'site.css'
-    text = css.read_text(encoding='utf-8').replace("../../design-preview-v2.css", "../design-preview-v2.css")
+    # Preserve the approved CSS order while removing two serial @import requests.
+    # Fonts are discoverable from HTML; the base design is in the site stylesheet.
+    base_css = BASE_CSS.replace(FONT_IMPORT[0], '', 1)
+    text = css.read_text(encoding='utf-8').replace(
+        "@import url('../../design-preview-v2.css');", base_css, 1)
     css.write_text(text, encoding='utf-8')
 
     for path in (target / 'content' / 'generated').glob('*.json'):
@@ -174,7 +203,11 @@ def build(target: Path):
         text = remove_star_rating_claims(text)
         path.write_text(text, encoding='utf-8')
 
-    routes = list(PAGE_META)
+    # Render the same local CMS content and translation code used by the client.
+    # This is an offline HTML build; no browser, external requests or form submissions.
+    subprocess.run(['node', str(ROOT / 'tools/render_languages.cjs'), str(target)], check=True, cwd=ROOT)
+
+    routes = [language_route(base, lang) for base in BASE_ROUTES for lang in LANGUAGES]
     sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/sitemap/0.9">']
     for route in routes:
         loc = SITE['baseUrl'].rstrip('/') + ('/' if route == 'index.html' else '/' + route)
