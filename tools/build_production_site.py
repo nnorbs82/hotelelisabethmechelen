@@ -208,7 +208,7 @@ def build(target: Path):
     subprocess.run(['node', str(ROOT / 'tools/render_languages.cjs'), str(target)], check=True, cwd=ROOT)
 
     routes = [language_route(base, lang) for base in BASE_ROUTES for lang in LANGUAGES]
-    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/sitemap/0.9">']
+    sitemap = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for route in routes:
         loc = SITE['baseUrl'].rstrip('/') + ('/' if route == 'index.html' else '/' + route)
         sitemap.append(f'  <url><loc>{html.escape(loc)}</loc></url>')
