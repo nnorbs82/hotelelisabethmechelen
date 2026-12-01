@@ -98,6 +98,8 @@
   document.addEventListener('click',event => {
     const link=event.target.closest('a[href]');
     if (!link) return;
+    // Booking-bar submissions are already counted once by the shared handler.
+    if (link.hasAttribute('data-booking-bar-handoff')) return;
     const url=new URL(link.href);
     if (url.hostname === 'app.mews.com' && url.pathname.startsWith('/distributor/')) {
       window.ElisabethAnalytics.trackBookingEngine('booking_link');

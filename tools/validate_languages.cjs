@@ -78,7 +78,18 @@ let bookings=0;
 for(const page of ['index','rooms','facilities'])for(const lang of routes.languages){
  const file=routes.route(page,lang),dom=new JSDOM(read(file),{url:origin+'/'+file,runScripts:'outside-only'}),w=dom.window,d=w.document,opened=[];
  w.matchMedia=q=>({matches:q.includes('prefers-reduced-motion'),addEventListener(){}});w.requestAnimationFrame=()=>0;
- w.open=url=>opened.push(new URL(url));
+ w.open=()=>assert.fail('Booking bars must allow document link listeners before navigation');
+ // Stand-in for a document-level linker: this verifies event propagation and
+ // that decoration survives the handoff, not Google's actual session stitching.
+ d.addEventListener('click',event=>{
+  const link=event.target.closest('a[href]');
+  if(!link || new URL(link.href).hostname!=='app.mews.com')return;
+  assert.equal(event.defaultPrevented,false,'Native navigation is available to the linker');
+  assert.equal(link.isConnected,true);assert.equal(link.target,'_blank');
+  assert(link.relList.contains('noopener'));assert(link.relList.contains('noreferrer'));
+  const decorated=new URL(link.href);decorated.searchParams.set('_gl','test-linker');link.href=decorated.href;
+  opened.push(new URL(link.href));event.preventDefault();
+ });
  const tracking=[];w.ElisabethAnalytics={trackBookingEngine:source=>tracking.push(source)};
  for(const script of ['assets/language-routes.js','assets/design-preview-v2-core.js','assets/booking-promotions.js'])w.eval(read(script));
  const form=d.querySelector('[data-booking-form]');assert(form,file+' booking bar');
@@ -93,6 +104,7 @@ for(const page of ['index','rooms','facilities'])for(const lang of routes.langua
   assert.equal(url.searchParams.get('mewsStart'),'2099-06-10');assert.equal(url.searchParams.get('mewsEnd'),'2099-06-12');
   assert.equal(url.searchParams.get('mewsAdultCount'),'3');assert.equal(url.searchParams.get('mewsChildCount'),'1');
   assert.equal(url.searchParams.get('language'),routes.locales[lang]);assert.equal(url.searchParams.get('mewsVoucherCode'),code);
+  assert.equal(url.searchParams.get('_gl'),'test-linker');assert.equal(d.querySelectorAll('[data-booking-bar-handoff]').length,0);
   assert(url.searchParams.has('mewsVoucherCode'));assert.equal(tracking.length,opened.length);assert.equal(tracking.at(-1),'booking_bar');bookings++;
  }
  end.value=start.value;const before=opened.length;form.dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.equal(opened.length,before,file+' rejects invalid dates');assert.equal(tracking.length,before);
@@ -117,7 +129,12 @@ for(const page of ['index','rooms','facilities'])for(const lang of routes.langua
  assert.deepEqual(JSON.parse(JSON.stringify(events()[0])),['event','booking_engine_open',{booking_source:'booking_bar',page_language:'nl'}]);
  d.querySelector('#book').addEventListener('click',e=>e.preventDefault());d.querySelector('#book').click();assert.equal(events().length,2);
  assert.equal(events()[1][2].booking_source,'booking_link');assert(!JSON.stringify(events()).includes('PRIVATE'));
- d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,2);
+ const handoff=d.querySelector('#book').cloneNode(true);handoff.dataset.bookingBarHandoff='true';d.body.appendChild(handoff);
+ handoff.addEventListener('click',e=>e.preventDefault());
+ w.ElisabethAnalytics.trackBookingEngine('booking_bar');handoff.click();
+ assert.equal(events().length,3,'A booking-bar handoff must not also count as a booking-link event');
+ assert.equal(events()[2][2].booking_source,'booking_bar');handoff.remove();
+ d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,3);
  assert.equal(w['ga-disable-G-3LDR6VB2J2'],true);
  d.querySelector('[data-privacy-accept]').click();
  assert.equal(analyticsScripts().length,1,'Accepting again does not duplicate the container');

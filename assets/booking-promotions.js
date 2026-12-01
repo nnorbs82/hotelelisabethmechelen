@@ -74,7 +74,16 @@
       url.searchParams.set('language',LOCALES[getLanguage()]);
       url.searchParams.set('mewsVoucherCode',voucher.value.trim());
       window.ElisabethAnalytics?.trackBookingEngine('booking_bar');
-      window.open(url.href,'_blank','noopener,noreferrer');
+      // Let the click reach Google's document listener before native navigation.
+      // Opening the raw URL with window.open bypasses automatic linker decoration.
+      const link=document.createElement('a');
+      link.href=url.href;
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      link.hidden=true;
+      link.dataset.bookingBarHandoff='true';
+      document.body.appendChild(link);
+      try { link.click(); } finally { link.remove(); }
     });
     new MutationObserver(translate).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
     translate();
