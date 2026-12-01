@@ -2,6 +2,9 @@
   'use strict';
 
   const GA_ID = 'G-3LDR6VB2J2';
+  // Google upgraded this property's tag to a container. Its installation ID
+  // differs from the GA4 destination; loading gtag.js with GA_ID returns 404.
+  const GOOGLE_TAG_ID = 'G-7FGWKLZ3GX';
   const STORAGE_KEY = 'elisabeth_analytics_consent_v1';
   const supported = ['en','nl','fr','es','de'];
   const copy = {
@@ -67,10 +70,11 @@
     }
     window.gtag('consent','default',{analytics_storage:'granted'});
     window.gtag('js',new Date());
-    window.gtag('config',GA_ID);
+    // The container's existing Analytics destination initializes GA4. A separate
+    // legacy config command would try to load the retired destination script.
     const script = document.createElement('script');
     script.async = true;
-    script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(GA_ID)}`;
+    script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(GOOGLE_TAG_ID)}`;
     script.dataset.elisabethAnalytics = 'true';
     document.head.appendChild(script);
     window.__elisabethAnalyticsLoaded = true;

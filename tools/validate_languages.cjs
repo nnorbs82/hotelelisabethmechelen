@@ -105,13 +105,24 @@ for(const page of ['index','rooms','facilities'])for(const lang of routes.langua
  w.eval(read('assets/privacy-consent.js'));
  d.dispatchEvent(new w.Event('DOMContentLoaded'));
  const events=()=>calls.filter(args=>args[0]==='event');
+ const analyticsScripts=()=>d.querySelectorAll('script[data-elisabeth-analytics]');
+ assert.equal(analyticsScripts().length,0,'No Analytics download before consent');
  w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,0);
  d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,0);
+ assert.equal(analyticsScripts().length,0,'Rejecting consent does not load Analytics');
  d.querySelector('[data-privacy-accept]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,1);
+ assert.equal(analyticsScripts().length,1);
+ assert.equal(analyticsScripts()[0].src,'https://www.googletagmanager.com/gtm.js?id=G-7FGWKLZ3GX','Use the active container installation ID');
+ assert.equal(calls.filter(args=>args[0]==='config').length,0,'The container initializes its linked GA4 destination');
  assert.deepEqual(JSON.parse(JSON.stringify(events()[0])),['event','booking_engine_open',{booking_source:'booking_bar',page_language:'nl'}]);
  d.querySelector('#book').addEventListener('click',e=>e.preventDefault());d.querySelector('#book').click();assert.equal(events().length,2);
  assert.equal(events()[1][2].booking_source,'booking_link');assert(!JSON.stringify(events()).includes('PRIVATE'));
  d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,2);
+ assert.equal(w['ga-disable-G-3LDR6VB2J2'],true);
+ d.querySelector('[data-privacy-accept]').click();
+ assert.equal(analyticsScripts().length,1,'Accepting again does not duplicate the container');
+ assert.equal(calls.filter(args=>args[0]==='config').length,0,'Do not add a legacy config call on reacceptance');
+ assert.equal(w['ga-disable-G-3LDR6VB2J2'],false);
  dom.window.close();
 }
 console.log(`Validated ${checked} static language pages, legacy URLs, local links and ${bookings} booking submissions without external requests`);
