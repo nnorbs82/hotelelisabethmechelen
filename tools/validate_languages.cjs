@@ -78,17 +78,18 @@ let bookings=0;
 for(const page of ['index','rooms','facilities'])for(const lang of routes.languages){
  const file=routes.route(page,lang),dom=new JSDOM(read(file),{url:origin+'/'+file,runScripts:'outside-only'}),w=dom.window,d=w.document,opened=[];
  w.matchMedia=q=>({matches:q.includes('prefers-reduced-motion'),addEventListener(){}});w.requestAnimationFrame=()=>0;
- w.open=()=>assert.fail('Booking bars must allow document link listeners before navigation');
- // Stand-in for a document-level linker: this verifies event propagation and
- // that decoration survives the handoff, not Google's actual session stitching.
- d.addEventListener('click',event=>{
-  const link=event.target.closest('a[href]');
-  if(!link || new URL(link.href).hostname!=='app.mews.com')return;
-  assert.equal(event.defaultPrevented,false,'Native navigation is available to the linker');
-  assert.equal(link.isConnected,true);assert.equal(link.target,'_blank');
-  assert(link.relList.contains('noopener'));assert(link.relList.contains('noreferrer'));
-  const decorated=new URL(link.href);decorated.searchParams.set('_gl','test-linker');link.href=decorated.href;
-  opened.push(new URL(link.href));event.preventDefault();
+ w.open=()=>assert.fail('Booking bars must use native form submission');
+ // Capture the browser's GET payload without navigating. Actual Google linker
+ // decoration is checked separately in a consented, saved-version preview.
+ d.addEventListener('submit',event=>{
+  if(event.defaultPrevented)return;
+  const form=event.target;
+  assert.equal(form.method,'get');assert.equal(form.target,'_blank');
+  assert.equal(form.getAttribute('rel'),'noopener noreferrer');
+  const url=new URL(form.action);url.search=new URLSearchParams(new w.FormData(form)).toString();
+  assert.equal(url.hostname,'app.mews.com');assert.equal(url.searchParams.get('mewsRoute'),'rooms');
+  assert.equal([...url.searchParams].length,7,'Only the seven intended booking fields are sent');
+  opened.push(url);event.preventDefault();
  });
  const tracking=[];w.ElisabethAnalytics={trackBookingEngine:source=>tracking.push(source)};
  for(const script of ['assets/language-routes.js','assets/design-preview-v2-core.js','assets/booking-promotions.js'])w.eval(read(script));
@@ -97,14 +98,16 @@ for(const page of ['index','rooms','facilities'])for(const lang of routes.langua
  start.value='2099-06-10';end.value='2099-06-12';
  form.querySelector('[data-counter="adults"][data-delta="1"]').click();
  form.querySelector('[data-counter="children"][data-delta="1"]').click();
- for(const code of ['','SUMMER & + 20'])for(const selector of ['.booking-submit','[data-promo-search]']){
+ for(const code of ['','SUMMER & + 20'])for(const selector of ['.booking-submit','[data-promo-search]','Enter']){
   const voucher=form.querySelector('[data-promo-code]');voucher.value=code;voucher.dispatchEvent(new w.Event('input',{bubbles:true}));
-  const before=opened.length;form.querySelector(selector).click();assert.equal(opened.length,before+1,file+' '+selector);
+  const before=opened.length;
+  if(selector==='Enter')voucher.dispatchEvent(new w.KeyboardEvent('keydown',{key:'Enter',bubbles:true,cancelable:true}));
+  else form.querySelector(selector).click();
+  assert.equal(opened.length,before+1,file+' '+selector);
   const url=opened.at(-1);
   assert.equal(url.searchParams.get('mewsStart'),'2099-06-10');assert.equal(url.searchParams.get('mewsEnd'),'2099-06-12');
   assert.equal(url.searchParams.get('mewsAdultCount'),'3');assert.equal(url.searchParams.get('mewsChildCount'),'1');
   assert.equal(url.searchParams.get('language'),routes.locales[lang]);assert.equal(url.searchParams.get('mewsVoucherCode'),code);
-  assert.equal(url.searchParams.get('_gl'),'test-linker');assert.equal(d.querySelectorAll('[data-booking-bar-handoff]').length,0);
   assert(url.searchParams.has('mewsVoucherCode'));assert.equal(tracking.length,opened.length);assert.equal(tracking.at(-1),'booking_bar');bookings++;
  }
  end.value=start.value;const before=opened.length;form.dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));assert.equal(opened.length,before,file+' rejects invalid dates');assert.equal(tracking.length,before);
@@ -126,15 +129,13 @@ for(const page of ['index','rooms','facilities'])for(const lang of routes.langua
  assert.equal(analyticsScripts().length,1);
  assert.equal(analyticsScripts()[0].src,'https://www.googletagmanager.com/gtm.js?id=G-7FGWKLZ3GX','Use the active container installation ID');
  assert.equal(calls.filter(args=>args[0]==='config').length,0,'The container initializes its linked GA4 destination');
+ const linker=calls.find(args=>args[0]==='set'&&args[1]==='linker');
+ assert.deepEqual(JSON.parse(JSON.stringify(linker[2])),{domains:['hotelelisabethmechelen.com','mews.com'],decorate_forms:true});
+ assert(calls.indexOf(linker)<calls.findIndex(args=>args[0]==='js'),'Enable form decoration before Analytics initialization');
  assert.deepEqual(JSON.parse(JSON.stringify(events()[0])),['event','booking_engine_open',{booking_source:'booking_bar',page_language:'nl'}]);
  d.querySelector('#book').addEventListener('click',e=>e.preventDefault());d.querySelector('#book').click();assert.equal(events().length,2);
  assert.equal(events()[1][2].booking_source,'booking_link');assert(!JSON.stringify(events()).includes('PRIVATE'));
- const handoff=d.querySelector('#book').cloneNode(true);handoff.dataset.bookingBarHandoff='true';d.body.appendChild(handoff);
- handoff.addEventListener('click',e=>e.preventDefault());
- w.ElisabethAnalytics.trackBookingEngine('booking_bar');handoff.click();
- assert.equal(events().length,3,'A booking-bar handoff must not also count as a booking-link event');
- assert.equal(events()[2][2].booking_source,'booking_bar');handoff.remove();
- d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,3);
+ d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,2);
  assert.equal(w['ga-disable-G-3LDR6VB2J2'],true);
  d.querySelector('[data-privacy-accept]').click();
  assert.equal(analyticsScripts().length,1,'Accepting again does not duplicate the container');

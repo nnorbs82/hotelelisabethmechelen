@@ -69,6 +69,10 @@
       return;
     }
     window.gtag('consent','default',{analytics_storage:'granted'});
+    window.gtag('set','linker',{
+      domains:['hotelelisabethmechelen.com','mews.com'],
+      decorate_forms:true
+    });
     window.gtag('js',new Date());
     // The container's existing Analytics destination initializes GA4. A separate
     // legacy config command would try to load the retired destination script.
@@ -98,8 +102,6 @@
   document.addEventListener('click',event => {
     const link=event.target.closest('a[href]');
     if (!link) return;
-    // Booking-bar submissions are already counted once by the shared handler.
-    if (link.hasAttribute('data-booking-bar-handoff')) return;
     const url=new URL(link.href);
     if (url.hostname === 'app.mews.com' && url.pathname.startsWith('/distributor/')) {
       window.ElisabethAnalytics.trackBookingEngine('booking_link');
