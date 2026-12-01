@@ -88,7 +88,36 @@
     window[`ga-disable-${GA_ID}`] = true;
     if (typeof window.gtag === 'function') window.gtag('consent','update',{analytics_storage:'denied'});
     deleteAnalyticsCookies();
+    document.querySelectorAll('[data-booking-form]').forEach(stripFormLinker);
+    document.querySelectorAll('a[href]').forEach(stripMewsLinker);
   }
+
+  function stripFormLinker(form){
+    form.querySelectorAll('input[name="_gl"],input[name="_ga"]').forEach(input=>input.remove());
+    const url=new URL(form.action,location.href);
+    url.searchParams.delete('_gl');
+    url.searchParams.delete('_ga');
+    form.action=url.href;
+  }
+
+  function stripMewsLinker(link){
+    const url=new URL(link.href,location.href);
+    if(url.hostname!=='app.mews.com' || !url.pathname.startsWith('/distributor/'))return;
+    url.searchParams.delete('_gl');
+    url.searchParams.delete('_ga');
+    link.href=url.href;
+  }
+
+  // Google decorates at document level. Check again at the window, after that
+  // listener, so a previously loaded tag cannot carry IDs after withdrawal.
+  window.addEventListener('submit',event=>{
+    if(getChoice()!=='accepted' && event.target.matches('[data-booking-form]')) stripFormLinker(event.target);
+  });
+  window.addEventListener('click',event=>{
+    if(getChoice()==='accepted')return;
+    const link=event.target.closest('a[href]');
+    if(link)stripMewsLinker(link);
+  });
 
   // An outbound booking click is interest, not a confirmed reservation.
   // Do not send dates, guest counts, voucher codes or the booking URL as event data.

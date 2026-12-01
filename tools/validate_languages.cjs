@@ -137,6 +137,21 @@ for(const page of ['index','rooms','facilities'])for(const lang of routes.langua
  assert.equal(events()[1][2].booking_source,'booking_link');assert(!JSON.stringify(events()).includes('PRIVATE'));
  d.querySelector('[data-privacy-reject]').click();w.ElisabethAnalytics.trackBookingEngine('booking_bar');assert.equal(events().length,2);
  assert.equal(w['ga-disable-G-3LDR6VB2J2'],true);
+ // A loaded Google listener may still decorate a later navigation. Consent
+ // withdrawal must remove its identifier fields after document-level listeners.
+ const form=d.createElement('form');form.dataset.bookingForm='';form.action=d.querySelector('#book').href;
+ const dates=d.createElement('input');dates.name='mewsStart';dates.value='2099-06-10';form.appendChild(dates);d.body.appendChild(form);
+ d.addEventListener('submit',event=>{
+  const field=d.createElement('input');field.type='hidden';field.name='_gl';field.value='old-identifier';form.appendChild(field);
+  event.preventDefault();
+ });
+ form.dispatchEvent(new w.Event('submit',{bubbles:true,cancelable:true}));
+ assert.equal(new w.FormData(form).has('_gl'),false,'Withdrawn consent strips late-added form identifiers');
+ assert.equal(new w.FormData(form).get('mewsStart'),'2099-06-10');
+ const bookingLink=d.querySelector('#book');
+ d.addEventListener('click',event=>{if(event.target===bookingLink)bookingLink.href+='&_gl=old-identifier';});
+ bookingLink.click();assert.equal(new URL(bookingLink.href).searchParams.has('_gl'),false);
+ assert.equal(new URL(bookingLink.href).searchParams.get('mewsVoucherCode'),'PRIVATE');
  d.querySelector('[data-privacy-accept]').click();
  assert.equal(analyticsScripts().length,1,'Accepting again does not duplicate the container');
  assert.equal(calls.filter(args=>args[0]==='config').length,0,'Do not add a legacy config call on reacceptance');
